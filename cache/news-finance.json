@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Tether Makes Major Move, Buying $10M in Bitdeer Stock",
-      "summary": "Stablecoin issuer Tether acquired $10 million worth of Bitdeer stock at approximately $2.69 per share, significantly increasing its stake to 41.4 million shares according to SEC filings. This strategic investment highlights the growing intersection between crypto entities and traditional equity markets.",
-      "source": "Dcforecasts.com",
-      "original_title": "Tether Buys $10 Million of Bitdeer Stock at $2.69, 86% Below Its June High",
-      "context": "Tether is a company that makes \"stablecoins,\" which are digital money designed to always equal one US dollar, acting like a digital bridge between regular cash and the wilder world of cryptocurrency. Bitdeer is a traditional business that uses electricity to mine Bitcoin, so it operates more like a standard tech or energy company than a pure crypto project. By buying a huge chunk of Bitdeer’s stock, Tether is showing that big crypto players are now serious about owning parts of regular, regulated businesses on the stock market. This move blurs the line between the two worlds, suggesting that digital currency companies want to become established, long-term investors rather than just speculative traders.",
-      "why_it_matters": "A big crypto company is buying shares in a traditional tech firm, showing that digital money and old-school business are mixing more than ever. This could change how investors view crypto companies, making them look like serious players in the regular stock market.",
-      "other_side": "Some people worry this makes crypto too tied to normal stocks. If the stock market crashes, crypto firms might suffer too, losing their \"safe haven\" status."
+      "headline": "HSBC Reshuffles India Operations, Hundreds of Finance Roles Hit",
+      "summary": "HSBC Holdings Plc is reorganizing its operations in India, affecting several hundred finance roles across various locations. The bank aims to streamline costs and increase the adoption of artificial intelligence technologies.",
+      "source": "Economictimes.com",
+      "original_title": "HSBC reshuffles India operations, hundreds of roles may be hit",
+      "context": "Context pending.",
+      "why_it_matters": "This shows how big banks are using robots and smart software to do jobs humans used to do. It means fewer people might get hired for simple office tasks, but it could make banking faster and cheaper for customers in the long run.",
+      "other_side": "Critics worry that losing hundreds of jobs hurts local communities and families. They also fear that relying too much on AI can lead to mistakes that hurt regular people who need help."
     },
     {
-      "headline": "Fed's Sunday Payments Plan Exposes Flaws in 24/7 Finance",
-      "summary": "The Federal Reserve's new plan for Sunday payments reveals that achieving round-the-clock finance requires more than just technological speed, highlighting complex settlement mechanics between banks. The system necessitates treasurers managing inter-bank balances at the Fed to facilitate immediate transfers, exposing underlying liquidity constraints.",
-      "source": "CryptoSlate",
-      "original_title": "The Fed’s Sunday payments plan reveals why 24/7 finance needs more than faster technology",
-      "context": "The Federal Reserve is the central bank of the United States, essentially the manager of the country's money system who ensures banks have enough cash to trade with each other safely. Usually, when banks send money to one another, there is a delay called \"settlement\" where the money is promised but not fully final until the next business day, which causes stress if a bank runs out of cash over the weekend. The Fed’s new plan tries to allow payments on Sundays by forcing banks to keep extra cash reserves at the Fed during the week to cover those weekend transactions. This reveals that making finance work 24/7 is not just about faster computers, but about managing how much physical cash banks hold in reserve to prevent them from running dry.",
-      "why_it_matters": "The US central bank wants banks to process payments on Sundays, but it’s harder than just keeping computers running 24/7. It shows that true all-day banking needs complex fixes for how banks manage their cash reserves with each other.",
-      "other_side": "Critics say this plan doesn’t solve the root problem of limited cash flow between banks. They argue it just moves the bottleneck without fixing the underlying lack of liquidity."
+      "headline": "RBI Governor Urges Banks to Build Relationships with MSMEs for Growth",
+      "summary": "RBI governor Sanjay Malhotra underscored the importance of fostering strong bonds between banks and MSMEs. He urged these enterprises to broaden their horizons beyond local markets and take advantage of existing FTAs.",
+      "source": "Economictimes.com",
+      "original_title": "Banks should build relationships, MSMEs must look international for growth- RBI governor",
+      "context": "Context pending.",
+      "why_it_matters": "Small businesses are the backbone of many economies, so helping them grow creates more jobs and keeps money inside local neighborhoods. By pushing these small shops to sell globally, the country can become richer and more stable for everyone.",
+      "other_side": "Some argue that forcing small owners to compete internationally is too stressful and risky. They might not have the money or skills to handle foreign markets, which could cause their businesses to fail instead of grow."
     },
     {
-      "headline": "Zillow Forecasts Mortgage Rates to Remain Above 7% Until Mid-2027",
-      "summary": "Real estate giant Zillow projects that mortgage rates will stay elevated above 7% through at least mid-2027, dampening near-term housing market expectations. However, the forecast notes that a broader economic slowdown or accelerated inflation progress could potentially lower these rates sooner.",
-      "source": "Fortune",
-      "original_title": "Zillow says mortgage rates will stay above 7% until at least mid-2027",
-      "context": "Mortgage rates are the interest percentage you pay on top of the loan amount when borrowing money to buy a house, and even a small increase can make monthly payments much harder to afford. These rates are heavily influenced by the broader economy, specifically inflation (rising prices) and what the Federal Reserve does with interest rates to control it. Zillow predicts these rates will stay high because the underlying economic forces driving inflation haven't fully settled down yet, keeping borrowing costs expensive for years. However, if the economy slows down significantly or inflation drops faster than expected, lenders might lower their rates sooner to encourage people to start buying homes again.",
-      "why_it_matters": "High interest rates on home loans will likely stay high for years, making it tough for first-time buyers to afford houses. This keeps housing prices stiff and slows down the overall real estate market recovery.",
-      "other_side": "However, if the economy slows down or inflation drops faster than expected, rates could fall sooner. This means buyers shouldn’t give up hope entirely if they can wait for a shift in economic data."
+      "headline": "Turkish Economy Faces Busy Year-End with Budget and Wage Talks",
+      "summary": "Türkiye's economic agenda is heading into a busy final month of the year, with attention focused on the 2027 budget, minimum wage negotiations and key data releases.",
+      "source": "Daily Sabah",
+      "original_title": "Turkish economy faces busy year-end with budget, wage talks, key data",
+      "context": "Context pending.",
+      "why_it_matters": "How a country pays its workers and plans its spending next year sets the stage for its future health. If leaders agree on fair wages and smart budgets, citizens will have more security and trust in the government’s ability to manage resources.",
+      "other_side": "Opponents often say that raising wages increases costs for businesses, which can lead to higher prices for everyday goods. There is also fear that political arguments over money can stall progress and hurt the economy further."
     },
     {
-      "headline": "Indian Equities Highly Vulnerable to Foreign Investor Sentiment Swings",
-      "summary": "Analysis shows that Indian equities, particularly the Nifty 500, exhibit significant sensitivity to Foreign Portfolio Investor (FPI) flows over the last five years. Data indicates an average 1% decline in months when FPIs were net sellers, contrasted with a 3.2% gain during periods of net buying, underscoring market exposure to external capital mood swings.",
-      "source": "BusinessLine",
-      "original_title": "Indian equities among most exposed to FPI mood swings",
-      "context": "Indian equities refer to stocks of companies listed on India’s major stock exchanges, which have grown rapidly and attracted many international investors looking for high returns. Foreign Portfolio Investors, or FPIs, are large outsiders like global hedge funds and pension funds that buy and sell these stocks based on how they feel about India’s economy compared to other countries. When these foreign investors feel confident, they pour money in and push stock prices up; but when they get scared or see better opportunities elsewhere, they pull their money out quickly, causing prices to drop sharply. This sensitivity means India’s market is very dependent on the mood swings of outside money rather than just its own internal strength.",
-      "why_it_matters": "India’s stock market is very sensitive to foreign investors pulling their money out. When foreign buyers leave, the market drops noticeably, showing how dependent it is on outside money rather than just local growth.",
-      "other_side": "Supporters argue this sensitivity highlights India’s integration into the global economy. They believe it brings stability through diverse investment sources, despite the short-term volatility risks."
+      "headline": "Trump Economic Adviser Insists Inflation Is Way Down Amid Tariff Pressures",
+      "summary": "Director of the National Economic Council Kevin Hassett insisted Sunday that inflation has come way down after being pressed over new tariffs by Nancy Cordes.",
+      "source": "The Daily Caller",
+      "original_title": "Trump Economic Adviser Insists Inflation Is ‘Way Down’ As Nancy Cordes Presses Him On Tariffs",
+      "context": "Context pending.",
+      "why_it_matters": "When leaders claim inflation is under control while adding taxes on imports, it confuses shoppers about what to expect at the store. This disconnect can make people feel like they are being misled about their own financial struggles.",
+      "other_side": "Supporters believe that new tariffs protect local makers from cheap foreign goods, which should eventually lower prices. They argue that short-term bumps are worth it for long-term national strength and job creation."
     },
     {
-      "headline": "S&P Places Nvidia on Negative Credit Watch Over Governance Risks",
-      "summary": "S&P Global Ratings has placed Nvidia's AA credit rating on negative watch due to concerns regarding corporate governance and key man risk associated with CEO Jensen Huang. This move follows a recent 31% stock rally and raises potential costs for AI infrastructure financing amidst scrutiny of leadership stability.",
-      "source": "ValueWalk",
-      "original_title": "S&P puts Nvidia’s AA rating on downgrade watch over governance and key man risk",
-      "context": "S&P Global Ratings is an agency that checks how safe it is to lend money to companies, giving them a score that tells investors whether the company is likely to pay back its debts. Nvidia is currently rated very highly, meaning it is considered extremely safe to lend to, but placing it on a \"negative watch\" means S&P is worried things might go wrong soon. Their specific worry is \"key man risk,\" which is the danger that relies too heavily on one person—in this case, CEO Jensen Huang—because if he were to leave or face legal trouble, the company’s value could crash. This scrutiny happens even while the stock price is soaring, reminding us that high profits don’t always guarantee good management practices or stability.",
-      "why_it_matters": "Credit rating agencies are worried about Nvidia’s leadership, which could make it more expensive for the company to borrow money. This adds pressure on one of the biggest AI chip makers as it tries to fund its rapid expansion.",
-      "other_side": "Many investors think this reaction is overblown and ignores Nvidia’s massive profits. They believe the market still trusts the CEO and won’t let minor governance concerns hurt the stock price long-term."
+      "headline": "Nevis Weighs $1 Billion Tax-Free Zone Pitched by Bitcoin Investor",
+      "summary": "Nevis's potential tax-free zone could reshape its economy, sparking debates on governance, environmental impact, and economic diversification as Bitcoin investor Olivier Janssens pitches the initiative.",
+      "source": "Crypto Briefing",
+      "original_title": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor Olivier Janssens",
+      "context": "Context pending.",
+      "why_it_matters": "Creating a special zone for crypto investors could bring huge amounts of new money into a small island nation quickly. This sudden wealth could build better roads and schools, but it might also change the culture and environment forever.",
+      "other_side": "Environmental groups worry that mining digital coins uses too much electricity and harms nature. Local residents may also lose control of their land and face rising costs that push them out of their own homes."
     },
     {
-      "headline": "ICICI Life and Kotak Life Explain Index-Linked Annuity Plans",
-      "summary": "Financial institutions ICICI Life and Kotak Life are detailing how their Nifty-linked annuity plans combine lifelong guaranteed income with market exposure. Investors are urged to understand the specific calculation methods and risks involved before committing to these hybrid pension products.",
-      "source": "BusinessLine",
-      "original_title": "Nifty-linked annuity plans explained: How ICICI Life and Kotak Life calculate your pension",
-      "context": "An annuity is a financial product where you pay an insurance company a lump sum of money, and in return, they promise to pay you a steady income every month for the rest of your life. These specific plans are \"index-linked,\" meaning the amount you get paid isn’t fixed but changes based on how well a group of major stocks, like the Nifty 50, performs in the market. This creates a hybrid situation where you get the safety of guaranteed lifetime income, but also the chance to earn more if the stock market does well. However, the complexity lies in exactly how the insurance company calculates your payout, which can vary wildly depending on the fine print and market conditions.",
-      "why_it_matters": "New pension plans now link your retirement income to the stock market performance, offering higher potential payouts. This gives retirees a chance to grow their savings with the market instead of relying only on fixed, low-interest options.",
-      "other_side": "These plans carry significant risk because if the market crashes, your retirement income shrinks too. Regular people may not understand these complex rules and could lose money they need for daily living."
-    },
-    {
-      "headline": "Indian Workers Need 9-10% Salary Hikes to Beat Inflation",
-      "summary": "New analysis suggests Indian employees require annual salary increases of 9-10% to maintain purchasing power against rising inflation. The report outlines how this wage growth impacts personal savings, mutual fund SIP contributions, and the ability to meet long-term financial goals amid lifestyle inflation.",
-      "source": "Livemint",
-      "original_title": "How much salary hike do you need to beat inflation in India? What it means for your savings, MF SIPs, financial goals",
-      "context": "Inflation is the rate at which the prices of everyday goods and services rise, which means your money buys less than it did last year. If your salary stays the same while prices go up, your \"purchasing power\"—the actual stuff you can afford—decreases, effectively making you poorer. Analysis shows that in India, prices are rising fast enough that workers need nearly a 10% raise just to break even and maintain their current lifestyle. Without these larger raises, employees struggle to save money or invest in their future, as almost all their extra income gets eaten up by higher costs for food, fuel, and housing.",
-      "why_it_matters": "Workers in India need much bigger pay raises just to keep up with rising prices for basic goods. Without these hikes, people’s savings disappear, making it harder to invest for the future or handle emergencies.",
-      "other_side": "Businesses argue that such large salary increases could force them to raise prices further. This might trigger even higher inflation, creating a cycle where everyone loses purchasing power."
-    },
-    {
-      "headline": "ED Files Chargesheet Against Ozone Group in ₹1,305-Crore Fraud Case",
-      "summary": "The Enforcement Directorate has filed a chargesheet against Ozone Group and its promoter S Vasudevan for a massive ₹1,305 crore homebuyer fraud scheme. Authorities have attached assets worth ₹1,126 crore as part of the investigation into the Chennai-Bengaluru real estate scam.",
-      "source": "The Times of India",
-      "original_title": "ED files chargesheet against Ozone Group, promoters in ₹1,305-crore homebuyer fraud case",
-      "context": "The Enforcement Directorate is a special government agency in India tasked with investigating serious financial crimes, such as fraud and money laundering. Ozone Group is a real estate developer accused of stealing over 1,300 crore rupees from homebuyers who paid for apartments that were never delivered or were built illegally. To recover the stolen money, authorities have frozen or \"attached\" assets owned by the company and its leader, worth over 1,100 crore rupees, to ensure the victims can get some compensation. This case highlights the risks buyers face in unregulated real estate markets and the government’s effort to punish developers who exploit trust for profit.",
-      "why_it_matters": "A huge fraud case involving billions in stolen homebuyer money shows deep corruption in the real estate sector. Authorities seizing assets is a step toward justice, but it also damages trust in property developers and construction projects.",
-      "other_side": "Some critics say this is just one bad apple and doesn’t reflect the entire industry. They argue that focusing on individual criminals distracts from broader regulatory failures that allowed the scam to happen."
-    },
-    {
-      "headline": "Choosing the Right Investment Adviser is Key to Personal Finance",
-      "summary": "Experts emphasize that selecting a qualified investment adviser is a critical decision for managing personal finances, distinct from merely picking individual stocks or funds. Proper advisory helps investors navigate complex markets and align investments with long-term financial objectives rather than short-term gains.",
-      "source": "BusinessLine",
-      "original_title": "Taking the adviser route to managing personal finance",
-      "context": "A personal investment adviser is a professional who helps you create a complete plan for your money, including savings, investments, and retirement, rather than just telling you which single stock to buy. Many people confuse picking individual stocks with having a strategy, but stocks can be volatile and risky without a broader context of your personal goals and risk tolerance. Choosing the right adviser is critical because they act as a guide to help you avoid emotional mistakes, like selling when the market drops or buying when it’s too high. Their role is to align your daily spending and investing with your long-term dreams, ensuring you don’t sacrifice your future security for short-term excitement.",
-      "why_it_matters": "Picking a good financial advisor is crucial for building wealth over time, rather than just guessing at stocks. A professional helps align investments with life goals, reducing the stress and mistakes that come with DIY investing.",
-      "other_side": "Many people prefer managing their own money to save on advisory fees. They believe they can achieve similar results by following simple index funds without needing personalized guidance."
-    },
-    {
-      "headline": "Holiday Shopping Rush Highlights Non-Stop Market Activity",
-      "summary": "The busiest weekend for holiday shopping demonstrates that commercial and financial news cycles continue relentlessly even when traditional markets are closed. This period underscores the constant flow of consumer data and retail performance metrics that drive broader economic analysis and market sentiment.",
+      "headline": "Cerebras Systems vs. SoundHound AI: Which Stock Is a Better Buy?",
+      "summary": "Investors are weighing hardware providers against software innovators in the AI sector. Choosing between Cerebras Systems (NASDAQ:CBRS) and SoundHound AI (NASDAQ:SOUN) involves deciding which part of the AI stack offers better returns for 2027.",
       "source": "Biztoc.com",
-      "original_title": "Busiest Weekend For Holiday Shopping — The news doesn't stop when markets close.",
-      "context": "Holiday shopping refers to the intense period of consumer spending during November and December, driven by gifts, travel, and seasonal sales. Even though the stock market is closed on weekends and holidays, retailers are constantly collecting data on what people are buying, how much they are spending, and which products are popular. This continuous flow of information allows economists and analysts to predict how the entire economy is performing, since consumer spending makes up a huge part of national wealth. The \"non-stop\" nature of this activity means that financial news never truly sleeps, as every sale recorded contributes to the bigger picture of economic health.",
-      "why_it_matters": "Holiday shopping spikes provide real-time data on consumer health, even when stock markets are closed. This constant stream of retail info helps economists predict future economic trends and investor sentiment quickly.",
-      "other_side": "Some analysts warn that holiday sales numbers can be misleading due to heavy discounting. They argue that low prices don’t always mean strong demand, potentially skewing economic forecasts."
+      "original_title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+      "context": "Context pending.",
+      "why_it_matters": "Analysis pending.",
+      "other_side": "Many experts warn that picking just one winner in such a fast-changing tech race is very risky. New inventions could make today’s top companies look old and useless overnight."
+    },
+    {
+      "headline": "Motley Fool Tips 2 Undervalued ASX Stocks for High Growth",
+      "summary": "Experts identify two undervalued ASX stocks tipped to grow up to 128% in the next 12 months, viewing them as exciting investment opportunities in the current market.",
+      "source": "Motley Fool Australia",
+      "original_title": "2 undervalued ASX stocks tipped to grow up to 128% in the next 12 months",
+      "context": "Context pending.",
+      "why_it_matters": "Financial tips like this encourage everyday people to put their savings into businesses that seem ignored by the crowd. If those bets pay off, it could help ordinary folks build wealth outside of traditional stock markets.",
+      "other_side": "Skeptics point out that \"undervalued\" stocks are often cheap for good reasons, like poor performance or hidden problems. Betting on high growth can lead to massive losses if the companies fail to deliver results."
+    },
+    {
+      "headline": "AI Investor Lost $30 Billion Betting on AI, Shares Advice for Sisters",
+      "summary": "Leopold Aschenbrenner has bet billions of dollars that artificial intelligence will remake the economy faster than almost anyone expects, but suffered significant losses. He shares surprising advice for his younger sisters regarding studying classics despite his tech-heavy investments.",
+      "source": "Biztoc.com",
+      "original_title": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics",
+      "context": "Context pending.",
+      "why_it_matters": "Even the biggest tech believers can lose billions, showing that predicting the future of artificial intelligence is incredibly hard. This reminds us that no matter how smart you are, luck and timing play a huge role in success.",
+      "other_side": "His advice to study classics suggests that deep human thinking matters more than just technical skills. However, some might argue that focusing on history ignores the practical tools needed to survive in a digital world."
+    },
+    {
+      "headline": "Obi Vows to Fight Corruption and Raise Power Generation in 2027 Campaign",
+      "summary": "NDC presidential candidate Peter Obi promises to fight corruption, raise power generation to 10,000MW and build a health centre in every ward if elected in 2027.",
+      "source": "The Punch",
+      "original_title": "2027: Obi vows to fight corruption, raise power generation to 10,000MW",
+      "context": "Context pending.",
+      "why_it_matters": "Promises to fix power shortages and stop corruption directly impact daily life, from turning on lights to trusting public officials. If these goals are met, citizens could enjoy a more reliable and fair society with better healthcare access.",
+      "other_side": "Voters often hear similar promises every election cycle without seeing real change, leading to deep distrust. Critics say that without concrete plans, these pledges are just empty words meant to win votes."
+    },
+    {
+      "headline": "GPU Prices Soar 7% Worldwide as Black Friday Fails to Deliver Discounts",
+      "summary": "GPU prices have climbed for the fourth consecutive month, with most current-generation graphics cards now selling for around 50% above MSRP on average. Black Friday failed to deliver meaningful discounts, while the RTX 5090 was the only major exception.",
+      "source": "Notebookcheck.net",
+      "original_title": "RTX 5090 prices finally drop, but other GPUs climb another 7 % worldwide",
+      "context": "Context pending.",
+      "why_it_matters": "Rising prices for gaming computers mean hobbyists and professionals alike are paying more for essential tools. This trend highlights a shortage of key parts, which can slow down innovation in games, art, and even scientific research.",
+      "other_side": "Some consumers argue that waiting for sales is pointless because prices never truly drop anymore. Others suggest that buying older models is a smarter financial choice since new features offer diminishing returns."
     }
   ]
 }
