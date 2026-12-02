@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "HSBC Reshuffles India Operations, Hundreds of Finance Roles Hit",
-      "summary": "HSBC Holdings Plc is reorganizing its operations in India, affecting several hundred finance roles across various locations. The bank aims to streamline costs and increase the adoption of artificial intelligence technologies.",
-      "source": "Economictimes.com",
-      "original_title": "HSBC reshuffles India operations, hundreds of roles may be hit",
-      "context": "Context pending.",
-      "why_it_matters": "This shows how big banks are using robots and smart software to do jobs humans used to do. It means fewer people might get hired for simple office tasks, but it could make banking faster and cheaper for customers in the long run.",
-      "other_side": "Critics worry that losing hundreds of jobs hurts local communities and families. They also fear that relying too much on AI can lead to mistakes that hurt regular people who need help."
+      "headline": "Rupee Surge Hits Indian IT Sector as Nifty Falls 2%",
+      "summary": "The sharp appreciation of the rupee against the US dollar, moving below 93 per dollar, has created a significant headwind for Indian IT exporters. This currency movement weighed heavily on market sentiment, causing the Nifty IT index to drop by 2% with Tech Mahindra among the top losers.",
+      "source": "Business Standard",
+      "original_title": "[Business Standard] Nifty IT falls 2% as rupee, AI rally weigh on sentiment; TechM top loser",
+      "context": "Imagine a company in India that writes computer code for clients in the United States, but they get paid in US dollars. When the Indian currency (the rupee) becomes stronger compared to the dollar, those dollars are worth less when converted back into rupees, meaning the company earns less money overall. This drop in expected profit causes investors to sell their shares in these technology companies, driving down their stock prices. Essentially, a shift in global money values is squeezing the profits of Indian tech firms, making them less attractive to buyers right now.",
+      "why_it_matters": "When the Indian rupee gets stronger, it hurts companies that sell services to other countries. These businesses earn money in dollars but pay their workers in rupees. If the dollar buys fewer rupees, those companies make less profit, which can lead to lower stock prices and slower growth for the whole tech sector.",
+      "other_side": "A stronger rupee is actually good news for India's importers. It makes buying foreign goods like oil or electronics cheaper, which helps control inflation and lowers costs for everyday consumers and businesses that rely on imported materials."
     },
     {
-      "headline": "RBI Governor Urges Banks to Build Relationships with MSMEs for Growth",
-      "summary": "RBI governor Sanjay Malhotra underscored the importance of fostering strong bonds between banks and MSMEs. He urged these enterprises to broaden their horizons beyond local markets and take advantage of existing FTAs.",
-      "source": "Economictimes.com",
-      "original_title": "Banks should build relationships, MSMEs must look international for growth- RBI governor",
-      "context": "Context pending.",
-      "why_it_matters": "Small businesses are the backbone of many economies, so helping them grow creates more jobs and keeps money inside local neighborhoods. By pushing these small shops to sell globally, the country can become richer and more stable for everyone.",
-      "other_side": "Some argue that forcing small owners to compete internationally is too stressful and risky. They might not have the money or skills to handle foreign markets, which could cause their businesses to fail instead of grow."
+      "headline": "NZ Sharemarket Rises 0.6% Despite Tech Sell-Off Nervousness",
+      "summary": "The S&P/NZX 50 Index closed at 14,032.31, gaining 85.12 points or 0.61%, showing resilience despite broader nervousness in tech stocks. Market participants remained cautiously optimistic as the index managed to post gains amidst global volatility.",
+      "source": "New Zealand Herald",
+      "original_title": "[New Zealand Herald] NZ sharemarket up 0.6% despite ‘nervousness’ of tech sell-offs – Market close",
+      "context": "The New Zealand stock market is like a barometer for how well local businesses are doing, and today it rose slightly even though many people were nervous about technology stocks falling globally. Tech companies often move together because they rely on similar economic conditions, so fear in one area usually spills over into others. However, investors here stayed cautious but optimistic, buying into other stable sectors which helped keep the overall market index from crashing. It shows that while global tech worries are real, local markets can still find pockets of strength and resilience amidst the chaos.",
+      "why_it_matters": "The New Zealand stock market showing gains despite global worry is a sign of local resilience. It suggests that investors still believe in the country's economy even when tech stocks elsewhere are struggling. This stability can encourage more investment and keep borrowing costs from spiking.",
+      "other_side": "This optimism might be misplaced if the global tech slump spreads further. Investors could be ignoring warning signs, leading to a sharp drop later if international economic problems hit New Zealand harder than expected."
     },
     {
-      "headline": "Turkish Economy Faces Busy Year-End with Budget and Wage Talks",
-      "summary": "Türkiye's economic agenda is heading into a busy final month of the year, with attention focused on the 2027 budget, minimum wage negotiations and key data releases.",
-      "source": "Daily Sabah",
-      "original_title": "Turkish economy faces busy year-end with budget, wage talks, key data",
-      "context": "Context pending.",
-      "why_it_matters": "How a country pays its workers and plans its spending next year sets the stage for its future health. If leaders agree on fair wages and smart budgets, citizens will have more security and trust in the government’s ability to manage resources.",
-      "other_side": "Opponents often say that raising wages increases costs for businesses, which can lead to higher prices for everyday goods. There is also fear that political arguments over money can stall progress and hurt the economy further."
+      "headline": "India's Manufacturing PMI Hits 9-Month High Driven by Strong Demand",
+      "summary": "India's manufacturing PMI rose to 55.7 in November, marking its highest level in nine months and signaling robust demand, production growth, and hiring expansion. The acceleration from October's 54.7 reading highlights strengthening economic momentum in the manufacturing sector.",
+      "source": "BusinessLine",
+      "original_title": "[BusinessLine] PMI hits 9 month high in November; Manufacturing sector accelerates: S&P Global report",
+      "context": "The Manufacturing PMI is a simple scorecard that tells us if factories are expanding or shrinking; anything above 50 means growth, and India’s score hit a nine-month high of 55.7. This number goes up when factories are producing more goods and hiring more workers because customers are buying them. A rising score signals that the economy is gaining momentum, as strong demand encourages businesses to invest and grow rather than cut back. This indicates that India’s industrial sector is currently healthy and expanding at a faster pace than it has been all year.",
+      "why_it_matters": "High manufacturing numbers mean factories are making more stuff and hiring more people. This creates jobs and boosts income for families across India. Strong production also signals that the country’s industrial engine is running well, which attracts more business investment.",
+      "other_side": "Rapid growth can sometimes lead to overcrowded factories and stretched resources. If demand slows down suddenly, these companies might be left with too much product and could have to cut jobs quickly, causing instability."
     },
     {
-      "headline": "Trump Economic Adviser Insists Inflation Is Way Down Amid Tariff Pressures",
-      "summary": "Director of the National Economic Council Kevin Hassett insisted Sunday that inflation has come way down after being pressed over new tariffs by Nancy Cordes.",
-      "source": "The Daily Caller",
-      "original_title": "Trump Economic Adviser Insists Inflation Is ‘Way Down’ As Nancy Cordes Presses Him On Tariffs",
-      "context": "Context pending.",
-      "why_it_matters": "When leaders claim inflation is under control while adding taxes on imports, it confuses shoppers about what to expect at the store. This disconnect can make people feel like they are being misled about their own financial struggles.",
-      "other_side": "Supporters believe that new tariffs protect local makers from cheap foreign goods, which should eventually lower prices. They argue that short-term bumps are worth it for long-term national strength and job creation."
+      "headline": "Dr Reddy’s Resumes Semaglutide Supply After Validation Completion",
+      "summary": "Dr Reddy’s Laboratories has informed the BSE that validation activities for its semaglutide product are complete, allowing it to resume supply. The company expects the diabetes and weight-loss drug to become available across markets in the near future.",
+      "source": "BusinessLine",
+      "original_title": "[BusinessLine] Dr Reddy’s resumes supply of semaglutide",
+      "context": "Semaglutide is a popular medication used to treat diabetes and help with weight loss, and Dr Reddy’s is a major pharmaceutical company that makes generic versions of such drugs. Before selling the medicine again, the company had to complete \"validation,\" which is a strict safety check to ensure their version works exactly like the original branded drug. Once regulators confirmed their product was safe and effective, the company was allowed to resume sending it to stores and hospitals. This news is important because it increases the supply of a highly sought-after drug, potentially lowering costs for patients.",
+      "why_it_matters": "Getting the weight-loss drug back on shelves gives patients another choice for treatment. More competition usually means better prices and wider availability for people who need it. This also boosts the company’s revenue and shows they can meet strict safety standards.",
+      "other_side": "Critics worry that rushing drugs back to market might skip important long-term safety checks. There is also concern that increased supply won’t necessarily lower prices enough for average customers, leaving them with high medical bills."
     },
     {
-      "headline": "Nevis Weighs $1 Billion Tax-Free Zone Pitched by Bitcoin Investor",
-      "summary": "Nevis's potential tax-free zone could reshape its economy, sparking debates on governance, environmental impact, and economic diversification as Bitcoin investor Olivier Janssens pitches the initiative.",
-      "source": "Crypto Briefing",
-      "original_title": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor Olivier Janssens",
-      "context": "Context pending.",
-      "why_it_matters": "Creating a special zone for crypto investors could bring huge amounts of new money into a small island nation quickly. This sudden wealth could build better roads and schools, but it might also change the culture and environment forever.",
-      "other_side": "Environmental groups worry that mining digital coins uses too much electricity and harms nature. Local residents may also lose control of their land and face rising costs that push them out of their own homes."
+      "headline": "India's GST Collection Surges 27% to Rs 2.16 Lakh Crore in November",
+      "summary": "Goods and Services Tax (GST) collections hit a remarkable Rs 2.16 lakh crore in November 2026, representing a year-on-year growth of 27.2%. Revenue from imports surged alongside robust domestic collections, while refunds also doubled compared to the previous year.",
+      "source": "The Times of India",
+      "original_title": "[The Times of India] India's gross GST collection rises over 27% to Rs 2.16 lakh crore in November, refunds double from last year",
+      "context": "Goods and Services Tax (GST) is a single tax collected by the government on almost everything you buy, replacing many older, confusing taxes. In November, India collected a record amount of this tax, which is a huge sign that people and businesses are spending more money than usual. When sales go up, the government gets more revenue, which it can then use to build roads, schools, and other public services. This surge suggests that the Indian economy is active and growing, with robust consumer confidence driving purchases across the country.",
+      "why_it_matters": "Huge tax collections show that the Indian economy is growing fast and people are spending more money. This extra cash allows the government to build roads, schools, and hospitals without borrowing heavily. It reflects a healthy, active economy where businesses are reporting their sales accurately.",
+      "other_side": "High taxes can squeeze small businesses and everyday shoppers if not managed carefully. If the cost of living rises because of these funds being used elsewhere, regular people might feel the pinch in their daily budgets."
     },
     {
-      "headline": "Cerebras Systems vs. SoundHound AI: Which Stock Is a Better Buy?",
-      "summary": "Investors are weighing hardware providers against software innovators in the AI sector. Choosing between Cerebras Systems (NASDAQ:CBRS) and SoundHound AI (NASDAQ:SOUN) involves deciding which part of the AI stack offers better returns for 2027.",
-      "source": "Biztoc.com",
-      "original_title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "context": "Context pending.",
-      "why_it_matters": "Analysis pending.",
-      "other_side": "Many experts warn that picking just one winner in such a fast-changing tech race is very risky. New inventions could make today’s top companies look old and useless overnight."
+      "headline": "Trump-Backed Crypto Plunges 50% as Investors Face Lock-Up Until 2028",
+      "summary": "A cryptocurrency token linked to Donald Trump plummeted by 50% over a weekend, wiping out approximately $1.8 billion in investor value. The situation is exacerbated by restrictions preventing most investors from selling their holdings until 2028, leading to significant financial losses.",
+      "source": "Yahoo Finance",
+      "original_title": "[Slashdot.org] ‘I already wrote it off to zero’: Trump-backed crypto plunges by 50% in a weekend — most investors can’t sell until 2028 - Yahoo Finance",
+      "context": "Donald Trump launched his own cryptocurrency token, which is a digital currency linked to his brand, but its value crashed by half in just two days. Many investors who bought the token early are now stuck because they cannot sell their coins until the year 2028 due to legal lock-up periods designed to prevent immediate dumping. This sudden loss of value has erased billions of dollars from investors' portfolios, leaving them with assets they cannot easily access or convert back to cash. It highlights the extreme risk and volatility inherent in political cryptocurrencies, where value can disappear overnight with no way out for trapped investors.",
+      "why_it_matters": "This crash shows how risky political cryptocurrencies can be for ordinary investors. Losing half your money instantly proves that these tokens are not stable savings accounts. It warns everyone that hype-driven investments can vanish overnight, especially when you cannot sell them when things go wrong.",
+      "other_side": "Supporters argue that this is just normal volatility in a new, unregulated market. They believe that holding onto the token until 2028 could pay off huge rewards if the project succeeds long-term, framing the loss as a temporary dip."
     },
     {
-      "headline": "Motley Fool Tips 2 Undervalued ASX Stocks for High Growth",
-      "summary": "Experts identify two undervalued ASX stocks tipped to grow up to 128% in the next 12 months, viewing them as exciting investment opportunities in the current market.",
-      "source": "Motley Fool Australia",
-      "original_title": "2 undervalued ASX stocks tipped to grow up to 128% in the next 12 months",
-      "context": "Context pending.",
-      "why_it_matters": "Financial tips like this encourage everyday people to put their savings into businesses that seem ignored by the crowd. If those bets pay off, it could help ordinary folks build wealth outside of traditional stock markets.",
-      "other_side": "Skeptics point out that \"undervalued\" stocks are often cheap for good reasons, like poor performance or hidden problems. Betting on high growth can lead to massive losses if the companies fail to deliver results."
+      "headline": "Australia's Real Estate Downturn Slashes Stamp Duty Revenue",
+      "summary": "A cooling property market in Australia has resulted in the loss of hundreds of millions of dollars in state stamp duty revenue. This downturn exposes weaknesses in the economy, compounded by falling iron-ore prices which traditionally provide a reliable cash source for state coffers.",
+      "source": "ABC News (AU)",
+      "original_title": "[ABC News (AU)] Real estate downturn exposes weakness in Australia's strongest economy",
+      "context": "In Australia, states make a lot of money from \"stamp duty,\" which is a fee paid when someone buys or sells a house. Because fewer houses are being sold due to a cooling property market, governments are losing hundreds of millions in this specific revenue stream. This problem is made worse because Australia also relies on selling iron ore, and lower prices for that metal mean even less money coming in from exports. Together, these two drops expose weaknesses in the state budgets, forcing officials to look for new ways to fund public services without relying solely on housing and mining booms.",
+      "why_it_matters": "Falling house prices mean the government is losing money from property taxes. This forces leaders to find new ways to pay for public services like healthcare and transport. It highlights a bigger problem where states rely too heavily on one source of income.",
+      "other_side": "Some experts say this downturn is a good thing because it makes homes more affordable for first-time buyers. Lower property values can cool down an overheated market, preventing a bigger bubble from bursting later."
     },
     {
-      "headline": "AI Investor Lost $30 Billion Betting on AI, Shares Advice for Sisters",
-      "summary": "Leopold Aschenbrenner has bet billions of dollars that artificial intelligence will remake the economy faster than almost anyone expects, but suffered significant losses. He shares surprising advice for his younger sisters regarding studying classics despite his tech-heavy investments.",
-      "source": "Biztoc.com",
-      "original_title": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics",
-      "context": "Context pending.",
-      "why_it_matters": "Even the biggest tech believers can lose billions, showing that predicting the future of artificial intelligence is incredibly hard. This reminds us that no matter how smart you are, luck and timing play a huge role in success.",
-      "other_side": "His advice to study classics suggests that deep human thinking matters more than just technical skills. However, some might argue that focusing on history ignores the practical tools needed to survive in a digital world."
+      "headline": "PwC Partners with Amazon to Launch AI-Focused Cloud Business Unit",
+      "summary": "Professional services firm PwC has signed a three-year deal with Amazon Web Services to launch the Intelligent Cloud Group, a new business unit aimed at embedding artificial intelligence into operations. This strategic move aligns with the company's shift towards hiring more engineers alongside consultants.",
+      "source": "The Times of India",
+      "original_title": "[The Times of India] Months after PwC's US chief said that the company is hiring fewer consultants and more engineers, the company has signed a 3-year deal to use Amazon's agents to ...",
+      "context": "PwC is a massive professional services firm that helps other businesses with accounting, consulting, and strategy, while Amazon Web Services (AWS) is the cloud computing arm of Amazon that provides internet-based computing power. They have partnered to create a new unit focused on artificial intelligence, which means combining PwC’s business expertise with Amazon’s powerful AI technology tools. The goal is to help client companies use AI to automate tasks and make better decisions within their existing operations. This partnership reflects a broader trend where traditional business advisors are teaming up with tech giants to stay relevant in an increasingly digital world.",
+      "why_it_matters": "Combining AI skills with business advice helps companies work faster and smarter. This partnership means big firms can use artificial intelligence to save money and improve decisions. It sets a trend where technology and consulting merge to create more efficient workplaces.",
+      "other_side": "Critics fear this will lead to job cuts as machines replace human consultants. There is also concern that relying on one giant cloud provider like Amazon could give them too much power over how businesses operate and store their data."
     },
     {
-      "headline": "Obi Vows to Fight Corruption and Raise Power Generation in 2027 Campaign",
-      "summary": "NDC presidential candidate Peter Obi promises to fight corruption, raise power generation to 10,000MW and build a health centre in every ward if elected in 2027.",
-      "source": "The Punch",
-      "original_title": "2027: Obi vows to fight corruption, raise power generation to 10,000MW",
-      "context": "Context pending.",
-      "why_it_matters": "Promises to fix power shortages and stop corruption directly impact daily life, from turning on lights to trusting public officials. If these goals are met, citizens could enjoy a more reliable and fair society with better healthcare access.",
-      "other_side": "Voters often hear similar promises every election cycle without seeing real change, leading to deep distrust. Critics say that without concrete plans, these pledges are just empty words meant to win votes."
+      "headline": "Korea Fintech Week 2026 Draws Over 1,000 Visitors Amid Industry Growth",
+      "summary": "The 'Korea Fintech Week 2026' event hosted over 1,000 visitors and featured participation from 140 domestic and international fintech companies. Organized under the theme 'Beyond Finance, Into the Future,' the event highlighted the rapid evolution of the financial technology sector in South Korea.",
+      "source": "Besuccess.com",
+      "original_title": "[Besuccess.com] 제2서울핀테크랩·서울핀테크랩, ‘코리아 핀테크 위크 2026’ 공동부스 운영…방문객 1000명 돌파",
+      "context": "Fintech refers to financial technology, which includes apps and systems that change how we handle money, like mobile banking or investment platforms. South Korea recently held a large event called Korea Fintech Week, attracting over 1,000 visitors and 140 companies to showcase these innovations. The theme \"Beyond Finance\" suggests that these technologies are moving past simple transactions to integrate deeply into daily life and future industries. This gathering highlights South Korea’s rapid evolution in the tech sector, positioning itself as a key player in shaping the next generation of financial tools.",
+      "why_it_matters": "Big events like this show that South Korea is becoming a leader in financial technology. It brings together ideas and money to create better banking apps and payment systems. This growth attracts global talent and keeps the country competitive in the digital age.",
+      "other_side": "Rapid tech growth can leave older generations behind who don’t understand digital banking. There are also risks regarding data privacy and security if new financial tools are built too quickly without proper safeguards."
     },
     {
-      "headline": "GPU Prices Soar 7% Worldwide as Black Friday Fails to Deliver Discounts",
-      "summary": "GPU prices have climbed for the fourth consecutive month, with most current-generation graphics cards now selling for around 50% above MSRP on average. Black Friday failed to deliver meaningful discounts, while the RTX 5090 was the only major exception.",
-      "source": "Notebookcheck.net",
-      "original_title": "RTX 5090 prices finally drop, but other GPUs climb another 7 % worldwide",
-      "context": "Context pending.",
-      "why_it_matters": "Rising prices for gaming computers mean hobbyists and professionals alike are paying more for essential tools. This trend highlights a shortage of key parts, which can slow down innovation in games, art, and even scientific research.",
-      "other_side": "Some consumers argue that waiting for sales is pointless because prices never truly drop anymore. Others suggest that buying older models is a smarter financial choice since new features offer diminishing returns."
+      "headline": "Fiji Finance Minister Defends $252k Travel Expenditure",
+      "summary": "Fiji's Finance Minister has defended a $252,133 travel bill incurred by four board members of the FNPF, stating that most overseas trips were for legitimate business purposes. The defense comes following scrutiny and calls for explanation from the Fiji Public Service Association.",
+      "source": "Fiji Sun Online",
+      "original_title": "[Fiji Sun Online] Finance Minister defends $252,133 FNPF travel bill",
+      "context": "Fiji’s Finance Minister faced backlash after it was revealed that four board members of the national pension fund spent $252,000 on travel expenses. Critics argued that this amount was excessive and questioned whether the trips were necessary for official business, leading to demands for transparency. The minister defended the spending by stating that most of the overseas trips were legitimate and required for proper governance and oversight of the pension fund. This situation underscores the tension between public accountability and executive decision-making, especially when taxpayer-funded organizations are involved.",
+      "why_it_matters": "This situation tests whether leaders are held to the same rules as regular citizens. If officials spend large sums on travel without clear proof, it erodes trust in government. It forces the public to demand transparency and better oversight of taxpayer money.",
+      "other_side": "Defenders argue that international meetings are necessary for doing business and securing deals. They claim that restricting travel would hurt Fiji’s ability to attract investment and maintain important global relationships."
     }
   ]
 }
