@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Nvidia CEO Jensen Huang Faces Congressional Scrutiny on Security and Export Controls",
-      "summary": "Nvidia CEO Jensen Huang is set to appear before Capitol Hill for questioning regarding national security concerns, export control compliance, and alleged ties to a suspected Chinese spy. This high-profile hearing highlights increasing governmental oversight over the semiconductor giant's global operations and supply chain.",
-      "source": "BusinessLine",
-      "original_title": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill as probes begin",
-      "context": "Nvidia is the company that makes the powerful computer chips, called GPUs, which are essential for running modern artificial intelligence programs. Because these chips are so advanced and useful for military or surveillance technology, the US government strictly controls who can buy them to prevent enemies like China from getting a technological edge. Jensen Huang, the CEO, is being questioned because officials suspect he may have broken these strict rules by selling chips to unauthorized buyers or failing to properly check his customers' identities. This hearing represents a growing tension between global business profits and national security, showing how deeply intertwined technology and geopolitics have become.",
-      "why_it_matters": "The US government is getting stricter about who gets to buy advanced computer chips from Nvidia. This could slow down tech progress in other countries and change how global trade works for electronics.",
-      "other_side": "Some argue that these strict rules hurt American companies by cutting off big sales markets. They believe this might push other nations to build their own chip industries faster."
-    },
-    {
-      "headline": "Anthropic Plans Major Announcement on Post-Quantum Encryption Security",
-      "summary": "AI company Anthropic is expected to reveal critical details regarding potential vulnerabilities in cryptographic technology designed to protect data against future quantum computing threats. This announcement underscores the urgent industry shift toward post-quantum cryptography standards.",
-      "source": "BusinessLine",
-      "original_title": "Anthropic plans announcement around the security of post-quantum encryption",
-      "context": "Encryption is like a digital lock that keeps your private messages and bank details safe from hackers, relying on complex math problems that are currently too hard for computers to solve quickly. However, scientists believe that \"quantum computers\"—a new type of super-fast machine—will eventually be powerful enough to break these standard locks in seconds. Anthropic, an AI company, is warning us now so that we can build new, stronger mathematical locks, known as post-quantum cryptography, before those future quantum computers arrive. This announcement is critical because it gives companies time to upgrade their security systems before they become vulnerable to this coming technological shift.",
-      "why_it_matters": "Computers are getting so fast that they could break current digital locks used to protect passwords and money. Anthropic’s news warns us we need new, stronger locks before quantum computers become common.",
-      "other_side": "Critics say the panic over quantum threats is exaggerated and too expensive. They worry that changing security systems now wastes time and money on a problem that isn't here yet."
-    },
-    {
-      "headline": "Phishing Operator Targeting US Banks Exposed by Malware on Own Devices",
-      "summary": "A sophisticated phishing campaign utilizing 818 domains to target customers of over 170 U.S. banks was exposed after malware infected the attacker's own computers. The incident, linked to cybersecurity firm KELA, occurred just before the holiday shopping season, highlighting persistent risks in financial sector digital infrastructure.",
+      "headline": "US Tech Startups Targeted by Crypto Investment Scams",
+      "summary": "The FBI has warned that criminals are posing as European venture capitalists to defraud US tech startups. These impostors conduct months-long investment talks before stealing cryptocurrency from their victims.",
       "source": "Help Net Security",
-      "original_title": "Phishing operator targeting US banks exposed by malware on his own computers",
-      "context": "Phishing is a common cybercrime where scammers send fake emails that look like they come from real banks to trick people into giving away their passwords and credit card numbers. In this specific case, a criminal group created hundreds of fake websites to steal data from customers of many different US banks, aiming to hit victims right before the busy holiday shopping season. The operation was accidentally exposed not because the police caught them, but because malware (harmful software) infected the criminals' own computers, allowing cybersecurity experts to see their plans. This incident highlights that even sophisticated thieves can make simple mistakes, and it shows how dangerous these coordinated attacks are to everyday financial safety.",
-      "why_it_matters": "Hackers tried to steal bank info from millions of people but failed because their own computers got infected. This shows that even smart criminals make sloppy mistakes that can expose them.",
-      "other_side": "Some experts argue that blaming one hacker doesn't fix the real problem. They say banks still need to improve their own defenses to stop future attacks."
+      "original_title": "[Help Net Security] US startups chasing funding are lured to Europe and robbed of crypto — Criminals posing as European venture capitalists are targeting US tech startups with months-long investment talks that end in stolen cryptocurrency, the FBI has warned. The impostors use public information from investment websites or conferences to identify p…",
+      "context": "Context pending.",
+      "why_it_matters": "This shows that scammers are getting smarter and more patient, using long fake conversations to trick young companies out of their money. If startups lose their investment cash to crypto theft, it could slow down innovation and make founders wary of taking outside help.",
+      "other_side": "Some might argue that strict verification steps during funding talks would easily stop these fakes, placing the blame on the victims for not doing enough homework rather than just the criminals."
     },
     {
-      "headline": "Canadian Government Detects AI-Powered Cyberattack on Public Networks",
-      "summary": "Canadian authorities have confirmed an AI-assisted cyberattack on government networks that caused temporary unavailability of certain public services and websites. While the perpetrator remains unidentified, the use of artificial intelligence in state-level or criminal cyber operations marks a significant escalation in digital threat tactics.",
-      "source": "Biziday.ro",
-      "original_title": "Guvernul canadian anunță că a detectat un atac cibernetic asupra rețelelor sale informatice, realizat cu ajutorul AI, pe parcursul ultimelor săptămâni. Populația, avertizată că unele site-uri și servicii publice vor fi indisponibile temporar.",
-      "context": "Cyberattacks involve hackers trying to break into computer networks to steal information or disrupt services, but traditionally these attacks were carried out by humans writing code manually. Recently, attackers began using Artificial Intelligence to automate and speed up these intrusions, making the attacks smarter and harder to detect in real-time. Canadian authorities found that an AI-assisted attack temporarily knocked out some public government websites and services, marking a scary new step where machines help machines cause damage. This event signals that the era of human-only hacking is ending, and governments must now defend against automated threats that can adapt and evolve faster than ever before.",
-      "why_it_matters": "Hackers are now using AI to attack government websites, making it harder for humans to stop them. This marks a scary new step where machines fight machines in cyberspace.",
-      "other_side": "Others point out that governments also use AI for good things like finding bugs. They worry that focusing only on the threat ignores how AI helps protect us too."
-    },
-    {
-      "headline": "PwC Partners with AWS to Embed AI into Operations via New Cloud Group",
-      "summary": "Professional services firm PwC has signed a three-year deal with Amazon Web Services to launch the Intelligent Cloud Group, aiming to integrate artificial intelligence deeply into various business operations. This strategic move reflects the broader industry trend of consulting firms pivoting from traditional staffing to heavy engineering and AI deployment.",
+      "headline": "Warren Buffett Dies at 96; Tech Leaders Pay Tribute",
+      "summary": "Billionaire investor Warren Buffett has passed away at age 96, prompting tributes from major technology industry figures including Microsoft CEO Satya Nadella and Google CEO Sundar Pichai. His death marks a significant moment for both finance and the tech sectors he influenced.",
       "source": "The Times of India",
-      "original_title": "Months after PwC's US chief said that the company is hiring fewer consultants and more engineers, the company has signed a 3-year deal to use Amazon's agents to ...",
-      "context": "PwC is a massive global company that traditionally helped other businesses by providing accountants, auditors, and general management advice. Amazon Web Services (AWS) is Amazon’s cloud computing division, which provides the internet infrastructure and tools needed to run software and store data. By partnering, PwC is moving beyond just giving advice and will actually use AWS’s technology to build and install complex AI systems for its clients. This shift reflects a broader trend where consulting firms are becoming more technical, proving that simply telling a company what to do is no longer enough; they must also have the engineering skills to implement those changes themselves.",
-      "why_it_matters": "Big consulting firms are teaming up with cloud giants to put AI into everyday business work. This means companies will rely more on automated tools to do tasks that used to take many people hours.",
-      "other_side": "Workers fear this partnership will lead to massive job cuts in traditional consulting roles. They worry that human expertise will be replaced by cold, automated code."
+      "original_title": "[The Times of India] Billionaire investor and philanthropist Warren Buffett dies at 96: Microsoft’s Satya Nadella, Airbnb’s Brian Chesky, and other tech leaders pay tribute — Warren Buffett, the renowned billionaire investor and philanthropist, passed away at the age of 96. Leaders from the technology industry shared heartfelt tributes, highlighting his wisdom and generosity. Microsoft CEO Satya Nadella and Google CEO Sundar Picha…",
+      "context": "Context pending.",
+      "why_it_matters": "Warren Buffett was a giant in the finance world who influenced how many people think about saving and investing. His passing marks the end of an era, reminding everyone that even the most successful leaders eventually leave us, which can shake confidence in traditional markets.",
+      "other_side": "Critics might say that his death won't change much because modern tech investors already operate very differently, making his old-school advice less relevant to today's fast-moving digital economy."
     },
     {
-      "headline": "Indian IT Sector Slumps 2% as Rupee Strength and AI Hype Create Mixed Sentiment",
-      "summary": "India's Nifty IT index fell by 2% as a sharp appreciation of the rupee against the dollar created headwinds for major tech exporters like TCS and Infosys. Simultaneously, market sentiment was weighed down by volatility surrounding AI-related stock movements, impacting top performers such as Tech Mahindra.",
-      "source": "Business Standard",
-      "original_title": "Nifty IT falls 2% as rupee, AI rally weigh on sentiment; TechM top loser",
-      "context": "India’s IT sector consists of large companies that provide software services to clients all over the world, meaning they earn money in US dollars but pay their workers in Indian rupees. When the Indian rupee becomes stronger compared to the dollar, these companies earn less actual value when they convert their foreign earnings back home, which hurts their profits. At the same time, investors are nervous about the stock market because the excitement around AI companies has led to wild price swings, causing uncertainty across the entire tech industry. This combination of currency issues and market volatility has caused the overall value of India’s top tech stocks to drop, showing how global economic forces directly impact local industries.",
-      "why_it_matters": "India’s tech stock market dropped because its currency got stronger and investors got nervous about AI hype. This shows how quickly global money flows can affect local job markets and company values.",
-      "other_side": "Some analysts think the drop is just a normal pause in the market cycle. They believe the long-term growth for Indian tech remains strong despite short-term dips."
+      "headline": "Shipmill 0.210.1 Released as Open-Source AI Software Factory",
+      "summary": "The open-source AI software factory Shipmill has released version 0.210.1 for GitHub integration. This update enables agents to triage issues, land pull requests, and manage release lanes for policy-based publishing and deployment.",
+      "source": "Pypi.org",
+      "original_title": "[Pypi.org] shipmill 0.210.1 — The open-source AI software factory for GitHub: agents triage issues and land pull requests, and release lanes publish, deploy, and roll back by policy",
+      "context": "Context pending.",
+      "why_it_matters": "This update makes it easier for computer programs to fix themselves and launch new features without human help. It speeds up software development, allowing teams to release better tools faster while reducing the chance of human error.",
+      "other_side": "Some experts worry that letting AI handle code changes automatically could introduce hidden bugs or security holes if the system makes a wrong decision without a person checking first."
     },
     {
-      "headline": "Sergey Brin Surpasses Zuckerberg as World's Fourth Richest Amid Google Stock Surge",
-      "summary": "Google co-founder Sergey Brin became the world's fourth-richest person after Alphabet shares jumped 5%, adding $10 billion to his wealth in less than a day. This rapid valuation increase displaced Mark Zuckerberg from the spot, reflecting intense investor confidence in Google's technological and commercial trajectory.",
+      "headline": "Fireblocks Claims Major Reduction in Quantum-Safe Bitcoin Costs",
+      "summary": "Fireblocks reports a 95% reduction in computing costs for its quantum-safe Bitcoin scheme using an unaudited PQB method. However, users must submit transactions directly to willing miners under this new protocol operating within Bitcoin's existing rules.",
+      "source": "Cointelegraph",
+      "original_title": "[Cointelegraph] Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs — Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
+      "context": "Context pending.",
+      "why_it_matters": "Making Bitcoin safer from future supercomputers is crucial for keeping digital money secure over the long term. Lowering the cost of this protection means more people can use safe technology without paying extra fees.",
+      "other_side": "Skeptics point out that the method used hasn't been fully tested or audited by independent experts, meaning there could be unknown risks or flaws that haven't been discovered yet."
+    },
+    {
+      "headline": "Microsoft Outlook Outage Could Cost $500 Million",
+      "summary": "A nearly daylong outage affecting Microsoft Outlook and other M365 services may cost the company nearly $500 million, according to commercial business CEO Judson Althoff. Althoff admitted the company let the world down, noting that service credits will impact revenue growth.",
       "source": "The Times of India",
-      "original_title": "Sergey Brin replaces Mark Zuckerberg as the world's fourth-richest man, adds $10 billion to his wealth in less than 24 hours, as Google shares jumped 5% over holiday …",
-      "context": "Sergey Brin is one of the co-founders of Google, and his personal wealth is tied directly to the value of Alphabet Inc., the parent company that owns Google. When Google releases new products or shows strong performance, investors buy more shares of the company, driving up its stock price and instantly increasing Brin’s net worth. A recent surge in Google’s stock price added billions of dollars to his account in a single day, pushing him ahead of Mark Zuckerberg, the founder of Meta (Facebook), in the global rankings of richest people. This rapid change illustrates how volatile billionaire wealth can be, as it depends entirely on public confidence in the success of their respective tech empires.",
-      "why_it_matters": "Google’s value jumped so high that its co-founder became one of the richest people on Earth. This proves that investor confidence in big tech companies can create wealth very quickly.",
-      "other_side": "Critics argue that this wealth gap is unfair and distracting. They feel that billionaires getting richer while others struggle highlights deep economic inequality."
+      "original_title": "[The Times of India] The nearly daylong outage in November that took down Microsoft’s Outlook and other services could cost nearly $500 million, commercial business CEO Judson Althoff says: 'We let the world down' — Microsoft's recent outage affected Outlook and other Microsoft 365 services, disrupting operations for nearly a day. Judson Althoff stated that service credits would reduce Microsoft's revenue growth for this quarter. The estimated financial impact ranges bet…",
+      "context": "Context pending.",
+      "why_it_matters": "When major email services go down, businesses lose huge amounts of money and productivity every hour. This event proves how fragile our daily operations are when they rely entirely on one company's servers.",
+      "other_side": "Some argue that the financial loss is mostly due to poor internal planning at Microsoft, suggesting that better backup systems could have prevented such a massive hit to their profits."
     },
     {
-      "headline": "US Lawmaker Proposes Cutting H-1B Visa Cap to Boost Domestic Tech Employment",
-      "summary": "A bipartisan group including US lawmaker LaLota has proposed reducing the H-1B visa cap from 85,000 while expanding H-2 visas to improve job opportunities for American workers. This legislative push targets the core of the US tech labor market, potentially reshaping immigration policies critical to the technology sector's workforce.",
-      "source": "Business Standard",
-      "original_title": "H-1B visa cap: US lawmaker seeks cut from 85,000, expansion of H-2 visas",
-      "context": "The H-1B visa is a special permit that allows US companies to hire skilled foreign workers for specialized jobs, particularly in the tech industry, when they cannot find enough qualified Americans locally. Some politicians argue that this system unfairly takes jobs away from American workers and propose lowering the number of these visas available each year. Instead, they suggest expanding the H-2 visa, which is typically used for temporary agricultural or service work, though applying it to tech roles would be a significant policy shift. This debate highlights the ongoing struggle within the US labor market between protecting domestic jobs and maintaining access to global talent that drives innovation.",
-      "why_it_matters": "Lawmakers want to limit visas for foreign tech workers to give jobs to Americans first. This could change the makeup of the US tech workforce and force companies to hire locally.",
-      "other_side": "Tech leaders warn that cutting these visas will cause a labor shortage. They argue that without global talent, innovation in the US will slow down significantly."
+      "headline": "Quant Expands Banking Ambitions Amid Price Struggles",
+      "summary": "Quant is making significant progress in institutional banking adoption, though its QNT token price struggles to sustain recovery. The relationship between the project's technological advancements and market performance remains complex.",
+      "source": "newsBTC",
+      "original_title": "[newsBTC] Quant’s Banking Ambitions Are Growing. Can QNT Price Catch Up? — Quant is making progress in institutional banking while QNT struggles to sustain its recovery. The connection between the two is more complicated than it appears.",
+      "context": "Context pending.",
+      "why_it_matters": "Banks are starting to trust new blockchain technology for serious business, which helps legitimize the entire crypto industry. This growth creates real-world jobs and opportunities for developers working on financial infrastructure.",
+      "other_side": "The drop in token price suggests that regular investors are losing faith, as high-tech promises do not always translate into immediate profits for everyday buyers."
     },
     {
-      "headline": "NZ Market Rises Despite Nervousness Over Tech Sell-Offs",
-      "summary": "The S&P/NZX 50 Index closed up 0.61% despite underlying market anxiety driven by recent sell-offs in the technology sector. Investors remain cautious as global tech valuations face pressure, creating a divergence between broader market performance and specific tech equity declines.",
-      "source": "New Zealand Herald",
-      "original_title": "NZ sharemarket up 0.6% despite ‘nervousness’ of tech sell-offs – Market close",
-      "context": "Stock markets measure the health of a country’s economy by tracking the prices of major companies, with the S&P/NZX 50 representing the largest firms in New Zealand. Recently, investors globally have been scared to buy technology stocks because they fear these companies are overvalued and might lose money if AI hype fades. Despite this widespread anxiety and selling pressure specifically in the tech sector, the broader New Zealand market managed to grow slightly because other industries remained stable. This divergence shows that while tech stocks can drag down sentiment, a diversified market can still perform well if non-tech sectors are doing okay.",
-      "why_it_matters": "New Zealand’s stock market went up even though investors were scared of tech drops elsewhere. This shows that some economies can stay stable even when the rest of the world feels shaky.",
-      "other_side": "Skeptics believe this stability is fragile and temporary. They worry that if tech stocks crash globally, New Zealand will eventually feel the pain too."
+      "headline": "Nvidia AI Chips Pose Threat to US Military Superiority in China",
+      "summary": "An expert explains how advanced Nvidia AI chips reaching China's military could threaten US military superiority. Gregory Allen, who helped develop AI weapons at the Pentagon, highlights the strategic risks of these technologies crossing borders.",
+      "source": "NPR",
+      "original_title": "[NPR] Why Nvidia's AI chips matter to China's military, according to an expert — Gregory Allen, who helped develop AI weapons at the Pentagon, explains why advanced American chips reaching China could threaten U.S. military superiority.",
+      "context": "Context pending.",
+      "why_it_matters": "Advanced computer chips used for artificial intelligence are becoming powerful weapons tools that can shift global power balances. If rival nations get access to these technologies, it could make military conflicts more dangerous and unpredictable.",
+      "other_side": "Some trade experts argue that banning chip sales hurts American companies' profits and may push China to develop its own superior technology faster, creating a stronger competitor in the long run."
     },
     {
-      "headline": "Hong Kong Lagging Behind US in Commercializing University Tech Research",
-      "summary": "Top medical professors in Hong Kong highlight the city's struggle to secure investment for commercializing university research compared to the United States. The report points to systemic difficulties in translating academic innovation into viable tech businesses, hindering regional technological advancement.",
-      "source": "Fortune",
-      "original_title": "Hong Kong is still ‘catching up’ to the U.S. on commercializing university research, says one of the city’s top medical professors",
-      "context": "Universities often conduct groundbreaking medical research that could lead to new medicines or treatments, but turning these discoveries into actual products requires huge amounts of money and business expertise. Hong Kong has excellent professors and research facilities, but it lacks the robust investment ecosystem found in places like Silicon Valley, where venture capitalists are eager to fund risky startups. Without this financial support, promising scientific ideas stay trapped in academic labs rather than becoming commercial businesses that help patients. This gap hinders Hong Kong’s ability to innovate economically, proving that scientific brilliance alone is not enough without the right business environment to bring those ideas to life.",
-      "why_it_matters": "Hong Kong is struggling to turn university science discoveries into real products compared to the US. This slows down local economic growth and keeps talented researchers from seeing their ideas succeed.",
-      "other_side": "Some say Hong Kong has different strengths, like finance and law, that don’t need heavy tech commercialization. They argue that forcing tech startups isn’t the best path for everyone."
+      "headline": "WordPress Plugin Rich Showcase for Google Reviews Seeks Approval",
+      "summary": "The author of the Rich Showcase for Google Reviews plugin is seeking approval for the Colombian Spanish translation. All 111 strings have been reviewed and are awaiting final confirmation under the translator's account.",
+      "source": "Wordpress.org",
+      "original_title": "[Wordpress.org] PTE Request for Rich Showcase… — PTE Request for Rich Showcase for Google Reviews (es_CO) I am the plugin author of Rich Showcase for Google Reviews. David has reviewed the Colombian Spanish translation of our plugin’s readme (all 111 strings are now waiting under his account) and has agreed…",
+      "context": "Context pending.",
+      "why_it_matters": "Adding support for Spanish speakers allows more people in Colombia to use WordPress sites easily. This small step improves accessibility and helps local businesses reach customers who prefer reading in their native language.",
+      "other_side": "Others might note that focusing on translation approval delays other important website updates, potentially slowing down overall site improvements for users waiting for new features."
+    },
+    {
+      "headline": "LEGO Announces SMART Play Brick Set",
+      "summary": "LEGO has announced a second set containing just the brick for its SMART Play technology line, following the earlier reveal of the All-in-One Activator set. This release aims to provide a potentially more affordable entry point into LEGO's smart technology ecosystem.",
+      "source": "Brickset.com",
+      "original_title": "[Brickset.com] SMART Play press release — In addition to 72118 LEGO SMART Play: All-in-One Activator that we revealed earlier, a second set containing just the brick has also been announced.\n\nHowever, those of you that are hoping that it'll be a reasonably priced entry point to the technology are set…",
+      "context": "Context pending.",
+      "why_it_matters": "LEGO is trying to make smart toys cheaper and more accessible by selling individual interactive pieces. This encourages kids to explore coding and technology through play without needing to buy expensive full sets.",
+      "other_side": "Parents might worry that adding screens and apps to traditional bricks takes away from creative, hands-on imagination play that doesn't require batteries or Wi-Fi."
+    },
+    {
+      "headline": "Non-UK Online Casino Review Highlights Tech and Security Checks",
+      "summary": "Reviewing online casinos outside the UK requires checking technical aspects like licensing, withdrawal terms, and identity verification tools. Responsible-gambling features and site security are critical factors beyond simple game menus for international operators.",
+      "source": "Learningjquery.com",
+      "original_title": "[Learningjquery.com] Non-UK online casino review: what to check before you play — Reviewing an online casino based outside the United Kingdom takes more than comparing game menus or welcome offers. The operator’s licence, the rules where you live, withdrawal terms, identity checks and responsible-gambling tools all affect whether a site is…",
+      "context": "Context pending.",
+      "why_it_matters": "Checking security details before using online gambling sites protects users from fraud and data theft. Strong rules ensure that players' personal information stays safe and that payouts are actually made.",
+      "other_side": "Some critics argue that no amount of checking can fully guarantee safety, as shady operators can still find ways to cheat or disappear with player funds despite having licenses."
     }
   ]
 }
