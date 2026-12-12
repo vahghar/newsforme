@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Japan Intensifies Currency Warnings Amid Excessive FX Swings",
-      "summary": "Japanese officials, including top currency diplomat Atsushi Mimura, have escalated warnings against sharp currency fluctuations, suggesting that markets are overreacting to known developments. This intervention highlights growing concerns over excessive foreign exchange volatility impacting economic stability.",
+      "headline": "Fed Rate Hikes Threaten Bank Stocks, Warns RBC Analyst",
+      "summary": "RBC Capital Markets' Gerard Cassidy warns that further interest rate hikes by the Federal Reserve could severely damage bank stock valuations. The commentary highlights the fragility of financial institutions in a high-rate environment and touches on emerging AI cyber threats facing the sector.",
+      "source": "Biztoc.com",
+      "original_title": "If Fed has to raise rates more it could be very damaging to bank stocks, says RBC's Gerard Cassidy",
+      "context": "Imagine a bank as a place where you keep your money safe, and the bank uses that money to lend to others. When the government raises interest rates, it becomes more expensive for people to borrow money, which means fewer loans are made and existing loans might be harder to pay back. This creates stress for banks because they might lose money if borrowers default or if the value of their investments drops. Analysts worry that if rates keep going up, these financial pressures could cause the stocks of these banks to lose value quickly, making investors nervous about their safety.",
+      "why_it_matters": "Higher interest rates make borrowing money more expensive for banks. This can lower their profits and cause the value of their stocks to drop, which might scare away everyday investors who hold bank shares.",
+      "other_side": "Some argue that higher rates actually help banks earn more profit on the savings accounts they offer customers, potentially offsetting the risks from slower lending."
+    },
+    {
+      "headline": "US Stocks Rise as Oil Prices Tumble Amid AI Investment Concerns",
+      "summary": "US equity markets closed mostly higher with bonds gaining strength as oil prices dropped significantly. Despite the daily gains, major indexes suffered weekly losses due to growing skepticism regarding the valuation and returns of recent artificial intelligence investments following a sharp Nasdaq drop.",
       "source": "CNA",
-      "original_title": "[CNA] Japan steps up currency warnings as officials flag excessive FX moves",
-      "context": "Imagine a country’s money, like the Japanese Yen, suddenly becoming much cheaper or more expensive very quickly compared to other currencies. When this happens too fast, it scares businesses because they cannot predict their costs or profits, which can hurt the economy. The government steps in not to change the value directly, but by warning traders that such wild swings are bad for everyone and might lead to official intervention. This is like a referee blowing a whistle to calm down players who are playing too aggressively, ensuring the game (the economy) remains fair and stable for all participants.",
-      "why_it_matters": "Japan is worried that its money value is jumping up and down too fast. This scares businesses because they cannot plan for the future if costs keep changing wildly. If the government does not step in, it could hurt everyday shoppers and companies trying to grow.",
-      "other_side": "Some people argue that letting the currency move naturally is better. They say artificial fixes might cause bigger problems later or anger other countries."
+      "original_title": "US stocks end mostly higher and bonds gain as oil drops",
+      "context": "Oil prices act like a barometer for the global economy; when they drop significantly, it often means there is less demand for energy, which can slow down business activity. While lower oil prices usually help consumers by making gas cheaper, stock markets sometimes rise in anticipation of other economic shifts, such as bonds becoming more attractive. However, investors are currently skeptical about how much profit companies will actually make from their huge spending on artificial intelligence, leading to a \"reality check\" that causes stock values to wobble despite short-term gains.",
+      "why_it_matters": "When oil prices fall, it usually means cheaper gas and heating bills for regular people, which helps stretch household budgets. However, if companies are losing faith in AI investments, it could slow down future tech innovation and job growth in that sector.",
+      "other_side": "Critics say that falling oil prices hurt energy companies and workers in those industries, leading to potential job losses in states reliant on oil production."
     },
     {
-      "headline": "Indian Equity MF Inflows Plunge 79% to Three-Year Low",
-      "summary": "Equity mutual fund inflows in India dropped by 79% in November compared to the previous month, reaching a three-year low driven by profit-booking and reduced domestic investor enthusiasm. Despite this decline, foreign funds continued to inject over $16 billion into the market.",
-      "source": "Economictimes.com",
-      "original_title": "[Economictimes.com] Equity MF inflows dive 79% to 3-year low on profit-booking in November",
-      "context": "In India, many regular people invest their savings into \"mutual funds,\" which are like shared baskets where professionals buy stocks on behalf of many investors. Recently, these investors pulled out a huge amount of money because they had made good profits and wanted to cash them in, similar to selling a winning lottery ticket. However, big international investors from outside India are still buying in heavily, showing they believe in the country's long-term growth despite the local pause. This creates a tug-of-war between locals taking profits and foreigners betting on future success.",
-      "why_it_matters": "Regular people in India are pulling their money out of the stock market at a record pace. This shows they are scared or just want to cash in profits instead of risking more. It signals that local trust in the market is cooling down right now.",
-      "other_side": "Foreign investors are still buying heavily, which keeps the market alive. They see long-term growth potential where locals only see short-term risk."
+      "headline": "Treasury Rule Change Could Reshape Bitcoin Trading Dynamics",
+      "summary": "A regulatory rule change scheduled for December 31 in the US Treasury market is expected to have significant implications for Bitcoin trading. Traders are monitoring treasury funding levels closely as they anticipate shifts in crypto futures behavior at year-end.",
+      "source": "CryptoSlate",
+      "original_title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
+      "context": "The US Treasury market is essentially the world's largest borrowing club, where governments sell IOUs (bonds) to raise money, and this system relies heavily on trust and smooth transactions. A new rule changing how these trades are settled means that the timing and mechanics of buying and selling these government debts will shift, creating a ripple effect throughout the financial system. Because Bitcoin and other cryptocurrencies often move in sympathy with traditional finance—especially when cash is tight or plentiful—changes in this massive government debt market can unexpectedly jolt the price and trading behavior of digital currencies like Bitcoin.",
+      "why_it_matters": "New government rules for how Treasury bonds are traded can change how much cash is available for buying Bitcoin. This means crypto prices could become more volatile or behave differently as the year ends, affecting anyone holding digital coins.",
+      "other_side": "Some traders believe these changes are minor and will not significantly impact the overall stability or long-term price trends of major cryptocurrencies like Bitcoin."
     },
     {
-      "headline": "Macquarie Forecasts Nifty 50 to Reach 29,000 Within 12 Months",
-      "summary": "Macquarie Research has set a bullish target of 29,000 for the Nifty 50 index over the next year, anticipating a 13% rise fueled by improved corporate earnings and a positive macroeconomic climate. The forecast underscores confidence in India's investment landscape despite recent market fluctuations.",
-      "source": "Economictimes.com",
-      "original_title": "[Economictimes.com] Macquarie Research sees Nifty at 29,000 in 12 months",
-      "context": "The Nifty 50 is simply a list of the 50 biggest and most important companies in India, acting as a scoreboard for how healthy the Indian economy is overall. A major bank named Macquarie predicts this score will go up significantly because they expect these big companies to make more profit and because the general economic mood is positive. Think of it like predicting that the average grade in a top-tier school will rise next year because teachers are getting better and students are studying harder. This forecast gives hope to investors that even if things get bumpy now, the long-term trend is upward.",
-      "why_it_matters": "A major bank predicts Indian stocks will rise significantly over the next year. This gives hope to investors who are currently nervous about recent drops. It suggests that big money believes India’s economy is strong enough to bounce back.",
-      "other_side": "Past predictions have been wrong before, so this might be overly optimistic. High hopes can lead to disappointment if company profits do not actually improve as expected."
+      "headline": "Joe Montana’s Liquid 2 Ventures Raises Funds for Private Markets",
+      "summary": "Former NFL quarterback Joe Montana continues his expansion in the private markets through his firm Liquid 2 Ventures. The company, which pivoted to venture capital in 2015, has recently raised additional funds, highlighting celebrity involvement in sophisticated investment strategies.",
+      "source": "Biztoc.com",
+      "original_title": "Q&A with Joe Montana about his venture capital business",
+      "context": "Private markets refer to investing in companies that are not publicly traded on stock exchanges, meaning you cannot simply buy shares through an app; instead, wealthy individuals or firms invest directly into businesses early on. Joe Montana, a famous former football player, has moved beyond his sports career to become an investor in these exclusive opportunities, leveraging his fame and network to find promising startups before they go public. By raising new funds for his firm, he is showing that celebrity status is increasingly being used as a tool to access high-risk, high-reward investment strategies that were previously reserved for professional financiers.",
+      "why_it_matters": "When famous athletes invest large sums of money into private businesses, it brings attention and credibility to risky investment types. This encourages other non-professionals to put their hard-earned money into complex ventures they might not otherwise understand.",
+      "other_side": "Skeptics worry that celebrity endorsements often mask high risks, leading fans to lose money in deals that were not properly vetted by financial experts."
     },
     {
-      "headline": "Standard Chartered Sees Strategic Stockpiling Supporting Oil Prices Through 2027",
-      "summary": "Standard Chartered analysts predict that while oil and copper prices may fall into 2027, strategic stockpiling by refiners and importers will put a floor under demand. Saudi Aramco has offered its deepest discount on Arab Light since 2003, reflecting complex dynamics in physical supply chains.",
-      "source": "OilPrice.com",
-      "original_title": "[OilPrice.com] Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
-      "context": "Oil prices are usually driven by how much people want to buy it versus how much is available, but here, governments and companies are hoarding oil like storing food before a storm. They are doing this because they fear future shortages or price spikes, so even if demand drops slightly, this stockpiling keeps prices from crashing completely. It’s like neighbors banding together to buy extra firewood for winter; even if fewer people need heat one day, the collective buying ensures there is always a market for the wood. This behavior creates a safety net for oil sellers, preventing prices from falling too low.",
-      "why_it_matters": "Experts believe oil prices will stay stable because companies are hoarding supplies. This helps protect consumers from sudden price spikes at the gas pump. It also gives energy companies some security against falling demand.",
-      "other_side": "Hoarding can create fake demand that disappears quickly when storage fills up. Once the extra stock is sold, prices could crash harder than usual."
-    },
-    {
-      "headline": "Nvidia Stock Erases Recent Gains Amid Volatility Concerns",
-      "summary": "Nvidia’s share price has completely given back the gains associated with CEO Jensen Huang’s return, raising questions about the sustainability of its current valuation. Multiple financial outlets highlight increasing risks and market skepticism surrounding the tech giant's stock performance.",
-      "source": "TechCrunch",
-      "original_title": "[Google News] Nvidia’s stock gives back its Huang bump entirely - TechCrunch",
-      "context": "Nvidia is the company that makes the powerful computer chips used to run artificial intelligence, making it one of the most valuable tech firms in the world. Recently, its stock price went up and then fell back down just as much, showing that investors are nervous about whether the company can keep growing at such a crazy pace. It is like a popular toy whose price skyrockets during Christmas, only to drop just as fast when parents realize they bought too many; everyone is wondering if the hype was real or just temporary excitement. This volatility reflects the high risk and high reward nature of betting on the AI boom.",
-      "why_it_matters": "Nvidia, a giant maker of computer chips, is losing value after a recent high. This worries investors who bet big on the company’s success in AI technology. It shows that even tech giants face pressure when expectations get too high.",
-      "other_side": "Stock prices often go up and down no matter how good a company is. Short-term dips might actually be a good chance to buy shares cheaper for the long run."
-    },
-    {
-      "headline": "Ondo Governor Presents N937.2bn 2027 Budget Focused on Infrastructure",
-      "summary": "Ondo State Governor Lucky Aiyedatiwa has presented a substantial N937.2bn budget for 2027, with the majority allocated to capital expenditure and infrastructure development. This fiscal plan aims to drive economic growth through significant public investment in key sectors.",
+      "headline": "Nigerian Government Launches N1tn Sports Infrastructure Bond",
+      "summary": "The Nigerian Federal Government plans to raise N1 trillion through a specialized sports infrastructure bond to rehabilitate dilapidated facilities nationwide. This financial instrument marks a significant public-private partnership effort to modernize the country's sporting assets.",
       "source": "The Punch",
-      "original_title": "[The Punch] Aiyedatiwa presents N937.2bn 2027 budget",
-      "context": "In Nigeria, states like Ondo create annual budgets to decide how to spend tax money on things like roads, schools, and hospitals. Governor Lucky Aiyedatiwa has proposed spending nearly a trillion Naira, focusing mostly on building new infrastructure to help the local economy grow. This is similar to a family deciding to use their savings to fix the roof and paint the house, hoping that improving the property will increase its value and quality of life. The goal is to show that public money is being used to build tangible assets that benefit everyone in the community.",
-      "why_it_matters": "The Ondo State government plans to spend huge amounts on roads and buildings. Good infrastructure attracts business and creates jobs for locals. If done well, it raises the standard of living for everyone in the state.",
-      "other_side": "Big budgets often come with promises that are never kept. Residents worry the money might disappear into corruption instead of building real projects."
+      "original_title": "FG plans renovation of Nigeria’s sports facilities – Dikko",
+      "context": "Many developing nations struggle to find enough money to fix basic infrastructure like roads, schools, and stadiums because regular taxes aren't always enough. To solve this, the Nigerian government created a special type of loan called a \"bond,\" specifically dedicated to building and repairing sports facilities, inviting investors to lend money in exchange for future repayment with interest. This approach allows the country to modernize its sporting assets without immediately raising taxes, while also encouraging private companies to partner with the government to ensure the projects are built efficiently and effectively.",
+      "why_it_matters": "Building better sports facilities gives young people safer places to play and compete, which improves public health and community pride. It also creates local jobs and attracts tourism, boosting the country's economy through new revenue streams.",
+      "other_side": "Opponents argue that this money should be spent on urgent needs like hospitals or schools instead of spending billions on stadiums and arenas."
     },
     {
-      "headline": "Sokoto’s N866.1bn 2027 Budget Faces Implementation Scrutiny",
-      "summary": "Sokoto State has proposed a N866.1bn budget for 2027 targeting education, health, and road infrastructure, but residents remain skeptical about execution. The announcement highlights the ongoing challenge of translating large-scale fiscal promises into tangible developmental outcomes.",
+      "headline": "Nigeria Begins N70,000 Transport Allowance Payments to Civil Servants",
+      "summary": "The Federal Government of Nigeria has commenced payments of a N70,000 transport allowance to federal civil servants. This fiscal disbursement is part of broader government efforts to support workforce welfare and manage public sector compensation structures.",
       "source": "The Punch",
-      "original_title": "[The Punch] Sokoto’s development promises face test of implementation",
-      "context": "Sokoto State has also proposed a massive budget for 2027, promising to improve education, health, and roads with over 800 billion Naira. However, many residents doubt that the government will actually finish these projects or that the money will be spent wisely, leading to skepticism about the promises. It is like a contractor promising to build a beautiful house but having a history of leaving jobs unfinished or misusing funds, causing neighbors to question if anything will ever really get done. This highlights the common gap between political promises and the reality of getting work completed.",
-      "why_it_matters": "Sokoto State has a large budget for schools and hospitals but faces heavy doubt. People are tired of hearing plans without seeing results on the ground. This highlights the gap between what politicians promise and what actually gets built.",
-      "other_side": "Starting with a big plan is necessary to fix years of neglect. Change takes time, and criticism might slow down important progress."
+      "original_title": "FG begins N70,000 transport allowance payments to workers",
+      "context": "In many countries, civil servants are government employees who work in stable, non-political roles like teachers, clerks, or administrative staff, and they rely on steady salaries to support their families. With rising costs for food and fuel, the government introduced a specific extra payment—a transport allowance—to help these workers cover the increasing expense of commuting to work. This direct cash injection is designed to ease the daily financial burden on public sector employees, ensuring they can afford to get to their jobs despite inflation squeezing household budgets.",
+      "why_it_matters": "Giving civil servants extra cash for transport helps them cope with rising living costs, ensuring they can still afford to get to work. This supports the daily functioning of government services and reduces stress among public employees.",
+      "other_side": "Critics point out that this adds to the national debt and inflation, meaning taxpayers ultimately foot the bill for increased government spending."
     },
     {
-      "headline": "Germany’s AfD Challenges Chancellor Merz’s Budget Accounting Practices",
-      "summary": "The Alternative for Germany party plans to legally challenge Chancellor Friedrich Merz’s proposed 2027 federal budget, alleging serious accounting irregularities. This political dispute threatens to stall legislative progress on critical national fiscal planning.",
-      "source": "Rt-english.com",
-      "original_title": "[Rt-english.com] Germany’s AfD plans to challenge Merz’s budget ‘trick’ – Bild (VIDEO)",
-      "context": "Germany’s main opposition party, the AfD, is accusing the Chancellor of using tricky accounting methods to hide how much debt the country is actually running up. They plan to take this dispute to court, arguing that the government is not being transparent about its finances, which could delay important national decisions. This is akin to a student being accused of cheating on a math test by hiding answers in the margins, leading to a formal investigation that stops any progress until the truth is verified. Such political fights can stall necessary funding and planning for the country’s future.",
-      "why_it_matters": "A political party in Germany is suing over the national budget details. This delays funding for important services like healthcare and defense. It shows how political fights can stop governments from doing their jobs effectively.",
-      "other_side": "Checking every number is vital to prevent waste and fraud. Legal challenges ensure transparency and keep leaders honest with taxpayer money."
+      "headline": "Skydance Prepares Mass Layoffs Amid $80bn Debt Burden",
+      "summary": "Media conglomerate Skydance is preparing to lay off thousands of employees as it attempts to service over $80 billion in debt incurred from major acquisitions. The restructuring reflects the severe financial pressures facing large media entities post-consolidation.",
+      "source": "Techdirt",
+      "original_title": "Skydance Preps Massive Wave Of New Layoffs, Because Pointless Media Consolidation Always Sucks",
+      "context": "Skydance is a large entertainment company that recently bought other major media businesses, financing these purchases by taking on a massive amount of debt, similar to using a very large credit card to buy a house. Now that they owe over $80 billion, the monthly payments (interest) on that debt are eating up most of their profit, leaving little room for error or growth. To survive and stop bleeding money, the company is forced to cut costs drastically, which unfortunately means laying off thousands of employees to reduce their ongoing expenses and manage their heavy financial load.",
+      "why_it_matters": "Massive layoffs at a big media company show how dangerous heavy debt loads can be when companies borrow too much to grow. This warns other large corporations that taking on huge loans for acquisitions can lead to severe cutbacks if things go wrong.",
+      "other_side": "Supporters claim these tough cuts are necessary to save the company from bankruptcy, ensuring it survives to provide entertainment content in the long run."
     },
     {
-      "headline": "South African Senator Proposes Massive Tuition-Free Scholarship Program",
-      "summary": "Edo South Senator Neda Imasuen has announced a scholarship initiative providing three-year tuition-free places to 50 students at FCE Ekiadolor. While primarily an educational announcement, it reflects broader discussions on state-level funding allocations and social welfare economics.",
-      "source": "The Punch",
-      "original_title": "[The Punch] Edo senator gives free tuition to 50 students",
-      "context": "A senator in South Africa has proposed a program to pay for three years of college tuition for 50 students, aiming to help young people access higher education without financial stress. While small in number, this initiative reflects a larger conversation about how governments should support social welfare and education to uplift communities. It is like a community leader setting aside a fund to pay for a few kids’ sports gear, recognizing that removing small barriers can help talented individuals succeed. This move emphasizes the importance of investing in human potential through direct financial aid.",
-      "why_it_matters": "A senator is offering free college spots to help students succeed. Education opens doors to better jobs and lifts families out of poverty. This small program reflects a larger push to make learning accessible for all.",
-      "other_side": "Free tuition costs tax money that could be spent elsewhere. Critics ask if this specific group is being favored unfairly over others who need help."
+      "headline": "Trump Admin Welcomes 65,000 Foreign Workers Impacting Labor Market",
+      "summary": "The Trump administration has announced policies to admit nearly 65,000 additional foreign workers, signaling a shift in labor market dynamics. This influx of international talent is expected to influence domestic wage structures and sector-specific labor supplies.",
+      "source": "The Daily Caller",
+      "original_title": "Trump Administration Lays Out Welcome Mat For Nearly 65,000 Foreign Workers",
+      "context": "Countries often face labor shortages where there are not enough local workers to fill specific jobs, so they invite skilled workers from other countries to come and work there. The Trump administration’s policy to admit tens of thousands of foreign workers is intended to plug gaps in the workforce, particularly in industries needing specialized skills. However, bringing in a large number of new workers can increase the supply of labor, which may put downward pressure on wages for certain jobs, potentially affecting how much domestic workers can earn in those sectors.",
+      "why_it_matters": "Bringing in thousands of foreign workers helps fill job gaps in industries that struggle to hire locally, keeping businesses running smoothly. This influx can keep prices stable by maintaining a steady supply of labor for essential services.",
+      "other_side": "Local workers often fear that an increase in labor supply drives down wages and makes it harder for citizens to find well-paying jobs in their own communities."
     },
     {
-      "headline": "Togo Ex-PM and NBA President Demand Increased Investment in Women’s Economic Empowerment",
-      "summary": "Togo’s former Prime Minister Victoire Tomegah-Dogbé and NBA President Oyinkansola Badejo-Okusanya called for greater investment in women’s economic empowerment during a Lagos event. Their appeal underscores the financial imperative of gender-inclusive economic policies for sustainable growth.",
-      "source": "The Punch",
-      "original_title": "[The Punch] Togo Ex-PM, NBA President demand more opportunities for women",
-      "context": "Leaders in Togo and Nigeria are calling for more money to be spent specifically on helping women start businesses and join the workforce, arguing that economies grow faster when everyone participates. They believe that supporting women economically is not just fair, but essential for sustainable growth, similar to how a team plays better when all positions are filled with strong players. This appeal highlights a global shift toward recognizing that gender equality is a powerful engine for poverty reduction and economic stability. By empowering women financially, societies can unlock hidden talent and drive broader prosperity.",
-      "why_it_matters": "Leaders are urging more money to help women start businesses and earn income. When women thrive, entire communities become healthier and richer. Investing in half the population doubles the chances for economic growth.",
-      "other_side": "Some argue that gender-specific programs divide focus and resources. They believe general economic policies should help everyone equally without special categories."
+      "headline": "Euronext Markets Report Real-Time Stock Data Volatility",
+      "summary": "Real-time data from Euronext Markets indicates active trading conditions with specific focus on SOLAR securities. Investors are monitoring these live quotes for immediate indicators of market sentiment and liquidity trends in European exchanges.",
+      "source": "Google News",
+      "original_title": "SOLAR 153SPSOPENB | NLBNPNL3V4U1 | Euronext exchange Live quotes - Euronext Markets: Real-time Stock Market Data | live",
+      "context": "Euronext is one of Europe’s main stock exchanges, acting like a giant marketplace where buyers and sellers meet to trade shares of companies listed across several European countries. \"Real-time data volatility\" refers to the rapid and unpredictable ups and downs in stock prices that happen second-by-second as traders react to news and sentiment. Investors watch these live numbers closely, especially for specific securities like SOLAR, to gauge whether people are excitedly buying or nervously selling, which helps them decide whether to enter or exit the market at that exact moment.",
+      "why_it_matters": "Sudden swings in stock prices on European exchanges can quickly wipe out investor savings or create quick profits for day traders. These rapid changes highlight how fast modern markets move and the need for careful monitoring of personal investments.",
+      "other_side": "Some analysts suggest that this volatility is just normal market noise and does not reflect any real underlying problems with the companies involved."
+    },
+    {
+      "headline": "Gen Z Shifts Holiday Shopping Searches from Google to TikTok",
+      "summary": "A new report reveals that UK Gen Z consumers are increasingly using TikTok instead of Google Search for holiday gift inspiration. This behavioral shift poses challenges for traditional search-based advertising models and highlights the growing financial impact of social commerce platforms.",
+      "source": "Tubefilter",
+      "original_title": "Sorry, Google: Gen Z is searching for Christmas gifts on TikTok this year",
+      "context": "For decades, Google Search was the primary way people looked up ideas, reviews, and inspiration online, serving as the central hub for consumer discovery. However, younger generations, known as Gen Z, are increasingly treating social media apps like TikTok as their search engines, preferring short videos and influencer recommendations over traditional text-based results. This shift forces advertisers to change their strategies, as brands can no longer rely solely on appearing at the top of a search list but must now compete for attention in fast-moving, algorithm-driven video feeds.",
+      "why_it_matters": "When young shoppers stop using search engines and start using social media for gift ideas, traditional ad companies lose their biggest audience. This forces brands to change how they sell products, moving away from simple web searches toward video content and influencer marketing.",
+      "other_side": "Traditionalists argue that Google remains more reliable for finding specific product details and reviews, so TikTok’s influence may be overhyped compared to proven search tools."
     }
   ]
 }

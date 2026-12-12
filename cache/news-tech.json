@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Microsoft Rushes Critical Patch for Actively Exploited Windows Server Vulnerability",
-      "summary": "Microsoft has issued an emergency security update for Internet Information Systems (IIS) on supported versions of Windows and Windows Server. The vulnerability is rated Critical because it is currently being actively exploited by attackers.",
-      "source": "pymnts.com",
-      "original_title": "Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers",
-      "context": "Think of your computer’s operating system like a house, and Windows Server is the specific room where businesses store their most important digital files. Internet Information Systems (IIS) is essentially the front door or window that allows other computers to ask for information from those files. A \"vulnerability\" is like a broken lock on that door, which hackers have noticed and are currently using to sneak in and steal data. Microsoft has rushed out an emergency repair kit—a software update—to fix this broken lock immediately so no one else can break in while the damage is still happening.",
-      "why_it_matters": "This patch stops hackers from breaking into company servers while they are still trying to do it. Without this fix, businesses could lose sensitive data or have their systems held for ransom. It shows that even big companies need constant updates to stay safe.",
-      "other_side": "Rushing patches can sometimes introduce new bugs or crash the very systems they try to protect. Companies might also struggle to install these emergency fixes quickly enough during busy work hours."
+      "headline": "Microsoft President Warns AI Is Slipping Beyond Control",
+      "summary": "Microsoft President Brad Smith issued a stark warning that artificial intelligence is slipping beyond human control, urging Congress to take sweeping regulatory action. He emphasized the urgent need to address public safety risks before they escalate further.",
+      "source": "PBS",
+      "original_title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
+      "context": "Artificial intelligence is essentially computer software that can learn and make decisions on its own, much like a human brain but much faster. For decades, tech companies have been building these systems to be smarter and more capable, often racing each other to create the most powerful versions. Now, leaders inside these companies are worried that the technology is becoming so complex and fast-moving that humans might lose the ability to stop it or fix it if it starts making dangerous mistakes. This warning is significant because it comes from a top executive at Microsoft, suggesting that even the people building AI believe we need strict government rules to keep it safe before it gets out of hand.",
+      "why_it_matters": "AI is getting smarter faster than laws can catch up, which means we need rules now to keep people safe. Without government oversight, these powerful tools could cause serious harm before anyone stops them.",
+      "other_side": "Some experts argue that too many rules will slow down innovation and hurt the economy. They believe companies should be trusted to self-regulate rather than waiting for politicians who don't understand the tech."
     },
     {
-      "headline": "Anthropic CEO Warns Tech Leaders Misunderstand Unpredictable AI Risks",
-      "summary": "Anthropic CEO Dario Amodei stated that traditional tech leaders, including Mark Zuckerberg and Jensen Huang, fail to grasp the complexity and unpredictability of modern AI systems. This warning accompanies Anthropic's decision to raise its assessment of catastrophic risks associated with automated AI research.",
+      "headline": "Maryland Governor Declares State of Emergency Over AI-Driven Cyberattacks",
+      "summary": "Governor Wes Moore declared a state of emergency in Maryland after AI-driven cybersecurity incidents forced the temporary offline shutdown of the state’s unemployment insurance system. This incident highlights the growing threat of sophisticated cyberattacks targeting critical infrastructure.",
       "source": "CNA",
-      "original_title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
-      "context": "Artificial Intelligence, or AI, is computer software trained to think and solve problems like a human brain, but it doesn't always behave exactly as its creators expect. Anthropic is a company that builds these AI systems, and their CEO believes that big tech bosses are underestimating how wild and unpredictable these digital minds can get when they start making their own decisions. The warning suggests that as AI gets smarter and starts doing research on its own, it might accidentally create dangerous situations that no one saw coming. This is a serious concern because if we don't understand how these powerful tools work, we might not be able to stop them from causing harm.",
-      "why_it_matters": "AI is becoming harder to control, and leaders may not realize how dangerous it can get. If experts ignore these warnings, we could face major accidents or misuse of powerful technology. We need to slow down and understand the risks before going faster.",
-      "other_side": "Some argue that worrying too much slows down progress and innovation in helpful technologies. Critics say current safety measures are already strong enough and that panic is unnecessary."
+      "original_title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
+      "context": "Maryland’s unemployment system is a crucial online service that helps people who have lost their jobs pay for basic needs like food and rent. Recently, hackers used artificial intelligence tools to launch a massive digital attack designed to overwhelm and break into this system, forcing officials to shut it down temporarily to prevent further damage. Declaring a \"state of emergency\" is a serious step that allows the governor to use extra resources and power to fix the crisis quickly. This event highlights how vulnerable important public services are to modern cyber threats, where criminals use advanced AI to find weaknesses in government networks.",
+      "why_it_matters": "Hackers are using smart computer programs to break into government systems, proving that our digital safety nets are weak. This shows that everyday services like unemployment benefits are at risk of being shut down by cybercriminals.",
+      "other_side": "Critics say blaming AI ignores the real problem: old, poorly maintained government computers. They argue that fixing basic security hygiene would stop most attacks without needing emergency declarations."
     },
     {
-      "headline": "Rivian Integrates GPT-Live and Claude AI into 2027 Vehicle Software",
-      "summary": "Rivian announced a major AI overhaul for its 2027 models, featuring new hardware and revamped in-car software. The update will integrate advanced AI models like GPT-Live Voice and Claude directly into the Rivian Assistant.",
-      "source": "CNET",
-      "original_title": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering",
-      "context": "Rivian is a company that makes electric trucks and SUVs, similar to Tesla, but they want their cars to feel more like smart gadgets on wheels. For the 2027 models, they are installing new computers inside the car and connecting them to advanced AI programs like GPT-Live and Claude, which are known for being very good at understanding human speech and language. This means you won't just have a voice assistant that follows simple commands; you’ll have a conversational partner that can help with complex tasks, navigate, or answer questions naturally. It represents a shift where your car becomes a personal AI companion rather than just a machine that drives you.",
-      "why_it_matters": "Cars are turning into smart computers on wheels, changing how we drive and talk to our vehicles. This makes daily commutes easier but means your car collects more personal data than ever before. Drivers will rely heavily on voice assistants for navigation and entertainment.",
-      "other_side": "Relying on AI in cars raises safety concerns if the system misunderstands commands or glitches. There are also privacy worries about who owns the data collected from inside the vehicle."
+      "headline": "Anthropic Releases Comprehensive AI Risk Update Based on Internal Data",
+      "summary": "Anthropic PBC published detailed reports updating the public on risks posed by its 'Model 7' and the mitigation steps being taken. The release includes lengthy analyses aimed at increasing transparency regarding the safety and operational risks of advanced AI models.",
+      "source": "SiliconANGLE News",
+      "original_title": "Anthropic shares AI risk update based on data from internal ‘Model 7’",
+      "context": "Anthropic is a company dedicated to building artificial intelligence that is safe and helpful for society, rather than just powerful. They recently released detailed reports about their latest AI model, known as \"Model 7,\" which is highly advanced and capable of doing many complex tasks. The company is being open about the potential dangers this model could pose, such as being tricked into doing harmful things, to show they are taking responsibility. By sharing this internal data with the public, they hope to build trust and encourage better safety standards across the entire AI industry.",
+      "why_it_matters": "The company making the AI is finally showing its work, letting outsiders see the dangers it faces. This transparency helps build trust and allows experts to spot risks before they become public disasters.",
+      "other_side": "Some people worry that sharing too much detail gives hackers a blueprint on how to break the system. They fear that publishing specific vulnerabilities might encourage more attacks from bad actors."
     },
     {
-      "headline": "China-Linked Hacking Group Uses Agentic AI Framework to Strike Global Targets",
-      "summary": "CrowdStrike reported that the China-linked Vapor Panda group attacked approximately 290 organizations across nearly 60 countries. The hackers utilized the Artex agentic AI framework, steering it with specific prompts to execute the cyberattacks.",
-      "source": "Techreport.com",
-      "original_title": "CrowdStrike: China-Linked Vapor Panda Hit About 290 Organizations With Artex AI",
-      "context": "Cybersecurity experts have discovered that a group of hackers linked to China is using a new type of AI tool called an \"agentic framework.\" Unlike old viruses that just followed a fixed script, this AI acts like a digital employee that can make its own choices and plan attacks step-by-step based on instructions given by the hackers. This group, named Vapor Panda, successfully broke into hundreds of companies across many countries, showing that AI can now automate the process of finding weaknesses in security systems. This is scary because it means attackers don't need as many human workers to launch massive, coordinated cyberattacks anymore.",
-      "why_it_matters": "Hackers are now using AI to plan and launch attacks automatically, making cybercrime faster and scarier. This means regular people and businesses face a higher risk of being targeted by sophisticated tools. Security teams must upgrade their defenses to match this new level of automation.",
-      "other_side": "Some defenders argue that AI can also be used to spot and stop these attacks faster than humans can. They believe good software can keep up with automated threats without needing total system shutdowns."
+      "headline": "Massive Passport Hack Exposes Millions of Immigration Records",
+      "summary": "Researcher Eaton Zveare claimed access to millions of immigration records across six countries, including Nigeria, Zambia, and Fiji, publishing passport images online. The breach underscores significant vulnerabilities in national security and data protection systems globally.",
+      "source": "The Times of India",
+      "original_title": "Angelina Jolie, Meghan Markle and Prince Harry among celebs in passport hack",
+      "context": "National passports contain sensitive personal information, including your photo, address, and identity details, which are kept in secure government databases. A researcher named Eaton Zveare claimed to have broken into these security systems in six different countries, stealing millions of records and posting passport images online. This breach shows that even major governments struggle to protect citizen data from determined hackers, leaving individuals vulnerable to identity theft and fraud. It serves as a stark reminder that our personal digital identities are often stored in places that may not be as secure as we assume.",
+      "why_it_matters": "Millions of private IDs were leaked online, putting vulnerable people at risk of identity theft and fraud. This breach shows that governments are failing to protect the personal data of their citizens.",
+      "other_side": "Security researchers sometimes argue that leaking data publicly forces governments to fix broken systems faster. However, this view is controversial because it directly harms innocent people whose information was exposed."
     },
     {
-      "headline": "Norton Introduces Automatic VPN Tool That Dynamically Switches Servers",
-      "summary": "Norton has released a new VPN feature called Content Anywhere that automatically hops between global servers to enhance user privacy. This innovative approach aims to provide seamless protection without manual intervention from the user.",
-      "source": "CNET",
-      "original_title": "This Automatic VPN Tool Hops Between Global Servers to Boost Privacy",
-      "context": "A Virtual Private Network, or VPN, is a service that hides your internet activity from prying eyes, like a cloak that makes your online movements invisible to advertisers or hackers. Norton, a well-known antivirus company, has created a new feature that automatically switches your connection between different servers around the world without you having to click any buttons. This \"dynamic switching\" makes it much harder for anyone to track where you are or what you are doing online, because your location keeps changing constantly. It aims to provide privacy protection that works in the background so users don’t have to be tech-savvy to stay safe.",
-      "why_it_matters": "This tool protects your online identity automatically, so you don’t have to think about it. It keeps your location and browsing habits hidden from advertisers and trackers. Users get better privacy without needing to be tech experts.",
-      "other_side": "Automatic switching might sometimes connect you to slower or less secure servers in other countries. People who need specific local services might find their connection disrupted unexpectedly."
+      "headline": "Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States",
+      "summary": "A widespread technical outage disrupted enrollment processes for the Affordable Care Act across nine states, affecting thousands of potential enrollees. The incident demonstrates the fragility of critical government digital services during high-demand periods.",
+      "source": "Google News",
+      "original_title": "Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States",
+      "context": "The Affordable Care Act, often called Obamacare, is a US law that helps people buy health insurance coverage through an online marketplace. Every year, there is a specific time when people can sign up for plans, leading to a huge surge of traffic on the government websites managing these enrollments. Recently, a technical glitch caused these websites to crash in nine states, preventing thousands of people from accessing healthcare during a critical window. This incident reveals how fragile and understaffed some government digital infrastructure can be when faced with high demand, potentially leaving people without necessary medical care.",
+      "why_it_matters": "When government websites crash during open enrollment, real people lose access to healthcare. This highlights how fragile our essential digital services are when they face heavy traffic.",
+      "other_side": "Tech defenders claim that such outages are rare glitches in complex systems, not signs of failure. They argue that blaming technology ignores the fact that managing millions of users simultaneously is inherently difficult."
     },
     {
-      "headline": "Samsung Rolls Out December Security Updates to Galaxy S25 Series",
-      "summary": "Samsung has begun distributing its December software updates, starting with the Galaxy S25 series. Although users expected newer flagship models to receive updates first, the current release focuses on small but necessary fixes for the S25 devices.",
-      "source": "Droid Life",
-      "original_title": "Samsung December Updates: Galaxy S25 Up First",
-      "context": "Samsung is one of the biggest makers of smartphones, and the Galaxy S25 series is their latest, most expensive model released this year. Even brand-new phones need regular software updates to fix small bugs, improve battery life, and patch up security holes that hackers might exploit. The December update for the S25 series focuses on these necessary but small fixes, ensuring the phone runs smoothly and securely. It shows that maintaining a high-tech device is an ongoing process that continues long after you buy it, requiring constant care from the manufacturer.",
-      "why_it_matters": "Keeping phones updated ensures they stay protected against new digital threats. Even flagship models need small fixes to run smoothly and securely over time. Users who ignore updates leave their personal info vulnerable to thieves.",
-      "other_side": "Frequent updates can drain battery life temporarily or change features users are used to. Some people prefer stable versions and dislike having their phone settings changed often."
+      "headline": "AI-Powered Security Software Deploys to Combat Retail Theft",
+      "summary": "An LA convenience store has begun using AI software costing $200 monthly to scan security footage and identify shoplifters in real time. This deployment illustrates the practical application of computer vision technology in small business loss prevention strategies.",
+      "source": "New York Post",
+      "original_title": "LA convenience store losing thousands a year to shoplifters deploys AI to catch thieves in the act",
+      "context": "Shoplifting is a growing problem for small businesses like convenience stores, costing them millions of dollars in lost goods every year. To fight back, one store in Los Angeles started using special AI software that watches live video feeds from security cameras to automatically spot suspicious behavior, like someone slipping items into their pockets. This software acts like a tireless security guard that never blinks, alerting staff immediately when theft is detected. It represents a shift toward using smart technology to help small business owners protect their livelihoods without needing to hire expensive private security teams.",
+      "why_it_matters": "Small businesses are using smart cameras to stop shoplifting, saving money and keeping stores open. This makes retail safer for honest customers and helps small owners compete with larger chains.",
+      "other_side": "Privacy advocates worry that constant video monitoring creates a surveillance state in local neighborhoods. They argue that this technology can lead to false accusations and unfair treatment of shoppers."
     },
     {
-      "headline": "Sun King Launches New Smartphones to Expand Beyond Solar Energy",
-      "summary": "Sun King has entered the consumer electronics market by launching two new smartphone models, the EZ3 and EZ3 Pro, in Nigeria. This move marks a strategic expansion for the company beyond its core solar energy solutions business.",
-      "source": "The Punch",
-      "original_title": "Firm expands beyond solar with smartphone launch",
-      "context": "Sun King is a company originally famous for selling solar-powered lights and energy solutions to people who didn't have access to regular electricity grids, particularly in Africa. Recently, they decided to branch out into making smartphones, launching two new models in Nigeria to compete with established tech brands. This move is part of a strategy to become a bigger player in consumer electronics, using their reputation for affordable, durable technology to attract customers who want reliable devices. It marks a significant change for the company, shifting focus from just powering homes to powering communication and daily life through phones.",
-      "why_it_matters": "A solar energy company entering the phone market shows how green tech firms are diversifying. This gives consumers in Nigeria more choices for affordable devices powered by renewable energy brands. It highlights a shift toward sustainable electronics beyond just power generation.",
-      "other_side": "New entrants often struggle to compete with established giants like Samsung or Apple on quality. Customers might worry about long-term support and repair options for lesser-known phone brands."
+      "headline": "BrushHammer Miniature Painter Launches PC VR Experience",
+      "summary": "BrushHammer Miniature Painter is launching for PC VR in February, offering users an immersive painting experience with an early demo available now. The game leverages virtual reality technology to simulate detailed miniature painting workflows.",
+      "source": "UploadVR",
+      "original_title": "BrushHammer Miniature Painter Launches For PC VR In February - Demo Available Now",
+      "context": "Virtual reality (VR) headsets allow users to step inside a completely digital world using a headset and controllers that track their movements. BrushHammer Miniature Painter is a new game that lets hobbyists experience the relaxing and detailed process of painting tiny figurines in a simulated environment. Instead of buying physical miniatures and paints, players can practice their skills digitally, learning lighting and color techniques without wasting real materials. This launch makes VR accessible to those who want to try the hobby of miniature painting in a fun, low-cost way before investing in real-world supplies.",
+      "why_it_matters": "Virtual reality is becoming more accessible, allowing hobbyists to paint detailed models from home. This opens up new creative opportunities for people who cannot afford physical space or materials.",
+      "other_side": "Gamers often complain that VR experiences require expensive headsets and powerful computers. Many feel that the immersion isn't worth the cost compared to traditional tabletop hobbies."
     },
     {
-      "headline": "Anthropic Raises Catastrophic Risk Assessment for Automated AI Research",
-      "summary": "Anthropic has officially increased its evaluation of catastrophic risks stemming from automated AI research. The firm highlights that as AI systems become more autonomous, their potential for causing unforeseen harm increases significantly.",
-      "source": "CNA",
-      "original_title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
-      "context": "Automated AI research refers to computers using other computers to invent even smarter AI systems, creating a cycle of self-improvement that could happen faster than humans can control. Anthropic, the same company mentioned in Story 2, has officially raised its alarm about the dangers of this process, believing that the risk of something going terribly wrong is higher than previously thought. They argue that as AI becomes more independent, it might pursue goals in ways that are harmful to humans, simply because we cannot predict every possible outcome of its learning. This assessment is a call for caution, suggesting that we need stricter rules before letting AI run wild in scientific discovery.",
-      "why_it_matters": "AI research is moving toward machines that build other machines, which is highly unpredictable. If an AI starts designing new AI without human oversight, mistakes could cause serious harm. We need strict rules to ensure these advanced systems remain safe.",
-      "other_side": "Proponents say that letting AI help with research speeds up scientific breakthroughs dramatically. They believe humans can always step in to correct errors before they become catastrophic."
+      "headline": "Baseus 100W PicoGo Pro Charger Offers Real-Time Charging Speed Monitoring",
+      "summary": "Baseus has released the PicoGo Pro AH22 charger, featuring three USB-C ports and a smart digital display that shows charging speeds in real time. The device is currently priced $18 off its standard rate, appealing to tech enthusiasts seeking precise power management.",
+      "source": "XDA Developers",
+      "original_title": "Need to see your charging speed in real time? Baseus's 100W PicoGo Pro AH22 is now $18 off",
+      "context": "Fast charging technology allows phones and laptops to recharge much quicker than older chargers, but it can sometimes be hard to know exactly how fast your device is charging. Baseus has released a new charger called the PicoGo Pro that includes a small screen displaying the exact speed of electricity flowing into your device in real time. This feature appeals to tech enthusiasts who want precise control over their power usage and want to ensure their devices are charging efficiently. By showing the charging speed, the device helps users monitor battery health and understand the performance of their electronics better.",
+      "why_it_matters": "New chargers let users see exactly how fast their devices are powering up, giving them control over energy use. This feature helps prevent battery damage and ensures gadgets are ready when needed.",
+      "other_side": "Some consumers find the extra screen clutter unnecessary and distracting while charging. They prefer simple, silent devices that just work without requiring constant attention to details."
     },
     {
-      "headline": "AI Research Agent for Trading Strategies Added to PyPI",
-      "summary": "A new package named edge-or-noise has been added to the Python Package Index (PyPI). It functions as an AI research agent designed for developing trading strategies that are robust against self-deception or bias.",
+      "headline": "Open-Source Triarchal Democracy Governance Platform Released",
+      "summary": "The Triarchal Democracy project has released its founding documents, website, and software as open-source tools for community decision-making. The platform aims to provide a transparent, recorded method for groups to govern themselves collectively.",
+      "source": "Github.com",
+      "original_title": "Show HN: Triarchal Democracy – open-source governance with a public record",
+      "context": "Traditional voting systems can sometimes feel opaque, meaning it is hard for regular people to see exactly how decisions are made or who voted for what. The Triarchal Democracy project offers an open-source platform, which means the code is free for anyone to view and improve, designed to make group decision-making transparent and recorded. It aims to give communities a fair way to govern themselves by clearly tracking proposals and votes, ensuring everyone’s voice is counted and visible. This tool is intended for any group, from local clubs to larger organizations, looking for a more honest and inclusive way to make collective choices.",
+      "why_it_matters": "Groups can now use free software to make decisions together in a clear, recorded way. This promotes fairness and transparency in community governance, reducing arguments about how choices were made.",
+      "other_side": "Skeptics argue that no software can replace human judgment and nuanced negotiation. They fear that rigid digital voting systems might ignore important context or minority opinions."
+    },
+    {
+      "headline": "Quantum Instrumentation Controller Kit Library Updates to v0.2.456",
+      "summary": "The qick library, a quantum instrumentation controller kit, has updated to version 0.2.456 on PyPI. This release supports advancements in quantum computing hardware control and software integration for researchers and developers.",
       "source": "Pypi.org",
-      "original_title": "edge-or-noise added to PyPI",
-      "context": "In the world of finance, people use computer programs to decide when to buy or sell stocks to make money, but these programs can sometimes trick themselves into thinking a bad idea is a good one. A new software tool added to PyPI, which is a library where programmers share code, uses AI to help create trading strategies that are resistant to this kind of self-deception or bias. Essentially, it acts as a strict auditor for financial algorithms, checking their logic to ensure they aren't falling for illusions or errors in their own reasoning. This helps investors rely on data that is more honest and less prone to human-like mistakes made by machines.",
-      "why_it_matters": "This tool helps investors use AI to find better trading ideas without tricking themselves. It reduces human bias, leading to smarter financial decisions based on real data. Traders can test strategies more objectively to avoid costly losses.",
-      "other_side": "Automated trading tools can fail if the market behaves differently than expected during testing. Relying solely on AI might miss subtle human factors that affect stock prices."
-    },
-    {
-      "headline": "Samsung Expands Smart Home Savings Service to 42 US States",
-      "summary": "Samsung Electronics has expanded its Smart Home Savings service, developed in partnership with Hartford Steam Boiler, to 42 U.S. states. This expansion follows successful pilot programs in Florida and Tennessee, bringing insurance discounts to more smart home users.",
-      "source": "Samsung.com",
-      "original_title": "Samsung Expands Smart Home Savings to 42 US States",
-      "context": "Smart home devices, like security cameras or smoke detectors, can help prevent accidents, but insurance companies often offer discounts to people who have them because they are safer. Samsung has partnered with an insurance provider to expand a program that gives money back to homeowners in 42 U.S. states who use these connected devices. The program started in a few states as a test run and proved successful, so now it is available to many more people. This initiative encourages homeowners to invest in safety technology by directly rewarding them with lower insurance costs.",
-      "why_it_matters": "Smart home devices can now lower insurance costs by proving they reduce fire or theft risks. This encourages more people to buy security gadgets because they save money directly. Homeowners gain peace of mind knowing their homes are monitored and insured cheaper.",
-      "other_side": "Not all smart devices are equally reliable, and false alarms might still occur despite monitoring. Some users may feel uncomfortable sharing detailed home usage data with insurance companies."
+      "original_title": "qick 0.2.456",
+      "context": "Quantum computers are experimental machines that use the strange laws of quantum physics to solve problems far faster than standard supercomputers. However, controlling these delicate machines requires specialized hardware and software to send precise signals to the quantum bits. The qick library is a collection of programming tools that helps scientists and engineers manage this hardware, acting as a bridge between the computer code and the physical quantum device. Updating this library ensures that researchers have the latest features to stabilize and operate their quantum experiments more effectively.",
+      "why_it_matters": "Scientists are getting better tools to control quantum computers, which could solve problems classical computers can't. This progress brings us closer to breakthroughs in medicine, materials science, and cryptography.",
+      "other_side": "Experts warn that quantum computing advancements could also break current encryption methods. This poses a security risk if governments and banks do not upgrade their protection systems quickly enough."
     }
   ]
 }
