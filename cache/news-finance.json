@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Fed Raises Rates, Crushing Trump’s Hopes for Lower Borrowing Costs",
-      "summary": "The Federal Reserve unanimously voted to raise interest rates by a quarter point, directly defying President Donald Trump's demands for rate cuts. This decision highlights the central bank's independence and signals continued tight monetary policy despite political pressure.",
-      "source": "Raw Story",
-      "original_title": "Trump’s ‘high hopes’ crushed by one group he can’t push around: analysis",
-      "context": "The Federal Reserve is the central bank of the United States, and its main job is to keep prices stable so that money doesn’t lose its value too quickly. They do this by controlling interest rates, which are essentially the \"price\" of borrowing money for banks. When the Fed raises these rates, it becomes more expensive for everyone to take out loans for houses or businesses, which slows down spending and helps cool off inflation. This decision highlights the Fed’s independence, meaning they make their choices based on economic data rather than listening to political pressure from the President or Congress.",
-      "why_it_matters": "The Federal Reserve raised borrowing costs, making loans for homes and businesses more expensive. This shows that the central bank makes decisions based on economics, not political pressure from the President. It signals that money will remain tight for a while longer.",
-      "other_side": "Critics argue that high rates hurt everyday people by slowing down the economy and job growth. They believe the Fed is moving too slowly to help families struggling with debt."
+      "headline": "Japan Intensifies Currency Warnings Amid Excessive FX Swings",
+      "summary": "Japanese officials, including top currency diplomat Atsushi Mimura, have escalated warnings against sharp currency fluctuations, suggesting that markets are overreacting to known developments. This intervention highlights growing concerns over excessive foreign exchange volatility impacting economic stability.",
+      "source": "CNA",
+      "original_title": "[CNA] Japan steps up currency warnings as officials flag excessive FX moves",
+      "context": "Imagine a country’s money, like the Japanese Yen, suddenly becoming much cheaper or more expensive very quickly compared to other currencies. When this happens too fast, it scares businesses because they cannot predict their costs or profits, which can hurt the economy. The government steps in not to change the value directly, but by warning traders that such wild swings are bad for everyone and might lead to official intervention. This is like a referee blowing a whistle to calm down players who are playing too aggressively, ensuring the game (the economy) remains fair and stable for all participants.",
+      "why_it_matters": "Japan is worried that its money value is jumping up and down too fast. This scares businesses because they cannot plan for the future if costs keep changing wildly. If the government does not step in, it could hurt everyday shoppers and companies trying to grow.",
+      "other_side": "Some people argue that letting the currency move naturally is better. They say artificial fixes might cause bigger problems later or anger other countries."
     },
     {
-      "headline": "Wall Street Surges as Fed Signals Less Hawkish Stance Amid Tech Rally",
-      "summary": "Asian stocks rose following positive comments from Federal Reserve Chair Kevin Warsh after the recent rate hike, boosting investor sentiment. Nvidia shares gained significantly on strong earnings, while Broadcom also reported optimistic revenue figures, driving broader tech sector gains.",
+      "headline": "Indian Equity MF Inflows Plunge 79% to Three-Year Low",
+      "summary": "Equity mutual fund inflows in India dropped by 79% in November compared to the previous month, reaching a three-year low driven by profit-booking and reduced domestic investor enthusiasm. Despite this decline, foreign funds continued to inject over $16 billion into the market.",
       "source": "Economictimes.com",
-      "original_title": "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
-      "context": "Wall Street refers to the major stock markets in New York where people buy and sell shares of ownership in companies. Investors were worried that high interest rates would hurt company profits, but after the rate hike, officials suggested that things might not get worse than expected, which calmed nerves. At the same time, huge technology companies like Nvidia and Broadcom reported strong earnings, showing that they are making lots of money despite the tough economy. This combination of reassuring government comments and successful big tech companies caused investors to feel confident again, leading to a surge in stock prices.",
-      "why_it_matters": "Investors are feeling happier because big tech companies like Nvidia are making lots of money. This optimism helps push stock prices up, which can grow retirement funds and investment portfolios. It shows that strong company profits can calm fears about higher interest rates.",
-      "other_side": "Some experts worry this excitement is just a bubble waiting to pop. If tech earnings don't keep growing fast enough, those high stock prices could crash quickly."
+      "original_title": "[Economictimes.com] Equity MF inflows dive 79% to 3-year low on profit-booking in November",
+      "context": "In India, many regular people invest their savings into \"mutual funds,\" which are like shared baskets where professionals buy stocks on behalf of many investors. Recently, these investors pulled out a huge amount of money because they had made good profits and wanted to cash them in, similar to selling a winning lottery ticket. However, big international investors from outside India are still buying in heavily, showing they believe in the country's long-term growth despite the local pause. This creates a tug-of-war between locals taking profits and foreigners betting on future success.",
+      "why_it_matters": "Regular people in India are pulling their money out of the stock market at a record pace. This shows they are scared or just want to cash in profits instead of risking more. It signals that local trust in the market is cooling down right now.",
+      "other_side": "Foreign investors are still buying heavily, which keeps the market alive. They see long-term growth potential where locals only see short-term risk."
     },
     {
-      "headline": "Bitcoin Custody Rules Could Strengthen Bankruptcy Protections for Investors",
-      "summary": "A proposed custody rule aims to provide stronger legal protections for Bitcoin held at US brokers during bankruptcy proceedings. The new framework would clarify customer claims and define how coins in the pool are distributed, potentially increasing confidence in crypto asset safety.",
-      "source": "CryptoSlate",
-      "original_title": "Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases",
-      "context": "Bitcoin custody rules deal with what happens to your digital money if the company holding it goes bankrupt, similar to how a regular bank operates. Currently, there is some confusion about whether customers can get their specific Bitcoin back or if it gets mixed into a general pool with other people’s assets during legal proceedings. The new proposed rule aims to create clear legal protections so that if a broker fails, customers have a stronger claim to their own coins rather than being treated as general creditors. This clarity is important because it builds trust, encouraging more people to store their cryptocurrency with regulated financial institutions without fear of losing everything if the business collapses.",
-      "why_it_matters": "New rules aim to keep your Bitcoin safe if the company holding it goes bankrupt. This clarity gives regular investors more confidence to buy and hold digital currency without fear of losing everything. It helps make the crypto market safer and more stable for everyone.",
-      "other_side": "Skeptics say these rules might be too strict and slow down innovation in the crypto space. They worry it could force smaller companies out of business, leaving only giant banks to handle digital assets."
+      "headline": "Macquarie Forecasts Nifty 50 to Reach 29,000 Within 12 Months",
+      "summary": "Macquarie Research has set a bullish target of 29,000 for the Nifty 50 index over the next year, anticipating a 13% rise fueled by improved corporate earnings and a positive macroeconomic climate. The forecast underscores confidence in India's investment landscape despite recent market fluctuations.",
+      "source": "Economictimes.com",
+      "original_title": "[Economictimes.com] Macquarie Research sees Nifty at 29,000 in 12 months",
+      "context": "The Nifty 50 is simply a list of the 50 biggest and most important companies in India, acting as a scoreboard for how healthy the Indian economy is overall. A major bank named Macquarie predicts this score will go up significantly because they expect these big companies to make more profit and because the general economic mood is positive. Think of it like predicting that the average grade in a top-tier school will rise next year because teachers are getting better and students are studying harder. This forecast gives hope to investors that even if things get bumpy now, the long-term trend is upward.",
+      "why_it_matters": "A major bank predicts Indian stocks will rise significantly over the next year. This gives hope to investors who are currently nervous about recent drops. It suggests that big money believes India’s economy is strong enough to bounce back.",
+      "other_side": "Past predictions have been wrong before, so this might be overly optimistic. High hopes can lead to disappointment if company profits do not actually improve as expected."
     },
     {
-      "headline": "Microsoft Deploys AI to Slash Payment Collection Costs by One-Third",
-      "summary": "Microsoft has implemented AI solutions within its Global Treasury and Financial operations to automate debt assessment and collection processes. This technological shift has reduced collection costs by approximately 33% by eliminating manual reconciliation of customer balances before outreach.",
-      "source": "pymnts.com",
-      "original_title": "Microsoft’s AI Cuts Collection Costs by a Third",
-      "context": "Microsoft used to rely on human workers to manually check customer bills and figure out who owed them money, a process that was slow, expensive, and prone to errors. By using Artificial Intelligence (AI), which is computer software designed to mimic human thinking, they can now automatically identify unpaid debts and contact customers efficiently. This automation has cut the cost of collecting payments by about one-third because computers don’t need breaks, salaries, or training like humans do. It allows the finance team to focus on complex issues while the AI handles the repetitive task of tracking down overdue payments.",
-      "why_it_matters": "Microsoft used artificial intelligence to automate its billing process, cutting costs by a third. This proves that AI can handle boring, repetitive tasks better and cheaper than humans. Other large companies may follow suit to save money and reduce errors.",
-      "other_side": "Workers in finance departments might fear losing their jobs to automation. There is also a risk that relying too much on AI could lead to mistakes if the system glitches or misunderstands complex cases."
-    },
-    {
-      "headline": "US Adults Cut Retirement Savings to Cover Rising Daily Living Expenses",
-      "summary": "A significant majority of American adults report reducing or halting retirement contributions due to inflation and rising living costs. The survey indicates that many households are prioritizing immediate financial survival over long-term savings, raising concerns about future Social Security shortfalls.",
-      "source": "Biztoc.com",
-      "original_title": "Pay the Bills or Save for Retirement? Many U.S. Adults Say They Cut or Stopped Contributions to Cover Daily Expenses",
-      "context": "Retirement savings are funds set aside over many years to ensure people have enough money to live on after they stop working. However, rising costs for everyday items like food, gas, and housing, known as inflation, have made it difficult for many Americans to afford basic needs right now. Because they are struggling to pay current bills, most adults have had to stop putting money into their retirement accounts to survive month-to-month. This creates a long-term problem because if people aren’t saving now, they may face severe poverty later when they no longer have income from jobs or Social Security.",
-      "why_it_matters": "Many Americans are skipping retirement savings just to pay for food and bills today. This creates a huge problem for the future, as fewer people will have enough money when they stop working. It highlights how inflation is hurting long-term financial security right now.",
-      "other_side": "Some argue that blaming individuals ignores systemic issues like stagnant wages and rising healthcare costs. They suggest the government needs to fix the root causes rather than expecting people to budget their way out of poverty."
-    },
-    {
-      "headline": "Indian Stock Markets Dip Following Federal Reserve Rate Hike",
-      "summary": "Indian equity markets, including the Sensex and Nifty 50, opened marginally lower in response to the US Federal Reserve's decision to raise interest rates. Analysts suggest this global monetary tightening creates headwinds for emerging market assets and influences trading cues across Asian exchanges.",
-      "source": "Google News",
-      "original_title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "context": "When the US Federal Reserve raises interest rates, it makes investing in US dollars more attractive to global investors because they can earn higher returns on safe assets like government bonds. As money flows out of other countries and into the US to chase these better rates, the value of other currencies, including the Indian Rupee, tends to drop. This makes imports more expensive for India and can cause investors to pull their money out of Indian stock markets to move it back to America. Consequently, Indian stock indices like the Sensex and Nifty dip because the global shift in money flow creates uncertainty and reduces the available cash in those local markets.",
-      "why_it_matters": "When the US raises interest rates, it often hurts economies in other countries like India. Investors pull money out of emerging markets to move it to safer US assets. This makes it harder for developing nations to grow their businesses and create jobs.",
-      "other_side": "Indian leaders might argue that their domestic economy is strong enough to withstand global shocks. They may point to local reforms and growth strategies that protect them from outside financial changes."
-    },
-    {
-      "headline": "China’s Massive Crude Oil Import Spree May Be Short-Lived",
-      "summary": "China imported record volumes of crude oil in November, driven by lower prices secured months prior amid Middle East disruptions. However, analysts warn this buying spree is likely temporary as geopolitical risks and price volatility may curb further aggressive purchasing in the near term.",
+      "headline": "Standard Chartered Sees Strategic Stockpiling Supporting Oil Prices Through 2027",
+      "summary": "Standard Chartered analysts predict that while oil and copper prices may fall into 2027, strategic stockpiling by refiners and importers will put a floor under demand. Saudi Aramco has offered its deepest discount on Arab Light since 2003, reflecting complex dynamics in physical supply chains.",
       "source": "OilPrice.com",
-      "original_title": "China’s Crude Buying Spree May Be Short-Lived",
-      "context": "China recently bought a massive amount of crude oil at very low prices, likely locking in deals before potential price spikes caused by conflicts in the Middle East. This buying spree was a strategic move to secure energy supplies cheaply, but analysts believe it won’t last because geopolitical risks often lead to unpredictable price swings. If tensions escalate further, oil prices could become too volatile, making it risky for China to continue buying at such a rapid pace. Therefore, this period of record-breaking imports is seen as a temporary opportunity rather than a sustainable long-term strategy for the world’s largest oil importer.",
-      "why_it_matters": "China bought a massive amount of cheap oil recently, which helped lower its energy costs. However, this buying spree is likely over soon due to uncertain global politics. This shift affects global oil prices and supply chains worldwide.",
-      "other_side": "Some analysts believe China’s demand will stay high regardless of price fluctuations. They argue that industrial growth requires steady energy supplies, so any dip in imports might be temporary anyway."
+      "original_title": "[OilPrice.com] Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
+      "context": "Oil prices are usually driven by how much people want to buy it versus how much is available, but here, governments and companies are hoarding oil like storing food before a storm. They are doing this because they fear future shortages or price spikes, so even if demand drops slightly, this stockpiling keeps prices from crashing completely. It’s like neighbors banding together to buy extra firewood for winter; even if fewer people need heat one day, the collective buying ensures there is always a market for the wood. This behavior creates a safety net for oil sellers, preventing prices from falling too low.",
+      "why_it_matters": "Experts believe oil prices will stay stable because companies are hoarding supplies. This helps protect consumers from sudden price spikes at the gas pump. It also gives energy companies some security against falling demand.",
+      "other_side": "Hoarding can create fake demand that disappears quickly when storage fills up. Once the extra stock is sold, prices could crash harder than usual."
     },
     {
-      "headline": "NYSE and Nasdaq Extend Trading Hours to 23 Hours a Day",
-      "summary": "Major US stock exchanges have extended their trading sessions to operate 23 hours a day, five days a week, aiming to compete with global markets. This shift introduces new operational complexities and potential risks for traders and listed companies who must now manage continuous market exposure.",
-      "source": "The Atlantic",
-      "original_title": "Wall Street Won’t Sleep",
-      "context": "For decades, stock markets operated only during standard business hours, leaving large gaps where trading couldn’t happen across different time zones around the world. To compete with global exchanges that already operate longer hours, US markets like the NYSE and Nasdaq have extended their sessions to nearly 23 hours a day. This change allows traders to react to news and events happening in Asia and Europe almost immediately, rather than waiting until the next morning. However, it also introduces new challenges, such as increased risk of errors and the need for constant monitoring, since the market never truly closes.",
-      "why_it_matters": "Stock markets are now open almost all day, giving traders more time to buy and sell. This matches how global markets work, allowing for smoother international trading. However, it also means prices can change at any hour, increasing stress for investors.",
-      "other_side": "Critics say this constant availability leads to more impulsive and risky trading behavior. It also puts extra pressure on companies to respond to news and market moves at all hours, disrupting normal work-life balance."
+      "headline": "Nvidia Stock Erases Recent Gains Amid Volatility Concerns",
+      "summary": "Nvidia’s share price has completely given back the gains associated with CEO Jensen Huang’s return, raising questions about the sustainability of its current valuation. Multiple financial outlets highlight increasing risks and market skepticism surrounding the tech giant's stock performance.",
+      "source": "TechCrunch",
+      "original_title": "[Google News] Nvidia’s stock gives back its Huang bump entirely - TechCrunch",
+      "context": "Nvidia is the company that makes the powerful computer chips used to run artificial intelligence, making it one of the most valuable tech firms in the world. Recently, its stock price went up and then fell back down just as much, showing that investors are nervous about whether the company can keep growing at such a crazy pace. It is like a popular toy whose price skyrockets during Christmas, only to drop just as fast when parents realize they bought too many; everyone is wondering if the hype was real or just temporary excitement. This volatility reflects the high risk and high reward nature of betting on the AI boom.",
+      "why_it_matters": "Nvidia, a giant maker of computer chips, is losing value after a recent high. This worries investors who bet big on the company’s success in AI technology. It shows that even tech giants face pressure when expectations get too high.",
+      "other_side": "Stock prices often go up and down no matter how good a company is. Short-term dips might actually be a good chance to buy shares cheaper for the long run."
     },
     {
-      "headline": "Nigeria Tax Ombud Expands Protection for Rural Taxpayers via Postal Network",
-      "summary": "The Tax Ombud and NIPOST have signed an agreement to utilize postal facilities across all local government areas as access points for taxpayer complaints. This initiative aims to enhance transparency and protect taxpayers' rights, particularly in rural communities where formal grievance mechanisms are often inaccessible.",
+      "headline": "Ondo Governor Presents N937.2bn 2027 Budget Focused on Infrastructure",
+      "summary": "Ondo State Governor Lucky Aiyedatiwa has presented a substantial N937.2bn budget for 2027, with the majority allocated to capital expenditure and infrastructure development. This fiscal plan aims to drive economic growth through significant public investment in key sectors.",
       "source": "The Punch",
-      "original_title": "Tax Ombud, NIPOST partner to expand taxpayer protection",
-      "context": "In Nigeria, many people living in rural areas struggle to access formal government services because offices are often located far away in cities. The Tax Ombud, an office dedicated to protecting taxpayers' rights, partnered with the national postal service (NIPOST) to use post offices in every local government area as complaint centers. This means that even if you live in a remote village, you can walk into a nearby post office to report unfair treatment or seek help with tax issues. This initiative significantly improves transparency and ensures that citizens in underserved regions have a direct line to justice without needing to travel long distances.",
-      "why_it_matters": "Analysis pending.",
-      "other_side": "Tax collectors might argue that this adds administrative burden and slows down revenue collection. They could claim that most tax issues are already handled efficiently through existing online channels."
+      "original_title": "[The Punch] Aiyedatiwa presents N937.2bn 2027 budget",
+      "context": "In Nigeria, states like Ondo create annual budgets to decide how to spend tax money on things like roads, schools, and hospitals. Governor Lucky Aiyedatiwa has proposed spending nearly a trillion Naira, focusing mostly on building new infrastructure to help the local economy grow. This is similar to a family deciding to use their savings to fix the roof and paint the house, hoping that improving the property will increase its value and quality of life. The goal is to show that public money is being used to build tangible assets that benefit everyone in the community.",
+      "why_it_matters": "The Ondo State government plans to spend huge amounts on roads and buildings. Good infrastructure attracts business and creates jobs for locals. If done well, it raises the standard of living for everyone in the state.",
+      "other_side": "Big budgets often come with promises that are never kept. Residents worry the money might disappear into corruption instead of building real projects."
     },
     {
-      "headline": "Freight Agents Urge Extension of Electronic Bill of Lading Deadline",
-      "summary": "Freight forwarders in Nigeria are requesting Customs to postpone the mandatory implementation of electronic Bills of Lading until February 2027. Stakeholders cite logistical challenges and festive-season disruptions as reasons why the current timeline is unfeasible for smooth PAAR processing.",
+      "headline": "Sokoto’s N866.1bn 2027 Budget Faces Implementation Scrutiny",
+      "summary": "Sokoto State has proposed a N866.1bn budget for 2027 targeting education, health, and road infrastructure, but residents remain skeptical about execution. The announcement highlights the ongoing challenge of translating large-scale fiscal promises into tangible developmental outcomes.",
       "source": "The Punch",
-      "original_title": "Agents appeal for February 2027 e-Bills implementation deadline",
-      "context": "A Bill of Lading is a critical legal document in shipping that acts as a receipt for goods, a contract between the shipper and carrier, and proof of ownership. The Nigerian government wants to switch entirely to electronic versions of these documents to speed up customs processing and reduce fraud, but freight agents argue the timeline is too aggressive. They cite logistical challenges, such as unreliable internet connectivity and a lack of digital infrastructure, as reasons why they cannot meet the current deadline. Consequently, they are asking for an extension until February 2027 to ensure that the transition doesn’t disrupt the flow of goods, especially during busy festive seasons.",
-      "why_it_matters": "Shipping agents want more time to switch to digital documents for cargo. Rushing this change could cause delays and confusion during busy holiday seasons. Extending the deadline ensures the new system works smoothly before being forced on everyone.",
-      "other_side": "Customs officials might insist that sticking to the original timeline is necessary to modernize trade. They could argue that delays set a bad precedent and hinder efforts to reduce corruption and improve efficiency."
+      "original_title": "[The Punch] Sokoto’s development promises face test of implementation",
+      "context": "Sokoto State has also proposed a massive budget for 2027, promising to improve education, health, and roads with over 800 billion Naira. However, many residents doubt that the government will actually finish these projects or that the money will be spent wisely, leading to skepticism about the promises. It is like a contractor promising to build a beautiful house but having a history of leaving jobs unfinished or misusing funds, causing neighbors to question if anything will ever really get done. This highlights the common gap between political promises and the reality of getting work completed.",
+      "why_it_matters": "Sokoto State has a large budget for schools and hospitals but faces heavy doubt. People are tired of hearing plans without seeing results on the ground. This highlights the gap between what politicians promise and what actually gets built.",
+      "other_side": "Starting with a big plan is necessary to fix years of neglect. Change takes time, and criticism might slow down important progress."
+    },
+    {
+      "headline": "Germany’s AfD Challenges Chancellor Merz’s Budget Accounting Practices",
+      "summary": "The Alternative for Germany party plans to legally challenge Chancellor Friedrich Merz’s proposed 2027 federal budget, alleging serious accounting irregularities. This political dispute threatens to stall legislative progress on critical national fiscal planning.",
+      "source": "Rt-english.com",
+      "original_title": "[Rt-english.com] Germany’s AfD plans to challenge Merz’s budget ‘trick’ – Bild (VIDEO)",
+      "context": "Germany’s main opposition party, the AfD, is accusing the Chancellor of using tricky accounting methods to hide how much debt the country is actually running up. They plan to take this dispute to court, arguing that the government is not being transparent about its finances, which could delay important national decisions. This is akin to a student being accused of cheating on a math test by hiding answers in the margins, leading to a formal investigation that stops any progress until the truth is verified. Such political fights can stall necessary funding and planning for the country’s future.",
+      "why_it_matters": "A political party in Germany is suing over the national budget details. This delays funding for important services like healthcare and defense. It shows how political fights can stop governments from doing their jobs effectively.",
+      "other_side": "Checking every number is vital to prevent waste and fraud. Legal challenges ensure transparency and keep leaders honest with taxpayer money."
+    },
+    {
+      "headline": "South African Senator Proposes Massive Tuition-Free Scholarship Program",
+      "summary": "Edo South Senator Neda Imasuen has announced a scholarship initiative providing three-year tuition-free places to 50 students at FCE Ekiadolor. While primarily an educational announcement, it reflects broader discussions on state-level funding allocations and social welfare economics.",
+      "source": "The Punch",
+      "original_title": "[The Punch] Edo senator gives free tuition to 50 students",
+      "context": "A senator in South Africa has proposed a program to pay for three years of college tuition for 50 students, aiming to help young people access higher education without financial stress. While small in number, this initiative reflects a larger conversation about how governments should support social welfare and education to uplift communities. It is like a community leader setting aside a fund to pay for a few kids’ sports gear, recognizing that removing small barriers can help talented individuals succeed. This move emphasizes the importance of investing in human potential through direct financial aid.",
+      "why_it_matters": "A senator is offering free college spots to help students succeed. Education opens doors to better jobs and lifts families out of poverty. This small program reflects a larger push to make learning accessible for all.",
+      "other_side": "Free tuition costs tax money that could be spent elsewhere. Critics ask if this specific group is being favored unfairly over others who need help."
+    },
+    {
+      "headline": "Togo Ex-PM and NBA President Demand Increased Investment in Women’s Economic Empowerment",
+      "summary": "Togo’s former Prime Minister Victoire Tomegah-Dogbé and NBA President Oyinkansola Badejo-Okusanya called for greater investment in women’s economic empowerment during a Lagos event. Their appeal underscores the financial imperative of gender-inclusive economic policies for sustainable growth.",
+      "source": "The Punch",
+      "original_title": "[The Punch] Togo Ex-PM, NBA President demand more opportunities for women",
+      "context": "Leaders in Togo and Nigeria are calling for more money to be spent specifically on helping women start businesses and join the workforce, arguing that economies grow faster when everyone participates. They believe that supporting women economically is not just fair, but essential for sustainable growth, similar to how a team plays better when all positions are filled with strong players. This appeal highlights a global shift toward recognizing that gender equality is a powerful engine for poverty reduction and economic stability. By empowering women financially, societies can unlock hidden talent and drive broader prosperity.",
+      "why_it_matters": "Leaders are urging more money to help women start businesses and earn income. When women thrive, entire communities become healthier and richer. Investing in half the population doubles the chances for economic growth.",
+      "other_side": "Some argue that gender-specific programs divide focus and resources. They believe general economic policies should help everyone equally without special categories."
     }
   ]
 }
