@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Fed Rate Hikes Threaten Bank Stocks, Warns RBC Analyst",
-      "summary": "RBC Capital Markets' Gerard Cassidy warns that further interest rate hikes by the Federal Reserve could severely damage bank stock valuations. The commentary highlights the fragility of financial institutions in a high-rate environment and touches on emerging AI cyber threats facing the sector.",
-      "source": "Biztoc.com",
-      "original_title": "If Fed has to raise rates more it could be very damaging to bank stocks, says RBC's Gerard Cassidy",
-      "context": "Imagine a bank as a place where you keep your money safe, and the bank uses that money to lend to others. When the government raises interest rates, it becomes more expensive for people to borrow money, which means fewer loans are made and existing loans might be harder to pay back. This creates stress for banks because they might lose money if borrowers default or if the value of their investments drops. Analysts worry that if rates keep going up, these financial pressures could cause the stocks of these banks to lose value quickly, making investors nervous about their safety.",
-      "why_it_matters": "Higher interest rates make borrowing money more expensive for banks. This can lower their profits and cause the value of their stocks to drop, which might scare away everyday investors who hold bank shares.",
-      "other_side": "Some argue that higher rates actually help banks earn more profit on the savings accounts they offer customers, potentially offsetting the risks from slower lending."
-    },
-    {
-      "headline": "US Stocks Rise as Oil Prices Tumble Amid AI Investment Concerns",
-      "summary": "US equity markets closed mostly higher with bonds gaining strength as oil prices dropped significantly. Despite the daily gains, major indexes suffered weekly losses due to growing skepticism regarding the valuation and returns of recent artificial intelligence investments following a sharp Nasdaq drop.",
-      "source": "CNA",
-      "original_title": "US stocks end mostly higher and bonds gain as oil drops",
-      "context": "Oil prices act like a barometer for the global economy; when they drop significantly, it often means there is less demand for energy, which can slow down business activity. While lower oil prices usually help consumers by making gas cheaper, stock markets sometimes rise in anticipation of other economic shifts, such as bonds becoming more attractive. However, investors are currently skeptical about how much profit companies will actually make from their huge spending on artificial intelligence, leading to a \"reality check\" that causes stock values to wobble despite short-term gains.",
-      "why_it_matters": "When oil prices fall, it usually means cheaper gas and heating bills for regular people, which helps stretch household budgets. However, if companies are losing faith in AI investments, it could slow down future tech innovation and job growth in that sector.",
-      "other_side": "Critics say that falling oil prices hurt energy companies and workers in those industries, leading to potential job losses in states reliant on oil production."
-    },
-    {
-      "headline": "Treasury Rule Change Could Reshape Bitcoin Trading Dynamics",
-      "summary": "A regulatory rule change scheduled for December 31 in the US Treasury market is expected to have significant implications for Bitcoin trading. Traders are monitoring treasury funding levels closely as they anticipate shifts in crypto futures behavior at year-end.",
-      "source": "CryptoSlate",
-      "original_title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
-      "context": "The US Treasury market is essentially the world's largest borrowing club, where governments sell IOUs (bonds) to raise money, and this system relies heavily on trust and smooth transactions. A new rule changing how these trades are settled means that the timing and mechanics of buying and selling these government debts will shift, creating a ripple effect throughout the financial system. Because Bitcoin and other cryptocurrencies often move in sympathy with traditional finance—especially when cash is tight or plentiful—changes in this massive government debt market can unexpectedly jolt the price and trading behavior of digital currencies like Bitcoin.",
-      "why_it_matters": "New government rules for how Treasury bonds are traded can change how much cash is available for buying Bitcoin. This means crypto prices could become more volatile or behave differently as the year ends, affecting anyone holding digital coins.",
-      "other_side": "Some traders believe these changes are minor and will not significantly impact the overall stability or long-term price trends of major cryptocurrencies like Bitcoin."
-    },
-    {
-      "headline": "Joe Montana’s Liquid 2 Ventures Raises Funds for Private Markets",
-      "summary": "Former NFL quarterback Joe Montana continues his expansion in the private markets through his firm Liquid 2 Ventures. The company, which pivoted to venture capital in 2015, has recently raised additional funds, highlighting celebrity involvement in sophisticated investment strategies.",
-      "source": "Biztoc.com",
-      "original_title": "Q&A with Joe Montana about his venture capital business",
-      "context": "Private markets refer to investing in companies that are not publicly traded on stock exchanges, meaning you cannot simply buy shares through an app; instead, wealthy individuals or firms invest directly into businesses early on. Joe Montana, a famous former football player, has moved beyond his sports career to become an investor in these exclusive opportunities, leveraging his fame and network to find promising startups before they go public. By raising new funds for his firm, he is showing that celebrity status is increasingly being used as a tool to access high-risk, high-reward investment strategies that were previously reserved for professional financiers.",
-      "why_it_matters": "When famous athletes invest large sums of money into private businesses, it brings attention and credibility to risky investment types. This encourages other non-professionals to put their hard-earned money into complex ventures they might not otherwise understand.",
-      "other_side": "Skeptics worry that celebrity endorsements often mask high risks, leading fans to lose money in deals that were not properly vetted by financial experts."
-    },
-    {
-      "headline": "Nigerian Government Launches N1tn Sports Infrastructure Bond",
-      "summary": "The Nigerian Federal Government plans to raise N1 trillion through a specialized sports infrastructure bond to rehabilitate dilapidated facilities nationwide. This financial instrument marks a significant public-private partnership effort to modernize the country's sporting assets.",
+      "headline": "Nigeria’s Petrol Exports Surge to N2.06tn, West Africa Leads",
+      "summary": "Official data from the National Bureau of Statistics reveals that Nigeria's petrol exports reached a staggering N2.06 trillion in the first nine months of 2026. West Africa remains the dominant market, absorbing over 71% of these exports, with Togo alone accounting for N1.25 trillion of the total value.",
       "source": "The Punch",
-      "original_title": "FG plans renovation of Nigeria’s sports facilities – Dikko",
-      "context": "Many developing nations struggle to find enough money to fix basic infrastructure like roads, schools, and stadiums because regular taxes aren't always enough. To solve this, the Nigerian government created a special type of loan called a \"bond,\" specifically dedicated to building and repairing sports facilities, inviting investors to lend money in exchange for future repayment with interest. This approach allows the country to modernize its sporting assets without immediately raising taxes, while also encouraging private companies to partner with the government to ensure the projects are built efficiently and effectively.",
-      "why_it_matters": "Building better sports facilities gives young people safer places to play and compete, which improves public health and community pride. It also creates local jobs and attracts tourism, boosting the country's economy through new revenue streams.",
-      "other_side": "Opponents argue that this money should be spent on urgent needs like hospitals or schools instead of spending billions on stadiums and arenas."
+      "original_title": "[The Punch] Nigeria’s petrol exports hit N2.06tn, West Africa leads — Nigeria’s petrol exports reached N2.06tn in nine months of 2026, with West Africa taking 71.47 per cent and Togo alone receiving N1.25tn, NBS data shows.",
+      "context": "Context pending.",
+      "why_it_matters": "Nigeria is selling more fuel to its neighbors than ever before, bringing in huge amounts of money for the country. This shows that even if local supply is tight, the region still relies heavily on Nigerian petrol, which could help stabilize the national economy if managed well.",
+      "other_side": "Critics might argue this highlights a failure to meet local demand at home. If fuel is being shipped out for profit while locals face shortages or high prices, it raises questions about who really benefits from these sales."
     },
     {
-      "headline": "Nigeria Begins N70,000 Transport Allowance Payments to Civil Servants",
-      "summary": "The Federal Government of Nigeria has commenced payments of a N70,000 transport allowance to federal civil servants. This fiscal disbursement is part of broader government efforts to support workforce welfare and manage public sector compensation structures.",
+      "headline": "FG Urges Removal of Bureaucratic Barriers to Boost Business Growth",
+      "summary": "The Director General of PEBEC, Zahrah Audu, has called on Federal Government agencies to eliminate bureaucratic hurdles that stifle business expansion. This directive aligns with Oyedele's plans to simplify licensing procedures to significantly improve Nigeria's overall business environment.",
       "source": "The Punch",
-      "original_title": "FG begins N70,000 transport allowance payments to workers",
-      "context": "In many countries, civil servants are government employees who work in stable, non-political roles like teachers, clerks, or administrative staff, and they rely on steady salaries to support their families. With rising costs for food and fuel, the government introduced a specific extra payment—a transport allowance—to help these workers cover the increasing expense of commuting to work. This direct cash injection is designed to ease the daily financial burden on public sector employees, ensuring they can afford to get to their jobs despite inflation squeezing household budgets.",
-      "why_it_matters": "Giving civil servants extra cash for transport helps them cope with rising living costs, ensuring they can still afford to get to work. This supports the daily functioning of government services and reduces stress among public employees.",
-      "other_side": "Critics point out that this adds to the national debt and inflation, meaning taxpayers ultimately foot the bill for increased government spending."
+      "original_title": "[The Punch] FG agencies must remove barriers to business growth – PEBEC — PEBEC DG Zahrah Audu says FG agencies must cut bureaucracy to improve Nigeria’s business environment, as Oyedele outlines plans to simplify licensing.",
+      "context": "Context pending.",
+      "why_it_matters": "Making it easier and faster to start a business encourages people to open shops and companies. This creates jobs and helps the economy grow because fewer people are stuck waiting in lines or dealing with confusing paperwork just to operate legally.",
+      "other_side": "Some worry that cutting red tape might lead to less oversight. Without strict rules, there could be more fraud or unsafe businesses popping up without proper checks."
     },
     {
-      "headline": "Skydance Prepares Mass Layoffs Amid $80bn Debt Burden",
-      "summary": "Media conglomerate Skydance is preparing to lay off thousands of employees as it attempts to service over $80 billion in debt incurred from major acquisitions. The restructuring reflects the severe financial pressures facing large media entities post-consolidation.",
-      "source": "Techdirt",
-      "original_title": "Skydance Preps Massive Wave Of New Layoffs, Because Pointless Media Consolidation Always Sucks",
-      "context": "Skydance is a large entertainment company that recently bought other major media businesses, financing these purchases by taking on a massive amount of debt, similar to using a very large credit card to buy a house. Now that they owe over $80 billion, the monthly payments (interest) on that debt are eating up most of their profit, leaving little room for error or growth. To survive and stop bleeding money, the company is forced to cut costs drastically, which unfortunately means laying off thousands of employees to reduce their ongoing expenses and manage their heavy financial load.",
-      "why_it_matters": "Massive layoffs at a big media company show how dangerous heavy debt loads can be when companies borrow too much to grow. This warns other large corporations that taking on huge loans for acquisitions can lead to severe cutbacks if things go wrong.",
-      "other_side": "Supporters claim these tough cuts are necessary to save the company from bankruptcy, ensuring it survives to provide entertainment content in the long run."
+      "headline": "Canada and India Slash Tariffs on 95% of Trade in Historic Deal",
+      "summary": "Prime Minister Mark Carney and Narendra Modi have agreed to eliminate or slash tariffs on more than 95% of bilateral trade through a new Comprehensive Economic Partnership Agreement. This strategic move aims to reduce Canada's economic dependence on the United States while revitalizing diplomatic ties strained by recent geopolitical tensions.",
+      "source": "RTE",
+      "original_title": "[RTE] Canada, India agree to slash or eliminate most tariffs — Canada and India have struck a deal that would slash or eliminate tariffs on more than 95% of trade, Prime Minister Mark Carney said as he hosted his counterpart Narendra Modi as part of Canada's push to reduce its economic dependence on the United States.",
+      "context": "Context pending.",
+      "why_it_matters": "Canada and India are lowering taxes on goods traded between them, which means cheaper products for shoppers and more opportunities for companies. This deal helps both countries make more money together and reduces their reliance on other big powers like the US.",
+      "other_side": "Local industries in both countries might struggle to compete with cheaper imports. Small businesses could lose out if they cannot match the prices of larger foreign competitors flooding the market."
     },
     {
-      "headline": "Trump Admin Welcomes 65,000 Foreign Workers Impacting Labor Market",
-      "summary": "The Trump administration has announced policies to admit nearly 65,000 additional foreign workers, signaling a shift in labor market dynamics. This influx of international talent is expected to influence domestic wage structures and sector-specific labor supplies.",
-      "source": "The Daily Caller",
-      "original_title": "Trump Administration Lays Out Welcome Mat For Nearly 65,000 Foreign Workers",
-      "context": "Countries often face labor shortages where there are not enough local workers to fill specific jobs, so they invite skilled workers from other countries to come and work there. The Trump administration’s policy to admit tens of thousands of foreign workers is intended to plug gaps in the workforce, particularly in industries needing specialized skills. However, bringing in a large number of new workers can increase the supply of labor, which may put downward pressure on wages for certain jobs, potentially affecting how much domestic workers can earn in those sectors.",
-      "why_it_matters": "Bringing in thousands of foreign workers helps fill job gaps in industries that struggle to hire locally, keeping businesses running smoothly. This influx can keep prices stable by maintaining a steady supply of labor for essential services.",
-      "other_side": "Local workers often fear that an increase in labor supply drives down wages and makes it harder for citizens to find well-paying jobs in their own communities."
+      "headline": "FG Exposes MDAs Borrowing Billions Without Cost Estimates",
+      "summary": "The Federal Government has raised serious concerns regarding Ministries, Departments, and Agencies (MDAs) securing foreign loans without adequate project designs or cost estimates. Authorities have directed the Justice Ministry and Bureau of Public Procurement to intervene in loan negotiations to ensure fiscal responsibility and proper project planning.",
+      "source": "The Punch",
+      "original_title": "[The Punch] MDAs borrow billions without project cost estimates – FG — FG raises concern over MDAs securing foreign loans without project designs or cost estimates, and directs the Justice Ministry and BPP into loan negotiatio",
+      "context": "Context pending.",
+      "why_it_matters": "Stopping government departments from taking loans without clear plans prevents the country from going into bad debt. It ensures that borrowed money is actually used for useful projects rather than wasted on things that don’t exist or aren’t needed.",
+      "other_side": "Bureaucrats might say these delays slow down urgent projects. Strict controls can sometimes mean that critical infrastructure gets built too slowly when speed is needed."
     },
     {
-      "headline": "Euronext Markets Report Real-Time Stock Data Volatility",
-      "summary": "Real-time data from Euronext Markets indicates active trading conditions with specific focus on SOLAR securities. Investors are monitoring these live quotes for immediate indicators of market sentiment and liquidity trends in European exchanges.",
-      "source": "Google News",
-      "original_title": "SOLAR 153SPSOPENB | NLBNPNL3V4U1 | Euronext exchange Live quotes - Euronext Markets: Real-time Stock Market Data | live",
-      "context": "Euronext is one of Europe’s main stock exchanges, acting like a giant marketplace where buyers and sellers meet to trade shares of companies listed across several European countries. \"Real-time data volatility\" refers to the rapid and unpredictable ups and downs in stock prices that happen second-by-second as traders react to news and sentiment. Investors watch these live numbers closely, especially for specific securities like SOLAR, to gauge whether people are excitedly buying or nervously selling, which helps them decide whether to enter or exit the market at that exact moment.",
-      "why_it_matters": "Sudden swings in stock prices on European exchanges can quickly wipe out investor savings or create quick profits for day traders. These rapid changes highlight how fast modern markets move and the need for careful monitoring of personal investments.",
-      "other_side": "Some analysts suggest that this volatility is just normal market noise and does not reflect any real underlying problems with the companies involved."
+      "headline": "China's Graduate Job Crisis Highlights Slowing Economy",
+      "summary": "A top student's struggle to find employment after applying to 500 jobs underscores the crumbling belief among Chinese graduates that degrees guarantee better lives. This individual case reflects a broader national trend where youth unemployment is rising amidst a slowing economy, challenging traditional career expectations.",
+      "source": "BBC News",
+      "original_title": "[BBC News] China unemployment: A top student applies for 500 jobs but lands none — For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "context": "Context pending.",
+      "why_it_matters": "Young people in China are finding it much harder to get good jobs despite working hard in school. This signals that the economy is slowing down, which affects families’ spending and future growth across the whole country.",
+      "other_side": "Some argue that students are choosing the wrong careers or expecting too much. They suggest that the problem isn’t the economy, but that graduates need to lower their expectations or learn different skills."
     },
     {
-      "headline": "Gen Z Shifts Holiday Shopping Searches from Google to TikTok",
-      "summary": "A new report reveals that UK Gen Z consumers are increasingly using TikTok instead of Google Search for holiday gift inspiration. This behavioral shift poses challenges for traditional search-based advertising models and highlights the growing financial impact of social commerce platforms.",
-      "source": "Tubefilter",
-      "original_title": "Sorry, Google: Gen Z is searching for Christmas gifts on TikTok this year",
-      "context": "For decades, Google Search was the primary way people looked up ideas, reviews, and inspiration online, serving as the central hub for consumer discovery. However, younger generations, known as Gen Z, are increasingly treating social media apps like TikTok as their search engines, preferring short videos and influencer recommendations over traditional text-based results. This shift forces advertisers to change their strategies, as brands can no longer rely solely on appearing at the top of a search list but must now compete for attention in fast-moving, algorithm-driven video feeds.",
-      "why_it_matters": "When young shoppers stop using search engines and start using social media for gift ideas, traditional ad companies lose their biggest audience. This forces brands to change how they sell products, moving away from simple web searches toward video content and influencer marketing.",
-      "other_side": "Traditionalists argue that Google remains more reliable for finding specific product details and reviews, so TikTok’s influence may be overhyped compared to proven search tools."
+      "headline": "Lagos Blue Economy Project Promises €410m Investment and Job Creation",
+      "summary": "Oluwadamilola Emmanuel, Lagos Blue Economy adviser, outlines how significant investments in waterways and ferry terminals will drive economic prosperity. The €410 million Omi Eko project is designed to boost mobility and create substantial employment opportunities, positioning Lagos as a hub for blue economy growth.",
+      "source": "The Punch",
+      "original_title": "[The Punch] Waterways hold key to prosperous Lagos – Oluwadamilola Emmanuel — Lagos Blue Economy adviser Oluwadamilola Emmanuel explains how waterways, ferry terminals and the €410m Omi Eko project will boost jobs and mobility.",
+      "context": "Context pending.",
+      "why_it_matters": "Lagos is investing millions in better boat transport and waterways to ease traffic and create new jobs. This modernizes the city’s infrastructure and gives residents safer, faster ways to travel around the busy metropolis.",
+      "other_side": "Environmental groups might worry about how construction affects rivers and wildlife. There is also a risk that only wealthy areas get access to these new services, leaving poorer communities behind."
+    },
+    {
+      "headline": "Health Workers Reject 30% Pay Rise as Insufficient to Stop Brain Drain",
+      "summary": "Doctors and nurses have dismissed the Federal Government's proposed 30% salary increase as merely interim relief that fails to address systemic issues. They argue that this pay hike will not stop the 'Japa' syndrome, emphasizing that comprehensive Collective Bargaining Agreements are necessary to retain talent in the healthcare sector.",
+      "source": "The Punch",
+      "original_title": "[The Punch] 30% pay rise won’t stop Japa – Doctors, nurses — Doctors and nurses say the FG’s 30% pay rise is only an interim relief and will not stop Japa, as talks on the Collective Bargaining Agreement continue.",
+      "context": "Context pending.",
+      "why_it_matters": "Healthcare workers rejecting a pay raise shows deep frustration with low wages and poor working conditions. This conflict warns that unless doctors and nurses are treated better, the country will continue to lose its best medical talent to other nations.",
+      "other_side": "The government argues that raising salaries further would break the budget. They believe that a 30% increase is a fair compromise given the limited funds available right now."
+    },
+    {
+      "headline": "UNILAG Don Reveals Why He Chose Academia Over High-Paying Banking Jobs",
+      "summary": "Professor Sunday Adebisi of UNILAG Business School shares his decision to reject lucrative banking offers to pursue academia and train students as job creators. His story highlights the evolving landscape of higher education and its role in fostering entrepreneurship rather than just employment within the financial sector.",
+      "source": "The Punch",
+      "original_title": "[The Punch] I abandoned banking jobs to become lecturer— UNILAG don, Prof Adebisi — UNILAG Business School’s Prof Sunday Adebisi explains why he turned down bank job offers for academia and how he trains students to be job creators.",
+      "context": "Context pending.",
+      "why_it_matters": "A professor choosing teaching over a high-paying bank job inspires others to value education and community impact. It shows that building future leaders through teaching can be just as rewarding as making quick money in finance.",
+      "other_side": "Skeptics might say this choice is unrealistic for most people. With high living costs, few can afford to turn down large salaries, so this story may not reflect everyday reality for many graduates."
+    },
+    {
+      "headline": "India-Canada CEPA Conclusion Marks Historic Economic Milestone",
+      "summary": "Prime Ministers Modi and Carney announced the successful conclusion of negotiations for the Comprehensive Economic Partnership Agreement (CEPA). This historic milestone signifies a major shift in economic relations between the two nations, promising deeper trade integration and reduced tariffs following years of diplomatic friction.",
+      "source": "Times of India",
+      "original_title": "[The Times of India] ‘Historic milestone in economic relations’: PM Modi, Mark Carney announce conclusion of India-Canada CEPA negotiations — NEW DELHI: India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA), with Prime Minister Narendra Modi and",
+      "context": "Context pending.",
+      "why_it_matters": "Finalizing a major trade agreement between India and Canada boosts confidence in global partnerships. It proves that two large economies can work together effectively to reduce costs and increase exports for their citizens.",
+      "other_side": "Political rivals in both countries might claim the deal favors the other side too much. Citizens could feel that their local industries are being sacrificed for international gains."
+    },
+    {
+      "headline": "Canada-India Tariff Deal Signals Shift from Diplomatic Hostility to Economic Cooperation",
+      "summary": "The announcement of a tariff reduction deal comes just two years after both countries expelled diplomats over serious allegations, marking a dramatic pivot in their relationship. This economic rapprochement demonstrates how commercial interests can drive diplomatic thawing even after severe political disputes.",
+      "source": "CBS News",
+      "original_title": "[CBS News] Canada, India announce deal to reduce or eliminate nearly all tariffs — The deal comes just two years after the two countries expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
+      "context": "Context pending.",
+      "why_it_matters": "This deal shows that business interests can heal political fights between nations. When countries start trading freely again, it often leads to lasting peace and stronger diplomatic relationships after past conflicts.",
+      "other_side": "Hardliners might argue that forgiving past insults weakens national pride. They believe that economic ties should not come at the cost of ignoring serious diplomatic offenses."
     }
   ]
 }
