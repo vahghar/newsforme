@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Microsoft Confirms Windows 11 CPU Speed Bug in Task Manager",
-      "summary": "Microsoft has acknowledged a bug in recent Windows 11 updates that causes the Task Manager to display artificially low processor speeds. While the company assures that actual PC performance remains unaffected, engineers are currently working on a fix for this display anomaly.",
-      "source": "Trak.in",
-      "original_title": "Microsoft Confirms Windows 11 Task Manager CPU Speed Bug With No Fix Yet — Recent Windows 11 updates make Task Manager show artificially low processor speeds, though Microsoft says actual PC performance is unaffected while engineers hunt for a fix.",
-      "context": "Think of your computer’s Task Manager as a dashboard that shows you how hard your car engine is working. Recently, Microsoft discovered that the \"speedometer\" on this dashboard was broken and showing numbers that were much lower than they should be, making it look like the car was moving slowly when it wasn't. This is just a display error; the actual engine (your computer's performance) is running perfectly fine and hasn't been damaged or slowed down at all. Engineers are now rushing to fix the gauge so users can see accurate information again without worrying about their computer's real power.",
-      "why_it_matters": "This bug is just a display error, not a real problem with your computer. It shows that even big tech companies make small mistakes that can confuse users. You do not need to worry about your PC slowing down because of this.",
-      "other_side": "Some people might think their computer is broken or slow when it isn't. This could cause unnecessary panic and support calls for Microsoft."
+      "headline": "Oracle AI Cloud Backlog Shrinks Amid US Chip Restrictions",
+      "summary": "Oracle's contracted revenue dropped by $26 billion quarter-over-quarter as US export controls on advanced semiconductors impacted its cloud infrastructure business. Despite the decline, the company claims that canceled orders have already been replaced by other business.",
+      "source": "Theregister.com",
+      "original_title": "[Theregister.com] Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "context": "Oracle is a massive company that builds the computer systems and software that many businesses use to store their data. Recently, the US government stopped companies from selling the fastest computer chips to certain countries because of national security worries. This rule made it much harder for Oracle to sell its high-end cloud services to those restricted regions, causing a sudden drop in their future earnings. However, Oracle says they are already finding new customers elsewhere to make up for the lost business.",
+      "why_it_matters": "This shows how government rules can directly hurt big tech companies' profits. It proves that politics and trade limits have a real price tag on business growth.",
+      "other_side": "Some argue these restrictions are necessary to protect national security. They believe slowing down certain tech helps keep the country safe from rivals."
     },
     {
-      "headline": "AI-Powered Hackers Breach US Nuclear and Space Facilities",
-      "summary": "Researchers have uncovered a wave of sophisticated cyberattacks targeting US government agencies, including NASA and nuclear arsenal facilities. These breaches utilize AI-powered techniques, marking a significant escalation in state-level cyber threats against critical national infrastructure.",
-      "source": "Rt-english.com",
-      "original_title": "AI-powered hackers targeted US nuclear and space facilities – researchers",
-      "context": "For years, hackers have tried to steal secrets from government computers using standard tricks like phishing emails or writing malicious code by hand. Now, attackers are using artificial intelligence to automate these attacks, allowing them to find weaknesses in security systems faster and more cleverly than humans ever could. These specific targets, like nuclear facilities and space agencies, hold some of the most sensitive national secrets, meaning a breach could threaten global safety. This shift marks a dangerous new era where machines help machines break into the most protected digital vaults in the world.",
-      "why_it_matters": "Hackers are now using smart AI to break into very sensitive places like nuclear sites. This makes national security much more dangerous than before. We must find new ways to protect these important government systems from digital attacks.",
-      "other_side": "Critics argue that the government itself uses similar AI tools for defense. They say this is an arms race that everyone is forced to join."
+      "headline": "Microsoft and Anthropic Warn of Imminent AI Catastrophe",
+      "summary": "Executives from Microsoft and Anthropic have issued stark warnings that artificial intelligence could cause catastrophic damage sooner than anticipated. Their concerns highlight the urgent need for safety measures as AI capabilities rapidly advance.",
+      "source": "BroBible",
+      "original_title": "[BroBible] Microsoft And Anthropic Executives Warn AI Could Cause Catastrophic Damage Much Sooner Than We Realize",
+      "context": "Artificial Intelligence is computer software that can learn to do tasks like writing or creating images, but it sometimes makes mistakes or acts unpredictably. Microsoft and Anthropic are two major players building these powerful AI systems, and they are now scared that the technology might become too dangerous too quickly. They worry that if AI gets smarter than humans without proper safety checks, it could cause serious harm to society before we have time to stop it. Their warning is an urgent plea for everyone to slow down and build better safeguards before things get out of control.",
+      "why_it_matters": "Big AI creators are admitting their own tools might be dangerous too soon. This pushes for faster safety rules before things get out of control.",
+      "other_side": "Critics say these warnings are just fear tactics to scare people. They believe it is a way to slow down competition or gain more attention."
     },
     {
-      "headline": "OpenAI Launches Skydive Voice-Controlled Computer Tool",
-      "summary": "OpenAI has introduced Skydive, a new macOS tool that allows users to control their computers via voice commands. This feature runs over ten times faster than previous ChatGPT computer capabilities, intensifying OpenAI's competitive rivalry with Anthropic in the AI agent space.",
-      "source": "Trak.in",
-      "original_title": "OpenAI Launches Skydive to Let Users Control Computers by Voice",
-      "context": "OpenAI, the company behind ChatGPT, wants to make computers easier to use by letting people talk to them instead of typing commands. Their new tool, Skydive, acts like a voice-activated remote control for Mac computers, allowing users to open apps or type documents just by speaking. It is significantly faster than previous versions because it has been optimized to understand and execute instructions with less delay. This launch is part of a fierce competition between different AI companies to see who can build the smartest and most helpful personal assistant.",
-      "why_it_matters": "Talking to your computer is becoming much faster and easier for everyone. This changes how we work by letting us use our voices instead of typing. It pushes other companies to make their own voice tools better too.",
-      "other_side": "Some users worry about privacy when computers listen to everything you say. Others fear this will replace human jobs in customer service quickly."
+      "headline": "OpenAI Leaders Push for New Federal AI Regulatory Agency",
+      "summary": "Leaders at OpenAI are advocating for the creation of a dedicated federal agency to oversee and regulate artificial intelligence technology. This move signals a shift in industry stance toward formalized government oversight of AI development and deployment.",
+      "source": "Los Angeles Times",
+      "original_title": "[Google News] OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Los Angeles Times",
+      "context": "For years, big tech companies preferred to regulate themselves rather than let the government interfere with how they built new tools. OpenAI, the famous group behind ChatGPT, has suddenly changed its mind and wants the federal government to create a special agency just for watching over AI. This shift happens because leaders realize that self-policing isn't enough when the technology is evolving so fast and carrying such huge risks. By asking for formal rules, they hope to create a stable environment where AI can grow safely under official supervision.",
+      "why_it_matters": "This means the government will likely start controlling AI like cars or food. Companies want clear rules so they know exactly what is allowed.",
+      "other_side": "Many worry this gives politicians too much power over new technology. Others think strict rules will kill innovation and make progress slower."
     },
     {
-      "headline": "South Korea to Roll Out Free Nationwide AI Agents",
-      "summary": "The South Korean government is launching a program to provide free AI agents accessible via phone, text, and TV. Backed by domestic models from major telecoms like SK Telecom and Kakao, these assistants are designed to complete tasks for citizens without requiring complex prompting.",
-      "source": "Trak.in",
-      "original_title": "South Korea to Launch Free Nationwide AI Agents via Phone, Text, and TV",
-      "context": "South Korea is trying to make life easier for its citizens by giving everyone free access to AI assistants that can handle daily tasks like booking appointments or answering questions. Instead of requiring complex instructions, these helpers are designed to understand natural requests through phone calls, text messages, or even television interfaces. The technology runs on domestic systems built by local telecommunications companies, ensuring that the country controls its own digital infrastructure. This initiative aims to democratize access to advanced technology, making it available to anyone regardless of their technical skills.",
-      "why_it_matters": "Giving free AI helpers to every citizen helps people get tasks done easily. It shows how governments want to make daily life simpler for regular people. This could set a new standard for public services worldwide.",
-      "other_side": "Experts worry that these free tools might collect too much personal data. There are also concerns that they might not understand complex local needs well."
+      "headline": "NemesIIS Cyberattack Exposes 150 Web Shells on US Government Servers",
+      "summary": "Attacker logs reveal that the NemesIIS campaign successfully planted 150 web shells across 92 servers, including systems belonging to US government entities. The breach underscores significant vulnerabilities in public sector cybersecurity infrastructure.",
+      "source": "HackRead",
+      "original_title": "[HackRead] NemesIIS Attacks: Logs Show 150 Web Shells on 92 Servers, Including US Govt Systems",
+      "context": "A \"web shell\" is like a secret backdoor door that hackers install on a website to sneak into a computer system without being noticed. In this recent attack, a group called NemesIIS managed to plant 150 of these hidden doors across dozens of servers used by the US government. This breach shows that even important government computers have weak spots that criminals can exploit to steal information or cause chaos. It highlights a major problem in cybersecurity where protecting every single entry point is incredibly difficult as digital threats become more sophisticated.",
+      "why_it_matters": "Hackers broke into US government computers using hidden backdoors. This shows our digital defenses are not strong enough to stop determined attackers.",
+      "other_side": "The government might blame poor maintenance instead of bad design. Some experts say no system is ever 100% safe from smart hackers."
     },
     {
-      "headline": "Apple Indefinitely Delays Siri AI Features Over Privacy Concerns",
-      "summary": "Apple has postponed the public rollout of Siri Recap and Live Rewind, features capable of recording conversations and generating transcripts. The delay is attributed to ongoing concerns regarding user privacy and the technical effectiveness of the new AI functionalities.",
-      "source": "Livemint",
-      "original_title": "Apple delays watch AI listening features indefinitely amid privacy concerns",
-      "context": "Apple recently developed features for Siri that could listen to conversations and automatically summarize them, which would be very convenient for remembering details. However, the company paused the release because they realized these features might secretly record private moments, violating user trust and privacy laws. They are currently reworking the technology to ensure that no personal data is stored or shared without explicit permission. This delay highlights the tension between adding cool new AI capabilities and maintaining the strict privacy standards Apple customers expect.",
-      "why_it_matters": "Apple is choosing to wait rather than risk leaking private user conversations. This shows that safety is more important to them than being first to market. It gives users more trust that their secrets stay secret.",
-      "other_side": "Competitors see this as a weakness and move ahead with their own features. Users who wanted these new Siri tricks have to wait longer to try them."
+      "headline": "Aon Predicts Rising Hacks Will Drive Up Cyber Insurance Costs",
+      "summary": "Insurance giant Aon forecasts that an increase in cyberattacks will lead to higher premiums for cyber insurance policies. This trend reflects the growing financial risk associated with digital security breaches for businesses worldwide.",
+      "source": "The Information",
+      "original_title": "[The Information] Aon Expects Rising Hacks to Drive Up Cyber Insurance Premiums",
+      "context": "Cyber insurance is a type of policy that helps businesses pay for damages if they get hacked or lose data online. As cyberattacks become more frequent and expensive to fix, insurance companies like Aon are realizing they will have to pay out more money than they expected. To cover these rising costs, they are raising the prices, or premiums, that businesses must pay for this protection. This means that keeping your company safe from digital thieves is becoming a much more expensive part of doing business.",
+      "why_it_matters": "Being hacked is becoming very expensive for businesses. As attacks grow, protecting data will cost companies much more money every year.",
+      "other_side": "Insurance companies might raise prices even if hacks don't increase. Some fear insurers will use this trend to make higher profits regardless of risk."
     },
     {
-      "headline": "iPhone Duo Goes eSIM-Only: Digital vs Physical SIM Debate",
-      "summary": "With the upcoming iPhone Duo set to be eSIM-only, questions are rising about the superiority of digital connectivity over physical SIM cards. This shift highlights the broader industry trend toward fully digital mobile data solutions and the implications for consumer convenience and global roaming.",
-      "source": "SoyaCincau.com",
-      "original_title": "eSIM vs physical SIM: With iPhone Duo going eSIM-only, is digital really better?",
-      "context": "Traditionally, mobile phones used small physical plastic cards called SIM cards to connect to cell networks, but modern phones are switching to eSIMs, which are digital chips built directly into the device. The upcoming iPhone Duo will only support these digital connections, removing the need to physically swap cards when traveling or changing providers. This change makes it easier to switch carriers instantly via software but raises concerns about what happens if your phone is lost or stolen, as there is no physical backup card. It represents a major step toward a fully digital, card-free future for mobile communications.",
-      "why_it_matters": "Ditching physical SIM cards makes phones easier to switch between networks. Travelers can change plans instantly without buying a tiny plastic chip. This is a big step toward fully digital phone connections.",
-      "other_side": "People who travel often might struggle if they cannot find a physical store. Old phones that do not support this new system will become useless sooner."
+      "headline": "Google Gemini for Mac Gains Apple App Integrations and New Tools",
+      "summary": "The Google Gemini application for macOS has received an update featuring deeper integrations with Apple apps and new document creation tools. Additionally, a previously premium feature is now available for free, enhancing the app's utility for Mac users.",
+      "source": "Cult of Mac",
+      "original_title": "[Cult of Mac] Google Gemini for Mac app gains Apple app integrations and more",
+      "context": "Google Gemini is an artificial intelligence assistant designed to help users write, organize, and analyze information on their computers. The latest update makes this tool work much smoother with other popular apps on Apple Mac computers, allowing for easier copying and pasting of ideas. Additionally, Google has decided to offer a feature that used to cost extra money for free, making the program more useful for everyday users. This move is meant to compete with other AI tools by offering better integration and lower costs for people who rely on Macs for work.",
+      "why_it_matters": "Google is making its AI tools better and cheaper for Mac users. This gives people easier ways to write and work without paying extra fees.",
+      "other_side": "Apple fans might feel left behind since Google is improving its own app. Some worry this makes Mac computers rely too much on outside software."
     },
     {
-      "headline": "L.A. Firm Supplied Intellexa Spyware Used for Phone Hacking",
-      "summary": "Investigations reveal that an Los Angeles-based firm was a key supplier of components for Israeli spyware maker Intellexa. This technology has been linked to unauthorized hacking into the phones of politicians and journalists, exposing vulnerabilities in global surveillance supply chains.",
-      "source": "Haaretz",
-      "original_title": "Revealed: How an L.A. firm supplied phone-hacking ammo to Israeli spyware maker Intellexa",
-      "context": "Investigations found that a company in Los Angeles supplied parts to an Israeli firm known for creating spyware that can hack into smartphones without the owner knowing. This spyware has been used to illegally access the private messages of journalists and politicians, raising serious ethical and legal issues about surveillance. The discovery reveals a hidden link in the supply chain where innocent-looking components can enable powerful spying tools. This incident has sparked global debate about how to regulate and track the flow of technology that can be used to invade personal privacy.",
-      "why_it_matters": "This reveals that spyware makers buy parts from innocent-looking US companies. It shows how hard it is to stop secret spying on journalists and leaders. We need stricter rules on who sells high-tech components.",
-      "other_side": "Some argue that these firms have the right to sell to any legal buyer. They claim it is not their job to police what foreign governments do with the parts."
+      "headline": "Investors Eye Nvidia's Buy-Now-Pay-Later Chips and Tech Leaders at G20",
+      "summary": "Market investors are analyzing Nvidia's new buy-now-pay-later chip financing options while tech leaders convene at the G20 summit. These developments highlight the intersection of financial innovation, semiconductor demand, and global tech policy.",
+      "source": "Yahoo Finance",
+      "original_title": "[Google News] Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20 - Yahoo Finance",
+      "context": "Nvidia is the company that makes the most powerful computer chips needed to run modern artificial intelligence. They are now offering a financing option that lets buyers pay for these expensive chips over time, similar to buying a car on a payment plan. At the same time, world leaders are meeting at the G20 summit to discuss how technology affects global politics and economies. Investors are watching closely to see if this new way of paying for hardware will boost sales while governments try to manage the impact of tech giants.",
+      "why_it_matters": "Buying super-fast computer chips is getting easier with new payment plans. This shows how desperate companies are to keep up with AI demand.",
+      "other_side": "Paying later might trap buyers in debt if sales slow down. Experts warn this could create financial risks for both sellers and buyers."
     },
     {
-      "headline": "Microsoft AI CEO Defends Industry Safety Amid Internal Feud",
-      "summary": "Microsoft AI CEO Mustafa Suleyman publicly urged Dario Amodei to show humility following criticisms of Mark Zuckerberg's stance on AI safety. Suleyman defended the industry's approach, emphasizing the unpredictable nature of modern AI systems compared to traditional software.",
-      "source": "The Times of India",
-      "original_title": "Microsoft AI CEO Mustafa Suleyman sends a 'message' to Dario Amodei after his public criticism of Mark Zuckerberg; You are a legend of the industry, show some …",
-      "context": "Mustafa Suleyman, a top leader at Microsoft’s AI division, stepped into a public argument about how safe and responsible the AI industry is. He criticized another tech executive for being arrogant and argued that AI behaves unpredictably, unlike traditional software that does exactly what it is told. Suleyman believes the industry needs to admit its limitations and work together on safety rather than competing aggressively. This conflict highlights the growing concern among leaders that AI is advancing too fast and may pose risks if not managed carefully.",
-      "why_it_matters": "Top AI leaders are arguing publicly about how safe these powerful tools really are. This debate shapes the future laws and rules for artificial intelligence. It forces the industry to be more honest about its risks.",
-      "other_side": "Many fans think these CEOs are just fighting for attention and media coverage. Outsiders feel excluded from these high-level arguments about technology safety."
+      "headline": "WSJ Reveals Retirees' Heavy Exposure to Four Tech Giants in Bear Markets",
+      "summary": "A Wall Street Journal report indicates that retirees hold a disproportionate amount of their stock portfolios in just four tech companies, all of which are currently in bear markets. This concentration poses significant risks to retirement savings given the volatility of these specific tech stocks.",
+      "source": "Biztoc.com",
+      "original_title": "[Biztoc.com] WSJ Says Retirees Are 60% in Stocks. It’s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
+      "context": "Many retirees save their money in the stock market, hoping it will grow enough to support them after they stop working. A recent report found that many of these older investors put too much of their savings into just four large technology companies. Because the stock market for these specific tech firms has recently gone down significantly, these retirees are facing a serious risk of losing a large portion of their retirement funds. This situation warns against putting all your eggs in one basket, especially when that basket is volatile and currently dropping in value.",
+      "why_it_matters": "Older Americans are risking their savings by putting all eggs in one basket. If those few tech stocks drop, many retirees could lose their money.",
+      "other_side": "Investors argue that tech stocks usually bounce back over time. They believe holding strong companies is better than spreading money too thin."
     },
     {
-      "headline": "Agnost AI Intern Resigns After Controversial Remarks About Female Colleague",
-      "summary": "An Indian intern at Agnost AI resigned and issued an apology after telling a female tech worker to 'go do dishes' during a disagreement. The incident sparked widespread discussion online regarding workplace culture and gender dynamics within the tech startup sector.",
-      "source": "The Times of India",
-      "original_title": "\"I’m deeply sorry to everyone I’ve hurt or disappointed\": Former Agnost AI intern apologises and leaves US startup after telling woman to ‘go do dishes’",
-      "context": "A young intern at an AI startup made headlines after telling a female colleague to \"go do dishes,\" implying that women belong in the kitchen rather than in tech. The comment reflected outdated gender stereotypes and sparked outrage online, leading to widespread discussions about sexism and respect in the workplace. The intern resigned and apologized, but the incident exposed deeper cultural issues within some tech environments regarding how women are treated. It serves as a reminder that diversity and inclusion efforts are still needed to create fair and professional workplaces for everyone.",
-      "why_it_matters": "This incident highlights that sexism still exists in the fast-growing tech world. It shows that company culture matters just as much as code quality. Firms must treat all employees with respect to keep good talent.",
-      "other_side": "Some argue that one bad intern does not represent the whole tech industry. They believe social media outrage often punishes people too harshly for mistakes."
+      "headline": "Oracle Stock Surges 10% on Strong Earnings and AI Infrastructure Demand",
+      "summary": "Oracle shares jumped 10% following the release of strong Q2 earnings, driven by analyst confidence in the company's ability to capitalize on artificial intelligence infrastructure demand. Executives confirmed that data center completion milestones were met, bolstering investor sentiment.",
+      "source": "Biztoc.com",
+      "original_title": "[Biztoc.com] Oracle pops 10% as analysts applaud earnings momentum",
+      "context": "Oracle is a major provider of cloud computing services, which are essentially giant remote computers that businesses rent to run their operations. Despite earlier worries about chip shortages, the company reported very strong profits because many clients are still desperate to use their AI infrastructure. This positive news caused investors to buy more shares, driving the stock price up by ten percent in a single day. The surge shows that confidence remains high in Oracle's ability to deliver the powerful computing power needed for the AI boom.",
+      "why_it_matters": "Oracle’s stock jump shows investors still trust AI infrastructure. It proves that building the \"roads\" for AI is currently a very profitable business.",
+      "other_side": "Some analysts think this rise is just hype and not real value. They worry the company might not deliver on all its big promises."
     },
     {
-      "headline": "Trump Hosts G20 Leaders and Tech Moguls at Mar-a-Lago",
-      "summary": "Donald Trump hosted a dinner at Mar-a-Lago bringing together G20 leaders and prominent technology executives. The gathering highlights the increasing intersection of geopolitical diplomacy and the influence of major tech industry figures in international affairs.",
-      "source": "Google News",
-      "original_title": "Trump hosts G20 leaders, tech moguls for Mar-a-Lago dinner - France 24",
-      "context": "Donald Trump invited leaders from the world’s largest economies, known as the G20, along with bosses of major technology companies to his private club, Mar-a-Lago. This gathering shows how closely politics and big business are now connected, as tech CEOs wield immense influence over global communication and economics. By hosting such a high-profile event, Trump aimed to strengthen relationships between governments and the tech industry, which plays a crucial role in modern diplomacy. The meeting underscores the reality that decisions made by tech giants now have significant impacts on international relations and policy.",
-      "why_it_matters": "Mixing world leaders with tech bosses changes how global decisions are made. Big tech companies now have huge influence over international politics. This shifts power away from traditional diplomats to corporate executives.",
-      "other_side": "Critics say this creates unfair access for wealthy companies over regular citizens. They worry that ordinary people lose their voice in these exclusive meetings."
+      "headline": "Amazon Considers Lawsuit Against NYC Over Delivery Protection Act",
+      "summary": "Amazon is reportedly weighing legal action against New York City to challenge the proposed Delivery Protection Act, which aims to protect gig workers. The potential lawsuit highlights the ongoing conflict between major tech platforms and municipal labor regulations.",
+      "source": "New York Post",
+      "original_title": "[New York Post] Amazon weighs lawsuit against NYC as city council nears vote on Delivery Protection Act: sources",
+      "context": "New York City recently proposed a law called the Delivery Protection Act, which aims to give better rights and protections to gig workers like Amazon delivery drivers. Amazon argues that this law interferes with how they run their business and is considering suing the city to stop it from taking effect. This legal battle represents a larger conflict between big corporations and local governments trying to protect workers' rights in the growing gig economy. If Amazon wins, it could weaken future attempts to regulate how these platforms treat their employees.",
+      "why_it_matters": "Amazon is fighting city laws meant to protect delivery drivers. This highlights the clash between giant corporations and local worker rights.",
+      "other_side": "Amazon claims these rules hurt small businesses and consumers. They argue that strict regulations will raise prices for everyone shopping online."
     }
   ]
 }
