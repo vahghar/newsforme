@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "India-EU FTA Drives Mercedes Price Cuts Amid Rupee Strength",
-      "summary": "Mercedes-Benz has reduced car prices in India by up to Rs 65 lakh, driven by the strengthening of the Indian rupee and anticipated reductions in import tariffs under the India-EU Free Trade Agreement. This move highlights how currency fluctuations and trade policy directly impact automotive manufacturing costs and consumer pricing strategies.",
-      "source": "The Times of India",
-      "original_title": "Mercedes-Benz cars get up to Rs 65 lakh price-cut owing to India-EU FTA, ₹ strengthening",
-      "context": "Context pending.",
-      "why_it_matters": "Cars from Mercedes are getting cheaper for people in India. This happens because the Indian money is stronger now, and trade rules between India and Europe might lower taxes on imported parts. It shows how global money changes and trade deals directly change what you pay at the store.",
-      "other_side": "Lower prices help buyers, but they mean less profit for the car company. Also, if the Indian rupee drops again later, prices could shoot back up quickly."
-    },
-    {
-      "headline": "US Senate Democrats Demand Tariff Refunds for Consumers",
-      "summary": "Senate Democrats have urged major corporations like Amazon, Walmart, and Nike to commit to passing on tariff refunds to consumers rather than using them for executive bonuses. This political pressure underscores the financial implications of trade policies on corporate balance sheets and retail pricing structures.",
-      "source": "WWD",
-      "original_title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
-      "context": "Context pending.",
-      "why_it_matters": "Politicians want big stores to give customers their money back instead of keeping it as bonuses. This pushes companies to keep prices low for families who are already struggling with high costs. It forces businesses to choose between executive paychecks and helping shoppers save cash.",
-      "other_side": "Companies argue that these savings are needed to keep their business running smoothly. Critics say forcing price cuts might hurt job security or reduce product quality over time."
-    },
-    {
-      "headline": "Indian Govt Targets ₹1.5 Trn Stake Sale and Dividends in FY27",
-      "summary": "The Indian government aims to meet a massive ₹1.5 trillion target for stake sales and dividends in FY27 through the listing of public sector units and special dividends from entities like Coal India. This aggressive monetization strategy is central to the nation's fiscal planning and public debt management.",
-      "source": "Business Standard",
-      "original_title": "Govt aims to meet ₹1.5 trn stake sale, dividend target in FY27: Dipam secy",
-      "context": "Context pending.",
-      "why_it_matters": "The Indian government is selling off parts of state-owned companies to raise a huge amount of cash. They need this money to pay down national debt and fund public projects. This plan aims to make the country’s finances healthier by turning old assets into fresh funds.",
-      "other_side": "Selling public assets means citizens lose ownership stakes in those companies. Some worry this could lead to higher prices for services provided by these newly private entities."
-    },
-    {
-      "headline": "Agri Commodity Prices Set to Surge While Metals Ease",
-      "summary": "Rice prices are projected to rise by 18% in 2027 due to macro vulnerabilities, while cocoa and sugar also face upward pressure despite broader negative trends for metals. These divergent commodity trajectories present significant risks and opportunities for agricultural investors and global supply chain financiers.",
+      "headline": "SBI’s ₹10,000 Crore Infrastructure Bonds Secure AAA Rating",
+      "summary": "Credit rating agencies ICRA and CARE have assigned a AAA/Stable rating to State Bank of India's massive infrastructure bond issuance. The ratings highlight the bank's sovereign ownership, market dominance, robust capital buffers, and improving asset quality as key drivers for this financial milestone.",
       "source": "BusinessLine",
-      "original_title": "Prices of agri commodities set to rise in 2027, but energy and metals rates may ease",
-      "context": "Context pending.",
-      "why_it_matters": "Food prices like rice, cocoa, and sugar are expected to go up significantly soon. This makes daily meals more expensive for families around the world. At the same time, metal prices are dropping, creating a mixed picture for investors and farmers.",
-      "other_side": "Higher food prices hurt poor households the most by eating up their limited budgets. On the flip side, farmers might earn more money, which helps their local economies grow."
+      "original_title": "SBI’s ₹10,000 crore infrastructure bonds get AAA rating from ICRA, CARE",
+      "context": "State Bank of India is the largest bank in India, owned by the government, which means it is backed by the full faith and credit of the country. When a company or bank wants to borrow money from investors, they sell \"bonds,\" which are essentially IOUs that promise to pay back the loan with interest over time. A \"AAA\" rating is the highest possible score given by independent agencies, indicating that the borrower is extremely unlikely to fail to make its payments, making it a very safe place for investors to park their money. This specific event shows that even though building infrastructure like roads and bridges costs billions, the market trusts the Indian government's biggest bank to manage that debt responsibly.",
+      "why_it_matters": "This shows that the biggest bank in India is seen as super safe by investors. It means they can borrow money cheaply to build roads and bridges, which helps the country grow without risking a financial crash.",
+      "other_side": "Some worry that putting so much money into big projects could backfire if those projects don't make enough profit. If things go wrong, it could still hurt the economy despite the high rating."
     },
     {
-      "headline": "Mortgage Rates Remain Solidly Above 7%",
-      "summary": "Mortgage interest rates have caught up with market trends, remaining substantially above the 7% threshold this week. This sustained high-rate environment continues to weigh heavily on housing affordability and refinancing activities for homeowners and real estate investors.",
-      "source": "NerdWallet",
-      "original_title": "Mortgage Rates Today, Friday, December 18: Solidly Above 7%",
-      "context": "Context pending.",
-      "why_it_matters": "Borrowing money to buy a house is still very expensive right now. High interest rates make monthly payments much larger than they were a few years ago. This keeps many first-time buyers out of the housing market and slows down home sales.",
-      "other_side": "High rates protect savers by giving them better returns on their bank accounts. However, current homeowners with fixed loans feel stuck because refinancing would cost too much extra money."
+      "headline": "Nvidia Faces Paradox of Record Profits Amid Rising Market Doubts",
+      "summary": "Despite reporting record profits and margins, Nvidia is grappling with rising credit default swap spreads and significant regulatory risks. This contradiction highlights growing market skepticism regarding the sustainability of forward-looking bets in the semiconductor giant's valuation.",
+      "source": "BusinessLine",
+      "original_title": "Nvidia: An epicentre of contradictions",
+      "context": "Nvidia is the company that makes the powerful computer chips needed to run artificial intelligence, and recently it has been making record amounts of money because everyone is buying these chips. However, stock markets are forward-looking, meaning investors worry less about today's profits and more about whether those profits will continue forever as competition grows or rules change. \"Credit default swaps\" are financial insurance policies where banks bet on whether a company might go broke; when these costs rise, it signals that big financial institutions are getting nervous about Nvidia's future stability despite its current success. This situation highlights the tension between a company's amazing present performance and the fear that its massive value might be based on hype rather than long-term reality.",
+      "why_it_matters": "Nvidia is making huge profits from AI chips, but some investors are getting nervous about whether this success will last forever. This tension shows how quickly market feelings can change even when a company is doing well right now.",
+      "other_side": "Critics argue that the current hype around AI might be an overblown bubble. They believe prices are too high and that companies will soon realize they don't need as many expensive chips as predicted."
     },
     {
-      "headline": "Europe Faces Energy Crisis as LNG Supplier Cut Off",
-      "summary": "Europe is preparing to cut off its second-largest source of liquefied natural gas from Russia during winter, a move expected to drive up energy bills and strain reserves. This geopolitical energy shift poses immediate financial risks to European households and industrial consumers reliant on stable power costs.",
-      "source": "gcaptain.com",
-      "original_title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
-      "context": "Context pending.",
-      "why_it_matters": "Europe is cutting off gas supplies from Russia, which will likely raise heating bills this winter. Households and factories must find new, often costlier, energy sources to stay warm and run machines. This shift creates immediate financial stress for everyday people and businesses.",
-      "other_side": "Cutting ties with Russian gas reduces political dependence and increases long-term energy security. However, the short-term pain of higher bills can cause inflation and slow down economic growth."
+      "headline": "Trump Secures Trade Deal with Vietnam to Halt Price Spikes",
+      "summary": "President Trump announced a trade agreement with Vietnam, the US's fifth-largest trade partner, aimed at preventing sharp price increases. Under the deal, Vietnam will eliminate tariffs on most US exports, marking a significant shift in bilateral trade dynamics.",
+      "source": "Fox News",
+      "original_title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
+      "context": "Trade between countries often involves \"tariffs,\" which are taxes added to goods when they cross borders, usually to protect local industries or punish other nations politically. The United States and Vietnam have had a complicated trading relationship where the US buys many cheap goods from Vietnam but worries about unfair trade practices. By agreeing to remove these taxes on most American exports, Vietnam is trying to keep prices stable for American consumers and avoid a trade war that would raise costs for everyone. This deal represents a strategic shift where economic cooperation is being used as a tool to maintain peace and predictable pricing in global supply chains.",
+      "why_it_matters": "This deal aims to keep prices lower for American shoppers by reducing taxes on goods from Vietnam. It changes how the two countries do business, potentially lowering costs for everyday items like electronics or clothing.",
+      "other_side": "Opponents say these deals often favor large corporations more than regular workers. They worry that cutting tariffs could lead to job losses in local industries that can't compete with cheaper imports."
     },
     {
-      "headline": "World Liberty Financial Pays Legal Costs in Justin Sun Dispute",
-      "summary": "World Liberty Financial has agreed to pay $36,523 in legal expenses as part of an ongoing $45 million investment dispute involving Tron founder Justin Sun in California courts. This legal settlement highlights the growing intersection of traditional finance entities and cryptocurrency investments.",
-      "source": "Cointelegraph",
-      "original_title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "context": "Context pending.",
-      "why_it_matters": "A finance group had to pay legal fees in a dispute involving a famous crypto figure. This case highlights the messy legal risks when traditional money mixes with digital currencies. It warns investors that crypto deals can get complicated and costly fast.",
-      "other_side": "Legal disputes are normal in any industry and don't necessarily signal failure. Some argue that clear laws are needed to protect investors rather than shutting down innovation through heavy litigation."
+      "headline": "Polymarket Launches Historical Data Tool for Financial Markets",
+      "summary": "A new Python library has been added to PyPI allowing users to access Polymarket historical data, including L2 order book snapshots and trade outcomes. This tool provides free sample datasets covering crypto, sports, equities, and political markets without requiring an API key.",
+      "source": "Pypi.org",
+      "original_title": "polymarket-historical-data 0.1.2",
+      "context": "Polymarket is an online platform where people can bet real money on the outcomes of real-world events, such as who will win an election or how much a stock will cost, functioning somewhat like a prediction market. For years, this data was locked behind private systems, making it hard for researchers or developers to study how these predictions work without special permission. The new tool releases this historical information into the public domain, allowing anyone to analyze past betting patterns and outcomes using standard programming tools. This move democratizes access to unique financial data, letting ordinary people understand how collective wisdom predicts future events better than traditional polls sometimes do.",
+      "why_it_matters": "This new tool makes it easier for anyone to study past betting markets using simple computer code. It opens up data that was previously hard to get, helping people learn more about how prediction markets work.",
+      "other_side": "Privacy advocates might worry that easy access to detailed trading data exposes user behavior. There is also a risk that bad actors could use this data to manipulate future predictions or scams."
     },
     {
-      "headline": "AI Acts as Medium-Term Productivity Drag Due to Security Risks",
-      "summary": "Rather than boosting productivity, AI is currently acting as a drag on business efficiency due to the resources required to mitigate hacking and encryption-breaking risks. Companies must divert significant capital and personnel to secure AI integration, impacting short-term financial returns and operational budgets.",
-      "source": "Project Syndicate",
-      "original_title": "The AI Productivity Drag — Rather than sparking a productivity boom, AI is acting as a medium-term productivity drag. Owing to AI-powered hacking and encryption-breaking risks, the same people who would otherwise be tasked with integrating AI into existing business processes must now d…",
-      "context": "Context pending.",
-      "why_it_matters": "Companies are spending so much money securing AI systems that it hurts their profits. Instead of working faster, staff are busy fighting potential cyber attacks and fixing security holes. This slows down the promised benefits of using artificial intelligence for now.",
-      "other_side": "Security spending is necessary to prevent massive data breaches that could destroy a company. Without these safeguards, one hack could erase all the productivity gains AI was supposed to bring."
+      "headline": "RegimeForecast Adds Volatility Regime Tools to PyPI",
+      "summary": "The regimeforecast package is now available on PyPI, offering tools to identify volatility regimes such as Calm, Normal, Choppy, and Crisis for the S&P 500 and other markets. This addition aids quantitative analysis by categorizing market conditions across 30 major markets and custom baskets.",
+      "source": "Pypi.org",
+      "original_title": "regimeforecast added to PyPI",
+      "context": "In the world of investing, \"volatility\" refers to how wildly and unpredictably stock prices swing up and down, similar to how weather can range from calm to stormy. Financial experts divide these swings into different \"regimes\" or categories, such as times when the market is peaceful versus times of panic or crisis, to help decide when to buy or sell stocks. The new software tool acts like a weather forecast for the stock market, automatically analyzing data to tell investors what kind of \"climate\" the S&P 500 is currently experiencing. This helps traders stop guessing and start using data-driven strategies that match the current mood of the market, reducing the risk of making bad decisions during chaotic periods.",
+      "why_it_matters": "This software helps investors spot when the stock market is acting crazy versus calm. By understanding these patterns, people can make smarter choices about when to buy or sell their investments.",
+      "other_side": "Relying on automated tools can create a false sense of security during sudden crashes. No model can perfectly predict every market shift, and errors could lead to significant financial losses for users."
     },
     {
-      "headline": "Bangladesh Launches Probashi Card for Expatriate Financial Inclusion",
-      "summary": "The Bangladeshi government is launching the 'Probashi Card' for over 10 million expatriates to streamline remittances and financial services for overseas workers. This initiative aims to formalize the flow of foreign exchange earnings, which are critical for the national economy and balance of payments.",
-      "source": "Sylhetmirror.com",
-      "original_title": "Govt to launch ‘Probashi Card’ for over 10m expatriates: Mahdi Amin",
-      "context": "Context pending.",
-      "why_it_matters": "Bangladesh is making it easier for workers abroad to send money home safely. This helps families get support faster and brings more foreign cash into the country's economy. Formalizing these transfers boosts national income and supports local banks.",
-      "other_side": "Moving money through official channels takes away business from informal networks that some rely on. There are also concerns about privacy and how easily governments can track individual financial activities."
+      "headline": "Deepfake Scams Cost Businesses $1.73 Billion in Cybersecurity Losses",
+      "summary": "Generative AI-driven deepfake impersonation scams resulted in an estimated $1.73 billion in losses for consumers and businesses in 2025. In response, California is compelling big tech companies to label media content to combat this growing cybersecurity threat.",
+      "source": "Ieee.org",
+      "original_title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "context": "Deepfakes are hyper-realistic fake videos or audio clips created by artificial intelligence that can make someone appear to say or do things they never actually did. Scammers are now using these tools to impersonate CEOs or family members to trick businesses and individuals into wiring millions of dollars to fraudulent accounts, leading to massive financial losses. Because these scams are becoming so sophisticated and common, governments are stepping in by forcing tech companies to label AI-generated content so users know what is real and what is fake. This situation marks a turning point where cybersecurity is no longer just about hacking computers, but about protecting human perception and trust in digital media.",
+      "why_it_matters": "Fake videos created by AI are costing businesses billions of dollars each year. New laws forcing tech companies to label real content aim to protect people from being tricked by these convincing hoaxes.",
+      "other_side": "Some free speech groups argue that labeling content infringes on creative freedom. They fear that strict rules could stifle legitimate art, satire, or news reporting if the guidelines are too harsh."
     },
     {
-      "headline": "ITA Airways Tests Long-Haul Viability Amid Market Competition",
-      "summary": "ITA Airways is considering long-haul flights from Milan Malpensa with support from Lufthansa Group, aiming to replicate success where Alitalia failed. This strategic expansion involves significant capital investment and risk assessment as the airline competes against giants like Emirates in the lucrative transatlantic market.",
-      "source": "One Mile at a Time",
-      "original_title": "ITA Airways Considers Milan Malpensa Long Haul Flights, With Emirates Circling",
-      "context": "Context pending.",
-      "why_it_matters": "An Italian airline wants to fly long distances again to compete with global giants. This risky move requires lots of money and testing to see if passengers will choose them over bigger competitors. Success could revive Italy’s aviation sector, while failure wastes millions.",
-      "other_side": "Expanding flights increases carbon emissions and contributes to airport congestion. Smaller airlines also struggle against big players who offer cheaper tickets due to their size and power."
+      "headline": "USPS Mail Carrier Pursues TikTok Fame Amid $44K Salary",
+      "summary": "Katrina Richardson, a USPS mail carrier earning $44,000 annually, is attempting to supplement her income and create a fulfilling life through content creation on TikTok. Her story highlights the financial pressures driving traditional workers to seek alternative revenue streams via social media platforms.",
+      "source": "CNBC",
+      "original_title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+      "context": "Many workers in essential jobs, such as mail carriers, find that their regular salaries do not keep up with the rising cost of living for housing, food, and bills. To survive financially, these individuals are turning to social media platforms like TikTok, where they can build a large audience and earn extra money through sponsorships and ad revenue. Katrina Richardson’s story illustrates a broader trend where traditional employment is no longer enough to provide financial security, pushing people to become entrepreneurs of their own personal brands. This highlights the shifting nature of work, where side hustles and online fame are becoming necessary supplements to a standard paycheck.",
+      "why_it_matters": "This story highlights how hard it is to live on a standard salary today. It shows a growing trend where everyday workers feel forced to become online celebrities just to survive financially.",
+      "other_side": "Experts warn that relying on social media fame is extremely unstable and risky. Most creators never make much money, leading to stress and burnout instead of the financial relief they hoped for."
+    },
+    {
+      "headline": "Influencer Reveals True Earnings in Creator Economy",
+      "summary": "Comedian and influencer Mike Mancusi has publicly disclosed his earnings to shed light on the financial realities of the creator economy. With over half a million followers, his candid discussion offers insight into the profitability and challenges faced by digital content creators.",
+      "source": "Fox News",
+      "original_title": "The real cost of being a creator? Comedian, influencer gets candid with the answer",
+      "context": "The \"creator economy\" refers to the business model where individuals make a living by producing content for the internet, such as videos, podcasts, or posts, rather than working for a traditional corporation. While it looks glamorous from the outside, the reality involves intense competition, algorithm changes, and unstable income streams that can disappear overnight if a creator loses popularity. Mike Mancusi’s decision to reveal his actual earnings provides a transparent look at the harsh financial math behind the scenes, showing how much revenue is lost to fees, taxes, and production costs. This disclosure helps demystify the industry, proving that while some creators get rich, most struggle to make a modest living comparable to traditional jobs.",
+      "why_it_matters": "Sharing exact earnings helps demystify the \"get rich quick\" myth of being an influencer. It gives regular people a realistic look at how much effort and money actually goes into running a digital career.",
+      "other_side": "Some argue that sharing income numbers invites jealousy and unfair judgment. It can also pressure other creators to hide their struggles or fake their success to maintain their brand image."
+    },
+    {
+      "headline": "Finland Prepares Citizens for Economic Crisis Without Power",
+      "summary": "Finland is implementing a comprehensive security model that trains every home and business to survive days without power, serving as a blueprint for nations facing rising digital threats. This preparedness strategy underscores the intersection of national security, infrastructure resilience, and economic stability.",
+      "source": "Fox News",
+      "original_title": "When the lights go out: How Finland trains its citizens to survive days without power",
+      "context": "Finland is a northern European country that faces harsh winters and relies heavily on electricity for heating and daily life, making power outages particularly dangerous for its citizens. Recent geopolitical tensions and cyberattacks have raised concerns that critical infrastructure could be targeted, potentially leaving communities without heat or communication for days. The government’s new plan trains every household and business on how to prepare emergency supplies and operate independently without grid power, treating energy resilience as a matter of national security. This approach shifts the burden of safety from just the state to every individual citizen, ensuring that society can function even if modern technology fails.",
+      "why_it_matters": "Finland is teaching everyone how to survive without electricity, preparing for potential cyberattacks or disasters. This strategy ensures that basic needs like food and heat can still be met during emergencies.",
+      "other_side": "Critics say this level of preparation creates unnecessary fear among citizens. They believe resources should be spent on fixing the power grid rather than assuming it will fail completely."
+    },
+    {
+      "headline": "Google Engineer Quits Over AI Risks, Sparking Media Frenzy",
+      "summary": "Neel Nanda's public departure from Google has triggered widespread concern among critics and pundits regarding the pace of artificial intelligence development. His alarm about potential dangers highlights the growing tension between rapid technological advancement and safety considerations in the tech sector.",
+      "source": "Mediaite",
+      "original_title": "Critics Freak Out After Google Engineer Publicly Quits Because of AI Fears: ‘Really Not Good’",
+      "context": "Neel Nanda was a researcher working on artificial intelligence at Google, one of the world’s leading tech companies developing increasingly powerful AI models. He publicly quit his job and wrote detailed reports warning that rapid AI development could lead to catastrophic risks that humanity is not prepared to handle safely. His departure sparked a massive debate because it comes from an insider who understands the technology intimately, lending credibility to fears that profit and speed are prioritizing safety. This event highlights the growing ethical conflict within the tech industry between those who want to push boundaries quickly and those who argue we must slow down to prevent potential disasters.",
+      "why_it_matters": "A top engineer quitting over safety fears sparks a global debate on how fast we should develop AI. It forces companies and governments to consider if speed is more important than human safety.",
+      "other_side": "Tech leaders argue that slowing down development would cause them to fall behind competitors. They believe that better AI will solve problems faster than the risks it might introduce."
     }
   ]
 }
