@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Oil Prices Surge Amid Strait of Hormuz Attacks",
-      "summary": "Oil prices have climbed to Sh11,732 as fresh tanker attacks in the Strait of Hormuz escalate supply fears. The ongoing conflict, now in its eleventh month, continues to disrupt shipping and port infrastructure across the Middle East, driving significant upward pressure on global energy markets.",
-      "source": "Eastleighvoice.co.ke",
-      "original_title": "[Eastleighvoice.co.ke] Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears | The Eastleigh Voice",
-      "context": "Imagine the Strait of Hormuz as a narrow, crowded hallway between two massive houses; almost all the oil in the world must pass through this tiny choke point to get from the Middle East to the rest of the planet. When attacks happen on tankers—large ships carrying oil—in this specific area, it creates immediate panic because buyers worry there won’t be enough fuel to go around. This fear causes the price of oil to spike dramatically, since businesses and consumers know that if supply is threatened, they will have to pay much more for gasoline and energy. The ongoing conflict mentioned means this danger has been lingering for nearly a year, keeping global energy markets unstable and expensive.",
-      "why_it_matters": "When ships get attacked in busy shipping lanes, it gets much harder to move oil. This makes gas and electricity more expensive for everyone, which can slow down the global economy.",
-      "other_side": "Some argue that higher energy costs force countries to invest faster in renewable energy sources like wind and solar, reducing long-term dependence on oil. However, this transition is costly and painful for consumers in the short term."
-    },
-    {
-      "headline": "AI Rally Accelerates as Tech Stocks Pop",
-      "summary": "The AI-driven rally is accelerating with significant momentum in major tech stocks including Google, Meta, and Tesla. Portfolio managers note that investor momentum is increasingly chasing market moats, fueling further gains in the technology sector.",
+      "headline": "Alphabet Stock Surges on AI Model Release and Market Rally Prospects",
+      "summary": "Alphabet shares have climbed significantly over the last five trading sessions, driven by the launch of its Gemini Helium AI model. Analysts are also pointing to potential market momentum heading into a possible Santa Claus rally in 2026.",
       "source": "Biztoc.com",
-      "original_title": "[Biztoc.com] Why the AI rally is accelerating — Dan Niles, Niles Investment Management Founder and Portfolio Manager, joins Yahoo Finance Executive Editor Brian Sozzi to discuss the pop in Tech stocks like Google (GOOGL, GOOG), Meta (META), and Tesla (TSLA).",
-      "context": "For the last few years, technology companies like Google, Meta, and Tesla have been racing to build artificial intelligence (AI), which is computer software that can think and learn like a human. Investors are pouring huge amounts of money into these stocks because they believe AI will change how we work and live, creating massive profits for the first movers. This \"rally\" or surge in stock prices happens because many people are chasing after companies that have a strong competitive advantage, often called a \"moat,\" which makes it hard for others to copy their success. Essentially, everyone wants a piece of the pie now because they expect these tech giants to dominate the future economy.",
-      "why_it_matters": "Big tech companies are growing fast because people believe artificial intelligence will change how we live and work. This excitement pushes stock prices up, making investors feel wealthier and encouraging more money to flow into these businesses.",
-      "other_side": "Critics worry that stock prices are too high and not based on real profits yet. If companies fail to deliver on AI promises, prices could crash quickly, causing investors to lose a lot of money."
+      "original_title": "3 things pushing Alphabet higher, potential for a 2026 Santa Claus rally, Huang interview takeaways",
+      "context": "Context pending.",
+      "why_it_matters": "Google’s parent company is making big money by selling advanced AI tools to businesses. This shows that artificial intelligence is moving from a hype phase into a real profit machine for tech giants, likely pushing other companies to spend more on similar technology.",
+      "other_side": "Critics worry that this focus on AI profits might distract from fixing existing problems like data privacy risks or the environmental cost of running massive computer servers."
     },
     {
-      "headline": "Dan Niles Skips Nvidia for 2027 Due to Headwinds",
-      "summary": "Leading portfolio manager Dan Niles is avoiding Nvidia stock heading into 2027, citing real fundamental headwinds. Concerns include a potential shift toward GPU renting models and tougher financial landscapes that may impact the semiconductor giant's growth trajectory.",
+      "headline": "U.S. Consumer Confidence Slumps Amid Persistent Inflation Fears",
+      "summary": "American economic confidence has declined as worries about sticky inflation and labor market instability continue to weigh on households. This drop signals ongoing anxiety regarding the broader economic outlook despite recent market gains.",
       "source": "Biztoc.com",
-      "original_title": "[Biztoc.com] Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds' — Dan Niles, Niles Investment Management Founder and Portfolio Manager, joins Yahoo Finance Executive Editor Brian Sozzi to discuss how Nvidia (NVDA) faces real fundamental headwinds over the next year, including a possible shift to renting out GPUs, tougher fi…",
-      "context": "Nvidia is currently the most important company in the world for making the special computer chips, known as GPUs, that power artificial intelligence. However, some experts are worried that the way people buy these chips might change soon, such as switching to renting them instead of buying them outright, which could lower Nvidia's profits. Additionally, the broader financial environment is becoming tougher, meaning it might be harder for companies to spend big money on new hardware. Because of these potential hurdles, one fund manager decided to stop investing in Nvidia, believing its rapid growth might slow down significantly by 2027.",
-      "why_it_matters": "Nvidia makes the special chips needed for AI, but experts think its growth might slow down soon. Investors need to know if buying these stocks now is a good idea or if they should wait for better opportunities later.",
-      "other_side": "Supporters say Nvidia is still the best at making these chips and has no real competition. They believe any worries about slower growth are just temporary bumps in an otherwise strong trend."
+      "original_title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
+      "context": "Context pending.",
+      "why_it_matters": "When people feel poor or unsure about prices, they stop spending money. This drop in confidence can slow down the entire economy because businesses sell less and may have to lay off workers, creating a cycle of financial stress for families.",
+      "other_side": "Some argue that high interest rates are necessary to cool down inflation, so this pain is just a temporary side effect of fixing price gouging rather than a sign of long-term failure."
     },
     {
-      "headline": "Quantum Computing Race: 5-7 Years to Make Crypto Safe",
-      "summary": "D-Wave Quantum CEO Alan Baratz warns that there are only five to seven years to make cryptographies quantum-safe. The discussion highlights the urgent role of quantum computing in securing US government and national defense systems against future threats.",
-      "source": "Biztoc.com",
-      "original_title": "[Biztoc.com] D-Wave CEO: We have 5 to 7 years to make cryptographies 'quantum-safe' — D-Wave Quantum (QBTS) CEO and president Alan Baratz sits down with Yahoo Finance Executive Editor Brian Sozzi to talk more about the quantum computing developer's role in \"quantum-enabling\" the US government and national defense in the coming years.",
-      "context": "Quantum computers are a new type of machine that are incredibly powerful and could potentially break the complex digital codes used to protect our passwords, bank accounts, and government secrets today. Experts warn that within five to seven years, these quantum machines might become strong enough to crack current security methods, leaving us vulnerable to hackers and spies. This is why there is an urgent race to develop \"quantum-safe\" cryptography, which is a new kind of digital lock that even quantum computers cannot open. Governments are particularly worried about this because national defense systems rely heavily on secure communications that could be compromised if they don't upgrade quickly.",
-      "why_it_matters": "Computers are getting so powerful that they could break the codes used to protect bank accounts and secrets. We have a small window of time to upgrade our security systems before hackers use these new supercomputers to steal data.",
-      "other_side": "Some scientists argue that current encryption methods are already strong enough to resist quantum attacks for much longer than seven years. They worry that panic-driven spending on new tech might waste resources needed elsewhere."
-    },
-    {
-      "headline": "Trump Hails Unprecedented Economic Successes Despite Mixed Data",
-      "summary": "President Trump claims unprecedented economic successes as the U.S. economy shows resilience with robust consumer spending and significant AI investment driving expansion in 2026. However, data reveals a mixed picture regarding hiring trends and persistent inflation challenges.",
-      "source": "Biztoc.com",
-      "original_title": "[Biztoc.com] Trump Hails ‘Unprecedented’ Economic Successes: What the Data Shows — In terms of growth, the U.S. economy has proven resilient in 2026, with robust consumer spending and significant investment in AI in particular helping to drive expansion. But the picture is far more mixed when it comes to hiring trends and inflation, with su…",
-      "context": "The U.S. economy is currently showing a mixed bag of results, with people spending money freely on goods and services, which helps businesses grow and create jobs. President Trump claims this shows great economic health, largely driven by huge investments in artificial intelligence that are boosting productivity and innovation. However, not all the numbers look good, as hiring trends are inconsistent and prices for everyday items remain stubbornly high, a problem known as inflation. This creates a confusing picture where the overall economy feels strong due to spending and tech investment, but individual workers and families still feel the pinch of rising costs.",
-      "why_it_matters": "The government claims the economy is doing great because people are spending money and investing in AI. This boosts confidence and encourages businesses to hire more workers and expand operations.",
-      "other_side": "Regular people notice that prices for everyday goods keep going up and jobs are hard to find. This gap between official reports and daily life can lead to distrust in leadership and economic instability."
-    },
-    {
-      "headline": "Fund Initiates Position in Old National Bancorp Citing High ROTCE",
-      "summary": "TimesSquare Capital Management has initiated a position in Old National Bancorp (ONB), citing its above-average Return on Tangible Common Equity (ROTCE). This move reflects strategic portfolio realignment based on strong financial metrics within the banking sector.",
-      "source": "Biztoc.com",
-      "original_title": "[Biztoc.com] Fund Initiates Position in Old National Bancorp (ONB), Citing Above-Average ROTCE — TimesSquare Capital Management, an equity investment management company, released its Q3 2026 investor letter for \"TimesSquare Small Cap Growth Fund.\" The letter can be downloaded here. U.S. equity markets were mixed in Q3 2026, driven by the Federal Reserve'",
-      "context": "Old National Bancorp is a regional bank that investors at TimesSquare Capital Management decided to buy into because it is very efficient at turning its capital into profit, a metric known as Return on Tangible Common Equity (ROTCe). In simple terms, ROTCE measures how much money a bank makes for every dollar of physical assets it owns, and a high score means the bank is running a tight, profitable ship. By adding this bank to their portfolio, the investors are betting that this efficiency will continue to generate steady returns compared to other less effective banks. This move reflects a strategy of picking winners based on strong, measurable financial health rather than just guessing which sector will do well.",
-      "why_it_matters": "Investment firms are putting money into smaller banks that make strong profits from their assets. This helps those banks grow and offer better services, while giving investors a chance to earn steady returns without taking huge risks.",
-      "other_side": "Smaller banks often lack the safety net of larger institutions, making them riskier if the economy turns bad. Critics say chasing high profits here could lead to bigger losses if loans go unpaid."
-    },
-    {
-      "headline": "EU and Britain Pause EV Trade Rules to Avoid Tariffs",
-      "summary": "The EU and Britain have paused electric vehicle trade rules for two years to avoid imposing 10% tariffs on each other. Carmakers can continue trading EVs and batteries using supplier declarations made in 2026 until the end of 2028, stabilizing cross-channel automotive commerce.",
-      "source": "Free Malaysia Today",
-      "original_title": "[Free Malaysia Today] EU, Britain pause EV trade rules for 2 years to avoid 10% tariffs — Carmakers can trade EVs and batteries between Britain and the EU until the end of 2028 using supplier declarations made in 2026.",
-      "context": "The European Union and Britain recently agreed to pause strict new rules regarding electric vehicles (EVs) for two years to prevent a trade war where both sides would charge each other high taxes, or tariffs, on car parts. These rules were designed to ensure that EVs sold in Europe were made with a certain amount of local labor and materials, but enforcing them immediately would have hurt car manufacturers who rely on a complex web of suppliers across borders. By pausing the rules until the end of 2028, both regions allow carmakers to continue trading batteries and vehicles smoothly using older agreements, stabilizing the automotive industry. This delay gives companies time to adjust their supply chains without facing sudden, costly penalties.",
-      "why_it_matters": "Europe and Britain agreed to delay taxes on electric cars to keep trade smooth and prices lower. This prevents car buyers from paying extra fees and helps manufacturers keep selling vehicles across borders easily.",
-      "other_side": "Environmental groups argue that delaying rules slows down the push to stop using fossil fuels. They believe stricter tariffs would force companies to innovate faster and reduce pollution sooner."
-    },
-    {
-      "headline": "India Seizes Opportunities from Triple Free Trade Agreements",
-      "summary": "India is positioning itself to capitalize on recent free trade agreements with Canada, the US, and the EU, representing an import market of nearly $6.9 trillion. Currently catering to just 2.8 percent of this massive market, India aims to significantly expand its export footprint through these deals.",
+      "headline": "ICAI Proposes Joint Taxation for Couples and Parabolic Rates for High Earners",
+      "summary": "The Institute of Chartered Accountants of India has recommended an optional joint tax return system for married couples to simplify compliance. Additionally, they suggested a parabolic tax rate structure for high-net-worth individuals to internationalize India's tax framework.",
       "source": "BusinessLine",
-      "original_title": "[BusinessLine] India’s triple FTA: Time to seize the opportunities — The recent deals with Canada, the US and the EU are amongst the most significant. Together, these economies represent an import market of nearly $6.9 trillion, of which India currently caters to just 2.8 per cent",
-      "context": "India has recently signed three major free trade agreements with Canada, the United States, and the European Union, opening up a combined market worth nearly $6.9 trillion to Indian goods. Currently, India only sells a tiny fraction—just 2.8 percent—of what these wealthy nations import, meaning there is enormous room for growth if Indian companies can compete effectively. These deals remove or reduce taxes on Indian exports, making products like textiles, pharmaceuticals, and services cheaper and more attractive to foreign buyers. India aims to use this opportunity to boost its manufacturing and service sectors, transforming its economy by tapping into the massive purchasing power of the West.",
-      "why_it_matters": "India is signing deals to sell more goods to wealthy countries like the US and EU members. This creates jobs for Indian workers and brings in more money for the country’s economy through exports.",
-      "other_side": "Local industries in India might struggle to compete with cheaper imports coming in from other nations. Small businesses could suffer if they cannot match the quality or price of foreign products."
+      "original_title": "ICAI suggests joint return for married couples, parabolic rate structure for HNIs",
+      "context": "Context pending.",
+      "why_it_matters": "Changing how couples pay taxes could make filing much simpler for married people, saving them time and hassle. Higher taxes on the very wealthy might also help the government collect more money to fund public services like schools and roads.",
+      "other_side": "Opponents say forcing joint taxation punishes marriage and complicates things for divorced or separated individuals. They also argue that higher taxes on rich people might cause them to move their money abroad to avoid paying it."
     },
     {
-      "headline": "Allianz Launches New Reinsurance Syndicate at Lloyd’s",
-      "summary": "Allianz has announced the establishment of Syndicate 1891 at Lloyd’s to write a quota share of its third-party reinsurance portfolio. The new syndicate has received permission to underwrite and is expected to begin operations shortly, expanding Allianz's capacity in the London insurance market.",
-      "source": "Insurance Journal",
-      "original_title": "[Insurance Journal] Allianz to Launch Reinsurance Syndicate at Lloyd’s — Allianz announced the establishment of Syndicate 1891, a new reinsurance syndicate at Lloyd’s to write a quota share of Allianz Re’s third-party reinsurance portfolio. The syndicate has received permission to underwrite and is expected to begin underwriting o…",
-      "context": "Allianz, one of the world’s largest insurance companies, has started a new insurance group, or syndicate, at Lloyd’s of London, which is a famous marketplace for buying and selling insurance risk. This new unit, Syndicate 1891, is set up to handle a portion of Allianz’s business, allowing them to spread out their financial risk and increase their capacity to underwrite policies. Reinsurance is essentially insurance for insurance companies, helping them stay stable when they face large payouts from disasters or claims. By launching this syndicate, Allianz is expanding its presence in the London market, giving it more flexibility and strength to handle global insurance needs.",
-      "why_it_matters": "A major insurance company is setting up a new team to handle more risk coverage in London. This expands their ability to insure large projects and protects clients against disasters, strengthening the global insurance market.",
-      "other_side": "Expanding too quickly can lead to mistakes in assessing risks, potentially causing financial losses later. If too many claims happen at once, the new syndicate might not have enough money to pay out."
+      "headline": "Solana's Real-World Asset Market Eyes Massive Growth to $50 Billion",
+      "summary": "The real-world asset (RWA) market on Solana currently stands at $4.57 billion but aims for exponential growth to reach $50 billion by 2027. Analysts suggest that hitting a $25 billion stablecoin goal may be a more immediate milestone than the broader RWA expansion.",
+      "source": "newsBTC",
+      "original_title": "Can Solana Grow Its $4.57 Billion RWA Market to $50 Billion in 2027?",
+      "context": "Context pending.",
+      "why_it_matters": "Putting real-world value, like house deeds or gold, onto digital blockchains makes buying and selling assets faster and cheaper. If this grows to $50 billion, it could change how banks and investors handle money forever by removing middlemen.",
+      "other_side": "Skeptics point out that blockchain networks can be volatile and prone to hacking, meaning regular people could lose their life savings if the system fails or is exploited by bad actors."
     },
     {
-      "headline": "Singapore Probes Megaspeed Over Nvidia Chip Scandal",
-      "summary": "Singapore authorities have appointed an inspector to probe Megaspeed over violations involving false declarations in the purchase of servers and related offenses. The investigation, ongoing since February 2025, centers on potential breaches of domestic laws regarding high-tech hardware imports.",
-      "source": "Digital Journal",
-      "original_title": "[Digital Journal] Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal — Singapore police and customs authorities have been investigating Megaspeed since February 2025 over possible violations of domestic laws involving false declarations in the purchase of servers and other related offences.",
-      "context": "Singapore authorities are investigating a company called Megaspeed because it allegedly lied about the origin and nature of servers and computer chips it imported, which may have violated laws related to high-tech hardware. This scandal is significant because Singapore is a major hub for technology imports, and false declarations can undermine national security and trade regulations designed to control sensitive electronics. The probe, which began in February 2025, focuses on whether the company broke domestic laws by misrepresenting these critical components, which are often subject to strict export controls. This investigation highlights the growing scrutiny on how advanced technology moves through global supply chains to ensure compliance with international security standards.",
-      "why_it_matters": "Singapore is investigating a company for lying about importing high-tech computer parts. Keeping strict rules on who gets advanced technology helps prevent national security threats and keeps the supply chain honest.",
-      "other_side": "Companies argue that strict investigations slow down business and create unnecessary red tape. They claim that trusting partners and simplifying rules would help innovation move faster and cheaper."
+      "headline": "Firms Face Tight Deadline for New Ind AS 118 Accounting Norms",
+      "summary": "Companies are being given only three months to prepare for the implementation of the new Ind AS 118 accounting standards. This urgent timeline requires firms to rapidly adjust their financial reporting systems to comply with the updated regulatory requirements.",
+      "source": "BusinessLine",
+      "original_title": "Preparing for Ind AS 118 — Firms get only 3 months for new accounting norms",
+      "context": "Context pending.",
+      "why_it_matters": "New rules force companies to show their true financial health more clearly to investors and the public. This transparency helps prevent corporate fraud and ensures that shareholders get an accurate picture of where their money is going.",
+      "other_side": "Small businesses complain that such strict and sudden rules are too expensive and complex to follow, potentially hurting smaller firms more than large corporations with bigger legal teams."
+    },
+    {
+      "headline": "HP CFO Karen Parkhill Details AI Investment Strategy for Finance Chiefs",
+      "summary": "Karen Parkhill outlines how HP is allocating capital toward artificial intelligence initiatives, highlighting the evolving role of the CFO in driving ROI. Her approach reflects broader corporate finance trends where AI integration is becoming central to strategic investment decisions.",
+      "source": "Biztoc.com",
+      "original_title": "How HP CFO Karen Parkhill decides where to invest in AI—and what it means for finance chiefs",
+      "context": "Context pending.",
+      "why_it_matters": "Big companies are using AI to save money and make smarter choices about where to invest. This trend means that future business leaders will need to understand technology deeply to keep their companies competitive and profitable.",
+      "other_side": "Workers fear that relying too much on AI for financial decisions could lead to job losses for human accountants and analysts who do routine data work."
+    },
+    {
+      "headline": "Yahoo Finance Editor Gauges Progress of Latest Market Rally",
+      "summary": "As the fourth quarter wraps up, experts are evaluating the sustainability of the recent stock market surge across major indices. The analysis focuses on whether current momentum can sustain a 'Santa Claus rally' into 2026 amidst changing economic conditions.",
+      "source": "Biztoc.com",
+      "original_title": "Could 2026 be the year for a Santa Claus Rally?",
+      "context": "Context pending.",
+      "why_it_matters": "Investors are trying to guess if stock prices will keep rising or crash soon. Understanding this trend helps everyday savers decide whether to put their retirement money into the market or keep it safe in cash.",
+      "other_side": "Many experts warn that chasing quick gains during a market boom often leads to huge losses when the bubble bursts, urging people to be cautious instead of greedy."
+    },
+    {
+      "headline": "India Attracts Returning Tech Talent Amid US Immigration Uncertainty",
+      "summary": "A growing number of Indian tech professionals are returning home due to immigration uncertainties and layoffs in the United States. This shift is reshaping career trajectories and providing domestic opportunities that influence financial planning and talent distribution.",
+      "source": "BusinessLine",
+      "original_title": "India draws back tech talent amid US immigration uncertainty and layoffs",
+      "context": "Context pending.",
+      "why_it_matters": "Tech experts returning to India boosts the local economy and creates high-quality jobs at home. This reduces brain drain and allows countries to build stronger innovation hubs without relying solely on foreign markets.",
+      "other_side": "The U.S. loses out on top talent and innovation potential, which could weaken its global leadership in technology and science over the long term."
+    },
+    {
+      "headline": "NerdWallet Reviews Old-School Money Habits That Still Yield Results",
+      "summary": "Financial advice columns highlight traditional money management habits such as delaying large purchases and maintaining vehicles long after they are paid off. These conservative strategies are presented as effective ways to build wealth and reduce debt in modern economies.",
+      "source": "NerdWallet",
+      "original_title": "Grandmacore for Your Money: 6 Old-School Habits That Still Work",
+      "context": "Context pending.",
+      "why_it_matters": "Simple habits like waiting before buying expensive items help ordinary people save money and avoid debt. These low-tech strategies prove that financial stability comes from discipline and patience rather than complex investment schemes.",
+      "other_side": "Younger generations argue that these old methods are too slow to keep up with rising costs of living, such as housing and education, which require more aggressive financial moves."
+    },
+    {
+      "headline": "Kalshi Offers $55 Bonus for New Users Trading Sports Events",
+      "summary": "New users on the Kalshi platform can claim a $55 bonus after making trades worth at least $25 on upcoming sports events. This promotional offer targets retail traders looking to engage with prediction markets tied to athletic competitions.",
+      "source": "CBS Sports",
+      "original_title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Arizona State-Washington, Pistons-Thunder on Tuesday",
+      "context": "Context pending.",
+      "why_it_matters": "Betting on sports outcomes through prediction markets lets people turn their knowledge of games into cash. This new form of entertainment blurs the line between gambling and investing, offering a fast way to win small amounts of money.",
+      "other_side": "Consumer advocates warn that these bonuses encourage risky behavior and addiction, especially among young people who might not fully understand the dangers of losing money."
     }
   ]
 }
