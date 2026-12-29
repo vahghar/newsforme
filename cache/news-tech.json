@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Google Adds Post-Quantum Cryptography Safeguards to Gemini Models",
-      "summary": "Google announced updates to its Gemini Neon and Carbon models, introducing specific safeguards related to post-quantum cryptography (PQC). This move highlights the tech industry's proactive steps to secure AI infrastructure against future quantum computing threats.",
-      "source": "9to5google.com",
-      "original_title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-      "context": "For decades, the security of your online data has relied on math problems that are very hard for today’s computers to solve, keeping passwords and secrets safe. However, scientists are building a new type of computer called a \"quantum computer\" that works differently and could eventually break those old security codes in seconds. Google is updating its Gemini AI models now because they know these powerful quantum machines will likely arrive in the future, and they want to put up a new kind of digital lock that even quantum computers cannot pick. This is like changing the locks on your house before the burglars have even invented better tools to open them.",
-      "why_it_matters": "Google is protecting its AI tools against future super-fast computers that could break today's security codes. This keeps your private data safe from hackers who might use powerful quantum machines later.",
-      "other_side": "Some experts worry these new safeguards are too early and might slow down the speed of AI models for no immediate benefit."
+      "headline": "Space AI Medical Assistant Tested by Canadian Astronaut",
+      "summary": "A former emergency room physician has partnered with the Canadian Space Agency to develop an artificial intelligence medical assistant designed for use in space and remote communities. Canadian astronaut Jeremy Kutryk is currently testing this advanced technology in orbit, marking a significant step for AI in healthcare applications.",
+      "source": "CBC News",
+      "original_title": "Behind the Montreal company testing medical technology in space",
+      "context": "For decades, space travel has been limited by the fact that doctors on Earth cannot help astronauts in real-time due to the delay in communication signals. This new AI assistant acts like a digital doctor's partner, capable of analyzing symptoms and suggesting treatments instantly without waiting for instructions from Earth. By testing this technology in orbit, scientists are proving that AI can safely handle medical emergencies in isolated places, which could eventually help people in remote villages who lack access to hospitals.",
+      "why_it_matters": "This tech could save lives in remote areas where doctors are hard to find. It proves AI can handle serious medical tasks, not just simple advice.",
+      "other_side": "People worry about making mistakes without a human doctor nearby. Relying on machines for health decisions feels risky to many."
     },
     {
-      "headline": "Orlando Health Cyberattack: Data Protection Lessons from a Major Breach",
-      "summary": "Orlando Health reports that its recent cyberattack is contained, though services like MyChart remain limited. The incident provides critical insights into healthcare cybersecurity protocols, data protection strategies, and operational resilience during digital crises.",
-      "source": "Techorcoffee.com",
-      "original_title": "Orlando Health Cyberattack: What Works, and What to Do",
-      "context": "Hospitals store incredibly sensitive private information about patients, including medical histories and insurance details, which makes them prime targets for criminals looking to steal identities or demand money. Recently, hackers broke into Orlando Health’s computer systems, locking staff out of their own files and forcing them to rely on paper records to treat sick people. Even though the hospital says they have stopped the attackers from taking more data, the incident shows how fragile modern healthcare can be when it relies entirely on connected networks. It serves as a scary reminder that a cyberattack can physically stop doctors from accessing life-saving information.",
-      "why_it_matters": "The Orlando Health hack shows how dangerous cyberattacks can be for hospitals and patient safety. It proves we need stronger digital locks to keep medical records and lives secure.",
-      "other_side": "Critics argue that blaming just \"cybersecurity\" ignores the bigger problem of underfunded hospital IT systems."
+      "headline": "Disney+ Crackdown on Account Sharing Sparks Subscriber Backlash",
+      "summary": "Frustrated subscribers are voicing complaints against Disney+ over aggressive crackdowns on household account sharing, coinciding with multiple price hikes across streaming services. This trend reflects a broader industry shift towards monetizing access more strictly, impacting consumer experiences during key viewing periods like Christmas.",
+      "source": "PCMag.com",
+      "original_title": "Did Your Streaming Service Ruin Christmas? Disney+ Gets an Earful From Frustrated Subscribers",
+      "context": "Streaming services originally grew by offering cheap, shared family accounts to attract as many users as possible, but companies like Disney+ now need more money to keep up with rising costs. They have recently changed their rules to stop people from sharing passwords with friends or relatives living in different houses, forcing everyone to pay for their own individual subscription. This shift has upset many customers who feel punished for using the service in ways the company originally encouraged, leading to widespread complaints during the holiday season.",
+      "why_it_matters": "Companies are changing how they make money from subscriptions. Users will likely pay more or share accounts less freely.",
+      "other_side": "Fans feel tricked by sudden price hikes and strict rules. Many believe streaming services are becoming too expensive for average families."
     },
     {
-      "headline": "Micron Stock Dips Amid Tightened Semiconductor Export Controls",
-      "summary": "Micron Technology shares fell approximately 4% as Congress voted to tighten export controls on semiconductors used for artificial intelligence. This regulatory shift impacts chip stocks significantly, with Micron trading well below its 52-week high amid global supply chain tensions.",
+      "headline": "Elon Musk Faces Competition from Formerly Mocked EV Giant BYD",
+      "summary": "Fifteen years after Elon Musk dismissed Chinese automaker BYD as insignificant competition, the company has surpassed Tesla to become the world's leader in EV sales. This reversal highlights the rapid evolution of the global electric vehicle market and the rising technological prowess of Chinese manufacturers.",
+      "source": "Business Insider",
+      "original_title": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response.",
+      "context": "Electric cars were once a niche market dominated by American company Tesla, which made its founder, Elon Musk, a billionaire while dismissing other competitors as irrelevant. However, Chinese manufacturer BYD focused heavily on making affordable, high-quality electric vehicles and batteries, rapidly improving their technology over fifteen years. Today, BYD sells more electric cars globally than Tesla, showing how quickly global markets can change when a competitor focuses on mass production and cost efficiency rather than just brand hype.",
+      "why_it_matters": "The electric car world is shifting away from US dominance. Chinese makers are proving they can build better cars faster.",
+      "other_side": "Some say Tesla still leads in software and charging networks. Others argue China’s lead might shrink as new competitors emerge."
+    },
+    {
+      "headline": "Europe's Cybersecurity Stocks Soar on AI Demand",
+      "summary": "Artificial intelligence is reshaping industry landscapes, leading to unexpected surges in European cybersecurity stocks with gains up to 288%. Investors are betting heavily on security solutions as advanced AI models capable of writing code challenge traditional software development paradigms.",
       "source": "Biztoc.com",
-      "original_title": "Why Micron Stock Could Soar in 2027",
-      "context": "The tiny computer chips inside your phone and laptop are made by a few specific companies, with Micron being one of the major makers of memory storage. Governments are currently worried that if these advanced chips fall into the hands of rival countries, those nations could use them to build super-fast weapons or spy systems. As a result, lawmakers are voting to make it much harder to sell these special chips abroad, creating strict rules that limit who can buy them. When these new restrictions were announced, investors got nervous because it meant Micron would lose access to big international markets, causing their stock price to drop.",
-      "why_it_matters": "New government rules make it harder to sell computer chips to other countries, which hurts chip maker Micron. This shows how politics directly affects tech company profits and global trade.",
-      "other_side": "Supporters say these controls are necessary to protect national security and stop rivals from getting advanced technology."
+      "original_title": "Europe's unexpected AI winners: 3 cybersecurity stocks that soared by up to 288%",
+      "context": "As artificial intelligence becomes powerful enough to write computer code automatically, it also creates new risks because bad actors can use similar tools to hack into systems faster than ever before. This fear has caused investors to pour money into cybersecurity companies, betting that businesses will spend heavily on digital protection to defend against these advanced threats. The sudden surge in stock prices reflects a growing realization that AI is a double-edged sword, bringing both incredible innovation and serious security vulnerabilities.",
+      "why_it_matters": "As AI gets smarter, it also gets more dangerous for hackers. Companies selling digital security are seeing huge profits now.",
+      "other_side": "Critics say this boom is just a short-term hype cycle. They fear investors are buying into fear rather than real value."
     },
     {
-      "headline": "China's Industrial Profits Slow Despite AI Boom Boosting Electronics Sector",
-      "summary": "China's industrial profit growth slowed to 4.9% in November, yet the AI boom continued to drive profits specifically within electronics manufacturing. This divergence highlights the uneven impact of technological advancements across different traditional and modern industrial sectors.",
-      "source": "Economictimes.com",
-      "original_title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-      "context": "China has long been known as the \"factory of the world,\" making everything from clothes to basic electronics for global brands. Recently, there has been a huge boom in artificial intelligence, which requires massive amounts of specialized electronic components to function. While the companies making these high-tech AI parts are making record profits, the rest of China’s traditional manufacturing sector—like making steel or basic goods—is struggling to grow at the same pace. This creates a strange economic split where some tech-heavy areas are thriving while older industrial jobs see slower growth and lower profit increases.",
-      "why_it_matters": "China’s economy is splitting into two parts: old industries are struggling while AI-related electronics are booming. This highlights how fast technology changes who makes money in manufacturing.",
-      "other_side": "Some economists warn that relying too much on high-tech sectors leaves the country vulnerable if demand for gadgets drops."
+      "headline": "Robotics Highlights: Humanoids and Practical Home Robots Dominate 2026",
+      "summary": "The year 2026 saw significant advancements in robotics, highlighted by a popular three-foot humanoid robot built in California and practical innovations like legged robot vacuums. These developments underscore the growing integration of robotics into both high-profile demonstrations and everyday domestic tasks.",
+      "source": "The Gadgeteer",
+      "original_title": "The Robots You Loved Most in 2026: A Phone That Nods, A Robot Duck, and Robot Vacuum with Legs",
+      "context": "Robotics used to be mostly about large, expensive machines working in factories, but recent years have seen a boom in smaller, smarter devices designed for everyday life. In 2026, we saw a mix of impressive humanoid robots meant to wow the public at tech shows and practical \"legged\" robot vacuums that can climb stairs and clean homes better than flat ones. These developments show that robots are moving out of industrial warehouses and into our living rooms, becoming useful tools for handling mundane household chores.",
+      "why_it_matters": "Robots are moving from sci-fi movies to real homes. We will soon see helpers doing chores and walking beside us.",
+      "other_side": "Workers worry these robots will take their jobs away. Some fear we are losing the human touch in daily life."
     },
     {
-      "headline": "Was 2026 the Year AI Paid Off or Just the Year We Paid for It?",
-      "summary": "Despite companies raising record amounts of capital and seeing soaring profits, there remains no consensus on what AI is actually doing for the broader economy. This analysis questions whether the massive investment in artificial intelligence has translated into tangible economic returns or merely high costs.",
-      "source": "Slate Magazine",
-      "original_title": "Was 2026 the Year A.I. Paid Off, or Just the Year We Paid for It?",
-      "context": "Over the last few years, thousands of businesses have spent billions of dollars buying expensive computer servers and hiring experts to build artificial intelligence systems. They expected this technology to instantly make their companies more efficient and profitable, but many reports suggest that the actual financial gains are not yet clear or widespread. Critics argue that we are spending so much money on the infrastructure of AI that the cost outweighs the benefits, essentially paying for the hype rather than seeing real results. This story asks whether AI is finally delivering the promised revolution or if we are just burning cash on unproven promises.",
-      "why_it_matters": "Companies are spending billions on AI, but it is unclear if this is actually helping the overall economy grow. We need to know if this money is building real value or just burning cash.",
-      "other_side": "Skeptics claim the hype is driving up costs without delivering the promised productivity gains to everyday workers."
+      "headline": "Show HN: New MCP Agent Outperforms Traditional Job Search Platforms",
+      "summary": "A developer has released a Model Context Protocol (MCP) agent designed to find job opportunities before they appear on major platforms like Google and LinkedIn. Built after the creator's layoff, this tool leverages technical automation to bypass traditional networking limitations and accelerate the job search process.",
+      "source": "Github.com",
+      "original_title": "Show HN: I built an MCP that finds jobs before Google and LinkedIn",
+      "context": "Finding a job today often means scrolling through thousands of listings on big websites like LinkedIn, where opportunities appear after they have already been posted. A developer created a new software tool that scans the internet for hidden job openings and alerts users immediately, effectively skipping the crowded main platforms. This innovation highlights how individuals are using custom technology to bypass traditional hiring barriers and gain an edge in a competitive job market, especially after experiencing layoffs themselves.",
+      "why_it_matters": "Job hunting is getting automated and much faster. Tools like this give applicants an edge over traditional methods.",
+      "other_side": "Employers might feel overwhelmed by automated applications. Some worry this creates an unfair advantage for tech-savvy candidates."
     },
     {
-      "headline": "2027 Predictions: Critical Year for AI, SpaceX, and Tesla Robotaxis",
-      "summary": "Experts predict 2027 will be a pivotal year for major tech entities, including significant expansions in Tesla's robotaxi fleet and advancements in AI and SpaceX operations. These forecasts underscore the accelerating pace of innovation in autonomous vehicles and space technology.",
-      "source": "Next Big Future",
-      "original_title": "2027 Will Be Critical for AI, SpaceX and Tesla",
-      "context": "We are living in a time where technologies that used to belong only in science fiction movies are becoming reality, particularly with self-driving cars and space travel. Elon Musk’s company, Tesla, is racing to launch robotaxis—cars without drivers that you can summon via an app—which requires solving extremely difficult safety and legal challenges. At the same time, SpaceX is pushing the boundaries of rocketry, aiming to make space travel cheaper and more routine. Experts believe next year will be a critical test to see if these ambitious projects can move from experimental prototypes to everyday services that actually work for the public.",
-      "why_it_matters": "Experts believe 2027 will be a big year for self-driving cars and space travel to become real for everyone. This marks a shift from testing ideas to using them in daily life.",
-      "other_side": "Many people remain skeptical about the safety and reliability of robotaxis and autonomous tech at such a rapid pace."
+      "headline": "FCC Expands Ban List for Drones and Camera Technology",
+      "summary": "The US Federal Communications Commission has issued a new public notice adding nine companies to its effective ban list regarding drones and camera technologies. The move aims to restrict specific hardware linked to national security concerns, further tightening regulations on telecommunications equipment in the US.",
+      "source": "Nofilmschool.com",
+      "original_title": "Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US",
+      "context": "Governments around the world are increasingly worried that foreign-made drones and cameras could be used to spy on sensitive military or government locations. To protect national security, the US Federal Communications Commission (the agency that regulates radio and internet signals) has banned nine specific companies whose equipment might allow unauthorized data collection. This move is part of a broader trend where countries are tightening control over technology imports to prevent potential espionage and ensure that critical infrastructure remains secure.",
+      "why_it_matters": "The US is blocking foreign tech to protect its safety. This makes it harder for some companies to sell drones here.",
+      "other_side": "Other countries see this as unfair trade barriers. They argue it limits innovation and hurts global business relations."
     },
     {
-      "headline": "Tarkodaya Released for Offline Android Forensic Examination",
-      "summary": "A new tool named Tarkodaya has been added to PyPI, designed for offline forensic examination of Android devices in police laboratories. This software addresses specific security and privacy needs in digital forensics by operating without external connectivity requirements.",
-      "source": "Pypi.org",
-      "original_title": "tarkodaya added to PyPI",
-      "context": "When police investigate crimes involving smartphones, they need to carefully copy and analyze the data stored on the device without altering anything, similar to preserving a crime scene. Normally, connecting a phone to a computer might accidentally send signals to the internet, which could delete evidence or alert the person whose phone it is. A new software tool called Tarkodaya allows forensic experts to examine Android phones completely offline, ensuring that no data leaks out during the investigation. This helps law enforcement gather crucial digital clues securely, respecting privacy laws while still catching criminals.",
-      "why_it_matters": "Police now have a tool to check Android phones without connecting them to the internet, keeping evidence private. This helps solve crimes while respecting user privacy and data security.",
-      "other_side": "Privacy advocates worry that easier access to phone data could lead to more invasive searches by authorities."
+      "headline": "Self-Driving Car with Disappearing Steering Wheel Enters Production",
+      "summary": "Production has begun in Vietnam for the Tensor Robocar, a self-driving vehicle featuring a steering wheel that folds into the dashboard. US deliveries are scheduled for early 2028, marking a significant milestone in autonomous vehicle design and manufacturing scalability.",
+      "source": "Fox News",
+      "original_title": "Self-driving car with disappearing steering wheel enters production",
+      "context": "Self-driving cars have long promised a future where humans never need to steer, but early versions still required steering wheels for safety regulations and driver comfort. The Tensor Robocar takes this concept further by featuring a steering wheel that physically folds away into the dashboard, signaling that the car is fully autonomous and no human intervention is needed. Starting production in Vietnam with deliveries to the US in 2028, this vehicle represents a major step toward normalizing cars that drive themselves completely without human oversight.",
+      "why_it_matters": "Self-driving cars are finally leaving labs and hitting roads. Removing steering wheels shows we trust machines fully soon.",
+      "other_side": "Drivers miss the control and fun of steering a car. Safety concerns remain high if the computer system fails while moving."
     },
     {
-      "headline": "Googlebooks Linux Layer Reveals Chrome Desktop Limitations",
-      "summary": "Hands-on testing of the Asus Googlebook 14 shows that while the Linux layer helps fix multi-profile browsing issues, it still struggles with applications like Firefox and Steam. This reveals ongoing challenges in integrating full desktop-class applications within Chrome OS environments.",
-      "source": "Lockergnome.com",
-      "original_title": "Googlebooks Needed Linux and Apps Lab Just to Run Desktop Chrome Like a Real Laptop",
-      "context": "Chromebooks are laptops designed to run a simplified version of the operating system found in Google Chrome browsers, making them fast and secure for basic tasks like web browsing and document editing. Recently, users tried running full-scale desktop programs, such as video games or professional design software, within a special layer on these devices to see if they could replace regular computers. While it worked for some simple tasks, complex applications like Steam (a gaming platform) struggled to run smoothly, revealing that these lightweight laptops still lack the power and compatibility needed for heavy-duty computing. This highlights the ongoing struggle to make budget-friendly laptops do everything that expensive PCs can do.",
-      "why_it_matters": "Testing shows that Chromebooks still struggle to run regular desktop programs like games or complex software. This reveals that they are not yet ready to fully replace traditional laptops for power users.",
-      "other_side": "Users who only browse the web and use simple apps find Chromebooks perfectly adequate and cost-effective."
+      "headline": "Netflix and Comcast Drive Media M&A Buzz Toward 2027",
+      "summary": "Major media mergers and acquisitions are heating up as Netflix and Comcast prepare strategic moves into 2027, including potential spinoffs and acquisitions like Lionsgate. The focus is shifting toward intellectual property, creators, and live events, signaling a consolidation phase in the entertainment tech landscape.",
+      "source": "Deadline",
+      "original_title": "Media M&A’s Next Puzzle: In 2027, All Eyes Will Be On Netflix And Comcast",
+      "context": "The entertainment industry is currently going through a period of consolidation, where large companies are buying each other or splitting up to stay profitable in a crowded streaming market. Netflix and Comcast are preparing major moves, such as acquiring content creators or selling off parts of their business, to focus on what makes them unique, like live sports or popular movie franchises. This buzz suggests that the era of endless expansion is ending, and companies are instead trying to become leaner and more specialized to compete for viewers' attention.",
+      "why_it_matters": "Big media companies are merging to stay powerful. This changes what shows and movies you will be able to watch.",
+      "other_side": "Smaller creators lose out when big giants buy everything. Competition drops, which often means higher prices for viewers."
     },
     {
-      "headline": "Tech Support Worker Builds Wall of Floppy Disks from IT Surplus",
-      "summary": "An IT administrator constructed a six-foot wall out of floppy disks after procurement errors left his office stocked with four years' worth of obsolete media. This quirky story highlights the absurdities of corporate IT resource management and e-waste accumulation.",
-      "source": "Lockergnome.com",
-      "original_title": "A Tech Support Worker Built a 6-Foot Wall of Floppy Disks to Hide His Boss",
-      "context": "Floppy disks were small, square magnetic storage devices that were standard for computers in the 1980s and 1990s before being replaced by CDs, USB drives, and cloud storage. An IT worker accidentally ordered four years’ worth of these obsolete items, leaving his office filled with useless plastic squares that take up valuable space. Instead of throwing them away immediately, he built a decorative wall out of them, turning a mistake in corporate ordering into a quirky piece of art. This story highlights how quickly technology becomes outdated and the humorous side of managing old equipment in modern offices.",
-      "why_it_matters": "A worker’s funny wall of floppy disks shows how badly companies manage their old tech supplies. It highlights the waste and confusion in corporate IT departments.",
-      "other_side": "Some might see it as harmless fun, but it underscores a serious issue with environmental waste from discarded electronics."
-    },
-    {
-      "headline": "NextGenPB Lite Added to PyPI for Efficient Poisson-Boltzmann Solving",
-      "summary": "NextGenPB Lite is now available via pip, offering a linearized Poisson-Boltzmann solver that does not require MPI, MUMPS, or Octave. This release simplifies computational chemistry workflows by providing a more accessible and lightweight installation option for researchers.",
-      "source": "Pypi.org",
-      "original_title": "nextgenpb-lite added to PyPI",
-      "context": "Scientists who study how atoms and molecules interact often use complex mathematical equations to predict how chemicals will behave, which is essential for creating new medicines or materials. These calculations usually require massive, expensive supercomputers and complicated software setups that are difficult for individual researchers to manage. A new program called NextGenPB Lite simplifies this process by providing a lighter, easier-to-install tool that doesn’t need those huge resources to run. This makes advanced scientific research more accessible to smaller labs and universities, speeding up discoveries in chemistry and biology.",
-      "why_it_matters": "Scientists now have an easier way to run complex chemical calculations on their own computers. This speeds up research into new materials and medicines without needing huge server farms.",
-      "other_side": "Researchers note that simpler tools may lack the precision needed for extremely large-scale scientific simulations."
+      "headline": "MGAs Lead Insurance Tech Adoption with Rapid Implementation Cycles",
+      "summary": "Managing General Agents (MGAs) are emerging as the fastest technology adopters in the property and casualty insurance sector, avoiding lengthy implementation cycles. By operating in specialty markets and competing directly with carriers, MGAs are leveraging agile tech roadmaps to drive innovation in insurtech.",
+      "source": "Carriermanagement.com",
+      "original_title": "MGAs Don’t Have a Talent Problem. They Have an Attention Problem.",
+      "context": "Traditional insurance companies are often slow to adopt new technology because they are huge, bureaucratic organizations with complex legacy systems. Managing General Agents (MGAs), which are smaller firms that sell insurance on behalf of larger carriers, operate much like agile startups and can implement new digital tools very quickly. Because they specialize in niche markets, MGAs are leading the way in using modern software to speed up claims and improve customer service, forcing the rest of the industry to catch up.",
+      "why_it_matters": "Insurance companies are using new tech to work faster. Customers may get quotes and coverage much quicker than before.",
+      "other_side": "Fast tech adoption can lead to hidden errors in policies. Traditional insurers struggle to keep up with these agile rivals."
     }
   ]
 }
