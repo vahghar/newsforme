@@ -4,94 +4,94 @@
   "count": 10,
   "stories": [
     {
-      "headline": "Fed Minutes Reveal Central Bankers' Deepening Fears Over Cyberattacks and AI Risks",
-      "summary": "The latest Federal Open Market Committee minutes indicate that central bankers are increasingly concerned about the economic implications of cyberattacks, data center demands, and artificial intelligence. This highlights a shift in monetary policy considerations as financial stability risks from technology emerge.",
-      "source": "Business Insider",
-      "original_title": "[Business Insider] Worried about cyberattacks, data centers, and AI? So is the Fed.",
-      "context": "Imagine the group of people who decide how much money is printed and what interest rates are charged in the United States; they are called the Federal Reserve, or the \"Fed.\" For a long time, their main worry was keeping prices stable so your groceries didn't cost twice as much next year. However, as computers become more powerful and AI takes over more tasks, these leaders realized that hackers could crash the banking system or that power grids might fail from all the energy needed for new data centers. They are now scared that a massive digital attack or an energy shortage could suddenly break the economy, forcing them to think about protecting our financial system from invisible, high-tech threats rather than just traditional inflation.",
-      "why_it_matters": "The leaders of the US money system are starting to worry that hackers and smart computer programs could mess up the economy. This means they might change how they handle interest rates or bank rules to keep things safe from digital threats.",
-      "other_side": "Some people think these worries are exaggerated. They argue that focusing too much on tech risks might distract from more immediate problems like inflation or job growth."
+      "headline": "India's Iron Ore Imports Surge to Record High Amid Steel Demand",
+      "summary": "India's imports of iron ore and pellets reached a record 17.54 million tonnes in 2026, driven by supply shortages, elevated domestic prices, and robust demand from the steel sector. This surge highlights significant shifts in commodity trade flows and input costs for industrial manufacturing.",
+      "source": "BusinessLine",
+      "original_title": "[BusinessLine] Iron ore, pellets import hit record high in 2026 on strong demand",
+      "context": "Iron ore is the main ingredient used to make steel, which is essential for building everything from skyscrapers to cars. India has been rapidly industrializing, meaning its factories need more steel than ever before to support this growth. However, India does not have enough high-quality iron ore mines of its own to keep up with this huge demand, so it must buy large amounts from other countries like Australia and Brazil. This record-breaking import surge shows that domestic mining cannot yet satisfy the country's massive construction and manufacturing needs.",
+      "why_it_matters": "India is buying more iron ore from other countries because it needs to build more steel for its growing economy. This helps factories run but could make building things more expensive worldwide as demand goes up.",
+      "other_side": "Relying on imports makes India vulnerable if other countries raise prices or stop selling. It also puts pressure on global supplies, which might cause shortages for other nations."
     },
     {
-      "headline": "Investors Brace for Volatile Start to 2027 Amid Rising Stagflation Concerns",
-      "summary": "Market strategists warn that investors should prepare for a turbulent beginning to 2027 as fears of stagflation return to Wall Street. The analysis suggests that traditional safe havens like dividend kings may be critical for navigating an economic environment characterized by stagnant growth and rising prices.",
+      "headline": "CFTC Appeals Court Freeze on Stock Perpetual Futures Approval",
+      "summary": "The Commodity Futures Trading Commission is appealing a federal court injunction that halted its approval of stock perpetual futures contracts. This legal battle centers on regulatory authority over emerging derivatives markets and could reshape the landscape for leveraged crypto-equity products.",
+      "source": "Dcforecasts.com",
+      "original_title": "[Dcforecasts.com] CFTC Appeals the Freeze on Stock Perpetual Futures Before January 5",
+      "context": "Futures contracts are agreements to buy or sell something at a set price in the future, often used by investors to bet on price changes or protect against risk. \"Perpetual\" versions of these contracts do not have an expiration date, allowing traders to hold positions indefinitely as long as they pay fees. The CFTC is the government agency responsible for regulating these financial markets to prevent fraud and instability. This legal fight is about whether the government has the power to approve these new, complex trading tools for stocks, which some argue could create dangerous risks if left unchecked.",
+      "why_it_matters": "The government is fighting to keep control over new types of stock trading that work like crypto contracts. If they win, it means stricter rules for investors who want to trade with borrowed money.",
+      "other_side": "Critics say this slows down innovation and keeps regular people out of the market. They argue that these new tools are safe enough without heavy government interference."
+    },
+    {
+      "headline": "Trump Imposes 35% Tariff on Canadian Auto Imports",
+      "summary": "President Trump has raised tariffs on automobiles imported from Canada to 35%, escalating trade tensions with one of America's largest export partners. This protectionist move threatens to disrupt North American automotive supply chains and increase costs for consumers and manufacturers alike.",
       "source": "Biztoc.com",
-      "original_title": "[Biztoc.com] Why investors should brace for a rocky start to 2027",
-      "context": "Stagflation is a scary economic word that describes a situation where prices go up (inflation) but jobs and growth stay flat or shrink (stagnation), which is bad news because it means you have less buying power while earning the same amount. Investors are worried this will happen at the start of 2027 because things like expensive raw materials or political instability could keep costs high without creating new jobs. To protect themselves, regular people and big banks are looking for \"Dividend Kings,\" which are old, reliable companies that have paid out cash to shareholders for decades, hoping these steady earners will survive better than risky new tech startups when the economy gets tough.",
-      "why_it_matters": "Experts warn that 2027 might be a tough year where prices go up but jobs stay scarce. Investors are being told to pick stocks that pay steady cash so they don’t lose money when the market gets shaky.",
-      "other_side": "Critics say this fear-mongering is unnecessary. They believe the economy is stronger than reported and that panic selling will only make things worse for regular savers."
+      "original_title": "[Biztoc.com] Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+      "context": "Tariffs are taxes placed on goods imported from other countries, usually intended to make foreign products more expensive so people will buy locally made ones instead. The North American auto industry is deeply interconnected, with parts crossing borders many times during the assembly process across the US, Canada, and Mexico. By raising tariffs on Canadian cars, the US is making it much more costly for manufacturers to build vehicles using components from their neighbor. This move disrupts years of careful planning and cooperation, likely leading to higher prices for buyers and job losses in factories that rely on smooth cross-border trade.",
+      "why_it_matters": "Cars made in Canada will cost much more to sell in the US because of new taxes. This raises prices for American buyers and hurts car companies that rely on parts from both countries.",
+      "other_side": "Supporters believe this protects American jobs by forcing companies to build locally. Others say it will just make cars less affordable and anger Canadian partners."
     },
     {
-      "headline": "US Stocks Drop Over 250 Points as Jobless Claims Rise and Commodities Climb",
-      "summary": "U.S. equities suffered significant losses with the Dow dipping over 250 points following an increase in initial jobless claims, signaling potential labor market weakness. Meanwhile, precious metals and industrial commodities saw gains, reflecting shifting investor sentiment amidst broader market uncertainty.",
+      "headline": "Copper Prices Spike 10% Following New U.S. Tariffs",
+      "summary": "New York copper futures closed at $6.04 per pound after a 15% U.S. tariff on refined copper was announced, triggering a sharp rally. London prices also experienced volatility as markets adjusted to the new trade barriers impacting global metal supply chains.",
+      "source": "Garoweonline.com",
+      "original_title": "[Garoweonline.com] Copper Starts 2027 With U.S. Tariff as New York Prices Settle 10% Higher After Sharp Rally | Garowe Online",
+      "context": "Copper is a vital metal used in almost all electrical wiring, electronics, and construction projects because it conducts electricity very well. When the US imposes a tariff (a tax) on refined copper, it makes importing this metal more expensive for American companies. Suppliers react quickly by raising prices to cover the new tax costs, causing the market value of copper to spike overnight. This sudden increase creates ripple effects worldwide, as other countries adjust their own supply chains to cope with the higher cost of this essential industrial material.",
+      "why_it_matters": "Copper is getting more expensive quickly because the US added a tax on imported metal. This affects everyone who uses copper, from phone makers to construction crews, raising costs for goods.",
+      "other_side": "Some think taxing imports forces companies to buy from local suppliers, helping domestic miners. However, others warn that higher material costs will slow down manufacturing and hurt profits."
+    },
+    {
+      "headline": "Prediction Markets Face Liquidity and Regulatory Hurdles Despite Growth",
+      "summary": "While prediction markets saw record trading activity and investor backing in 2026, they now face lingering regulatory disputes and liquidity gaps into 2027. These challenges pose risks to the sustainability of this alternative financial asset class and its integration into mainstream finance.",
       "source": "Biztoc.com",
-      "original_title": "[Biztoc.com] Dow Dips Over 250 Points; US Initial Jobless Claims Edge Higher",
-      "context": "The stock market often acts like a mood ring for the economy, reacting strongly to news about how many people have lost their jobs, known as jobless claims. When more people file for unemployment benefits, it signals that companies are hiring fewer workers or letting people go, which makes investors nervous that the economy is slowing down. At the same time, gold and other commodities went up in price because when people are unsure about the future, they prefer to hold onto physical metals that don't depend on any specific company or government staying strong, causing stocks to drop as money moves into safer assets.",
-      "why_it_matters": "The stock market took a big hit because reports showed more people losing their jobs. When workers get laid off, it usually means companies are struggling, which scares away investors looking for profit.",
-      "other_side": "Some analysts argue this drop is just a normal bump in the road. They point out that commodity prices rising shows some parts of the economy are still healthy despite the job news."
+      "original_title": "[Biztoc.com] Prediction market mania: Where do they go from here?",
+      "context": "Prediction markets are like betting pools where people wager money on the outcome of real-world events, such as elections or economic trends, rather than sports games. They have grown popular because they can sometimes predict outcomes more accurately than traditional polls by aggregating diverse information. However, these platforms struggle with two main problems: regulatory uncertainty, because governments are unsure how to classify them, and liquidity issues, meaning there aren't always enough buyers and sellers to make trades easy. Without clear rules and enough active participants, these markets may struggle to survive despite their initial popularity.",
+      "why_it_matters": "Betting markets on future events are growing fast but face strict rules and money flow problems. If these hurdles aren't fixed, they might disappear before becoming a normal part of finance.",
+      "other_side": "Proponents say these markets help predict real-world outcomes better than polls. But regulators worry they encourage gambling and lack the safety nets found in traditional investing."
     },
     {
-      "headline": "Stagflation Returns: Five Dividend Kings Positioned to Withstand Economic Headwinds",
-      "summary": "As stagflation narratives resurface in the 2027 economic outlook, analysts highlight five 'Dividend Kings' that have historically performed well during such periods. These companies are identified as resilient assets capable of providing stable returns despite the dual pressures of inflation and economic stagnation.",
-      "source": "Biztoc.com",
-      "original_title": "[Biztoc.com] Stagflation Fears Are Creeping Back in 2027: 5 Unstoppable Dividend Kings Built for It",
-      "context": "\"Dividend Kings\" is a nickname for a very small group of American companies that have managed to increase the cash payments they give to their owners every single year for at least fifty years. These businesses usually sell things people always need, like food, household supplies, or utilities, meaning they make money even when the overall economy is doing poorly. Analysts are pointing to five of these specific companies right now because, during times of stagflation where prices rise but growth stops, these proven survivors are seen as safe places to park money to avoid losing value in more volatile parts of the market.",
-      "why_it_matters": "As fears grow that prices will rise while the economy slows down, experts recommend buying shares in old, reliable companies. These \"Dividend Kings\" have survived hard times before and can help protect your savings.",
-      "other_side": "Skeptics argue that past performance doesn't guarantee future results. They warn that clinging to old industries might miss out on newer, faster-growing opportunities in technology or green energy."
-    },
-    {
-      "headline": "Cyberattack Fears Drive Renewed Demand for Physical Cash in Canada",
-      "summary": "Canadian consumers are increasingly turning back to physical currency as concerns over the resilience of digital payment systems grow amid heightened cyber threats. This trend underscores a fundamental shift in consumer behavior regarding liquidity and trust in digital financial infrastructure.",
-      "source": "Digital Journal",
-      "original_title": "[Digital Journal] Cyberattack fears revive demand for cash in Canada as digital payments face a resilience test",
-      "context": "In Canada, most people pay for everything using credit cards, apps, or online transfers, which relies entirely on electricity and internet connections working perfectly. As news stories about hackers stealing bank accounts or shutting down payment systems become more common, everyday citizens are getting scared that their digital money might disappear if a cyberattack hits. This fear is causing a surprising trend where people are going back to carrying actual paper bills and coins, because unlike a computer account, physical cash cannot be hacked or frozen by a remote server failure.",
-      "why_it_matters": "Canadians are going back to using paper money because they don’t trust digital payments anymore. This shift happens as cyberattacks become more common, showing that people want physical cash they can hold if the internet goes down.",
-      "other_side": "Bankers and tech companies say this trend is small and temporary. They insist that digital systems are actually safer and more convenient than carrying around loose bills."
-    },
-    {
-      "headline": "Indian Coffee Exports Hit Record High Driven by Robust Global Demand",
-      "summary": "India's coffee exports reached unprecedented levels in 2026, with volumes up 20% and value increasing by 7%. The surge was fueled by strong demand from key markets including Italy, Russia, Germany, the UAE, and Turkey, boosting the agricultural export sector significantly.",
+      "headline": "Editorial Urges Stricter Cryptocurrency Regulation",
+      "summary": "A recent editorial calls for tighter vigilance and control over cryptocurrencies, citing ongoing risks to financial stability. The piece argues that current regulatory frameworks are insufficient to manage the volatility and systemic threats posed by unregulated digital assets.",
       "source": "BusinessLine",
-      "original_title": "[BusinessLine] Robust demand lifts Indian coffee exports to a new high in 2026",
-      "context": "India is one of the world's largest producers of coffee beans, and in 2026, farmers and exporters saw a huge boom because countries all over the world wanted to buy more of it. Nations like Italy, Germany, and the UAE increased their orders significantly, likely due to growing middle classes who enjoy drinking coffee or replacing suppliers from other regions. This surge helped the Indian agricultural sector earn more foreign money, proving that despite global travel changes, the demand for high-quality coffee remains very strong and resilient across different continents.",
-      "why_it_matters": "India sold record amounts of coffee last year, helping farmers earn more money. This boom shows how strong global demand can boost local economies and create jobs in rural areas.",
-      "other_side": "Environmental groups worry about the cost of growing so much coffee. They argue that pushing for higher yields might harm the soil and use too much water in the long run."
+      "original_title": "[BusinessLine] Editorial. Crypto control — Tighter vigil needed on cryptocurrencies",
+      "context": "Cryptocurrencies are digital currencies that operate independently of central banks, using complex computer networks to verify transactions. Because they are decentralized and often anonymous, they can be volatile and susceptible to fraud, money laundering, or sudden crashes that affect regular investors. Financial regulators worry that without strict oversight, these digital assets could destabilize the broader economy if too many people lose money simultaneously. An editorial urging stricter control reflects a growing consensus that current laws are too outdated to safely manage these powerful new financial tools.",
+      "why_it_matters": "Experts want tighter rules on digital money to stop crashes that could hurt the whole economy. This aims to protect everyday savers from losing their money in volatile crypto markets.",
+      "other_side": "Crypto fans argue that too many rules kill freedom and push innovation overseas. They believe users should be responsible for their own risks without government hand-holding."
     },
     {
-      "headline": "Consumer Durables Loans Surge as Fastest Growing Segment in Indian NBFCs",
-      "summary": "The Reserve Bank of India reports that loans for consumer durables have become the fastest-growing segment within Non-Banking Financial Companies (NBFCs) in November 2026. Overall retail loan portfolios expanded by 21.8%, with gold loans also seeing a sharp 55% increase, indicating robust credit demand.",
+      "headline": "Corporate Decarbonisation Metrics Expand Beyond Direct Emissions",
+      "summary": "New composite carbon barometers are being developed to capture indirect emissions, helping firms monitor compliance with stricter emission norms. This shift represents a significant evolution in corporate financial reporting and ESG (Environmental, Social, and Governance) accountability standards.",
       "source": "BusinessLine",
-      "original_title": "[BusinessLine] Consumer durables loans fastest growing segment in NBFC in Nov 2026: RBI",
-      "context": "Non-Banking Financial Companies, or NBFCs, are lenders that are not traditional banks but still provide loans to regular people for things like cars, appliances, or gold. Recently, these companies reported a massive jump in lending for consumer durables, which are big-ticket items like refrigerators, washing machines, and televisions that last for several years. This spike shows that people in India are feeling confident enough to borrow money to buy nicer goods, and the sharp rise in gold loans indicates that many are also using jewelry as collateral to get quick cash, reflecting a vibrant and active local economy.",
-      "why_it_matters": "People in India are borrowing more money to buy big items like fridges and cars. This surge in loans shows that consumers feel confident enough to spend, which helps businesses grow and hire more staff.",
-      "other_side": "Financial experts are concerned about debt levels rising too fast. They warn that if people borrow too much and lose their jobs, it could lead to widespread financial trouble later."
+      "original_title": "[BusinessLine] Corporate decarbonisation beyond the factory gate — A composite carbon barometer will help capture indirect emissions and monitor firms’ compliance with emission norms",
+      "context": "Decarbonization refers to the effort to reduce the amount of carbon dioxide released into the atmosphere to fight climate change. Companies used to only report \"direct emissions,\" which are pollution created directly by their own factories and vehicles. Now, new standards require them to track \"indirect emissions,\" which include pollution generated by the suppliers who make their raw materials or transport their goods. This shift forces businesses to look at their entire supply chain, ensuring they are truly reducing their environmental impact rather than just shifting the blame elsewhere.",
+      "why_it_matters": "Companies now have to track all their pollution, not just what comes straight from their chimneys. This pushes businesses to clean up their entire supply chain, making products greener overall.",
+      "other_side": "Small businesses complain that tracking every step is too hard and expensive. They fear large corporations will use these complex rules to crush smaller competitors."
     },
     {
-      "headline": "British Car Prices Set to Drop Significantly in India Due to Tariff Cuts",
-      "summary": "Luxury British car brands ranging from MINI to Rolls-Royce could see price reductions of up to ₹38.5 lakh in 2027 following government tariff adjustments. Assuming manufacturers pass on these savings, the move aims to stimulate demand in the premium automotive segment while lowering input costs.",
-      "source": "BusinessLine",
-      "original_title": "[BusinessLine] From MINI to Rolls-Royce, British cars could get up to ₹38.5 lakh cheaper in 2027",
-      "context": "Importing luxury cars into India used to be extremely expensive because the government charged high taxes, or tariffs, to encourage people to buy locally made vehicles instead. However, the government recently lowered these extra fees to help boost sales in the premium car market, which includes famous British brands like Rolls-Royce and MINI. If the car manufacturers choose to pass these tax savings directly to customers, buyers could see prices drop by nearly forty lakh rupees, making these once-exclusive vehicles much more affordable and stimulating interest among wealthy Indian shoppers.",
-      "why_it_matters": "Luxury British cars are getting cheaper in India because the government lowered taxes on them. This makes high-end vehicles more affordable for middle-class buyers and boosts sales for car makers.",
-      "other_side": "Local auto manufacturers complain that this hurts their business. They argue that favoring imported luxury brands puts pressure on domestic companies trying to compete fairly."
+      "headline": "Python Library Update Enhances Quantitative Finance Tools",
+      "summary": "The release of nousergon-lib 0.124.613 introduces updated utilities for quantitative finance, including cost control and retrieval modules for AWS and GitHub automation. This development supports algorithmic trading strategies and financial data analysis workflows for institutional users.",
+      "source": "Pypi.org",
+      "original_title": "[Pypi.org] nousergon-lib 0.124.613 — Shared Python utilities for scheduled jobs, AWS and GitHub automation, cost control, retrieval and quantitative finance. The README lists every module.",
+      "context": "Quantitative finance uses computer programs and mathematical models to analyze financial data and make trading decisions automatically. Python is a popular programming language used by developers to build these sophisticated tools because it is flexible and has many helpful libraries. A recent update to a specific library adds better ways to control costs and automate tasks on cloud servers, which helps financial firms run their algorithms more efficiently. These technical improvements allow institutions to process vast amounts of data faster and execute trades with greater precision and lower operational errors.",
+      "why_it_matters": "A software update makes it easier for experts to analyze financial data and automate trading. This helps institutions manage risk and spot trends faster in the stock market.",
+      "other_side": "Regular investors worry that automated tools give big banks an unfair advantage. They fear these systems can trigger sudden market swings that hurt individual traders."
     },
     {
-      "headline": "Government Extends Duty-Free Cotton Imports to Boost Textile Sector Supply",
-      "summary": "The government has extended duty-free cotton imports until June 30, 2027, a move designed to lower input costs for domestic textile SMEs and support farmers. This policy intervention aims to stabilize supply chains and enhance competitiveness in the local manufacturing sector.",
-      "source": "BusinessLine",
-      "original_title": "[BusinessLine] Govt extends duty-free cotton imports till June 30",
-      "context": "Textile factories in India rely heavily on cotton to make clothes and fabrics, but growing enough high-quality cotton locally can sometimes be difficult or too costly for smaller businesses. To help these small and medium-sized textile makers stay competitive and keep prices down for consumers, the government decided to allow them to import raw cotton without paying import duties until mid-2027. This policy helps lower the cost of making clothes for factory owners and ensures that farmers who grow cotton have a steady market for their crops, creating a smoother supply chain for the entire industry.",
-      "why_it_matters": "The government let textile factories import cotton without extra taxes to keep costs low. This helps local clothing makers stay competitive and supports farmers by creating steady demand for their crop.",
-      "other_side": "Some critics say this policy favors large factories over small producers. They argue that true support should come from better infrastructure or direct aid to farmers instead of tax breaks for big businesses."
+      "headline": "Hong Kong Finance Database Updates Release",
+      "summary": "The Hong Kong Finance Database (hkfdb) has released version 6.9.13, providing updated statistical data for financial analysis. This database is a critical resource for tracking economic indicators and financial trends within the Hong Kong market.",
+      "source": "Pypi.org",
+      "original_title": "[Pypi.org] hkfdb 6.9.13 — Hong Kong Finance Database.",
+      "context": "Hong Kong is a major global financial hub, and keeping accurate records of its economic health is crucial for investors and policymakers. The Hong Kong Finance Database is a comprehensive collection of statistical data that tracks everything from stock market performance to interest rates within the region. Updating this database ensures that analysts have access to the most current and reliable information to understand local economic trends. For researchers and traders, having fresh data is essential for making informed decisions about where to invest or how the market might behave next.",
+      "why_it_matters": "Updated financial data from Hong Kong helps analysts understand economic trends in Asia. Accurate numbers allow investors to make smarter choices about where to put their money.",
+      "other_side": "Some critics say relying on official databases can hide real economic problems. They argue that private data sources often provide a clearer picture of market health."
     },
     {
-      "headline": "US Seizes $475 Million in Iranian Assets to Cut Off Revolutionary Guard Funding",
-      "summary": "U.S. authorities have seized nearly $475 million in Iranian assets, including cryptocurrency, as part of efforts to disrupt funding for the Islamic Revolutionary Guard Corps. This financial action represents a significant escalation in economic sanctions aimed at curbing state-sponsored activities.",
-      "source": "Israelnationalnews.com",
-      "original_title": "[Israelnationalnews.com] US seizes nearly $475 million in Iranian assets, redirects funds to terror victims",
-      "context": "The United States has been engaging in a long-standing financial war with Iran, specifically targeting the Islamic Revolutionary Guard Corps, which is a powerful military branch of the Iranian government involved in regional conflicts. By seizing $475 million worth of assets, including hidden cryptocurrency holdings, the U.S. is trying to cut off the money stream that funds these military activities and destabilizing actions abroad. This move represents a significant escalation because it shows the U.S. is willing to use its control over the global banking system and digital currencies to physically grab and freeze enemy funds, sending a strong warning to other nations about the reach of American financial power.",
-      "why_it_matters": "The US froze nearly half a billion dollars belonging to Iran to stop its military group from getting money. This move aims to weaken the group’s power and reduce threats to global security.",
-      "other_side": "Diplomats warn that seizing assets can make tensions even worse. They argue that such aggressive steps might push Iran to act recklessly rather than cooperate with international peace efforts."
+      "headline": "Trump Moves to Ban Remittances to Somalia",
+      "summary": "President Trump has initiated a ban on remittances to Somalia, marking a significant intervention in cross-border capital flows. This policy decision impacts international money transfer services and has broader implications for humanitarian aid and financial inclusion in the region.",
+      "source": "Thegatewaypundit.com",
+      "original_title": "[Thegatewaypundit.com] Why Trump’s Ban on Remittances Must Not Stop at Somalia",
+      "context": "Remittances are money sent by workers living abroad back to their families in their home countries, serving as a lifeline for millions of households in developing nations. Somalia relies heavily on these funds to support basic needs like food, healthcare, and education due to ongoing political instability and limited local infrastructure. By banning remittances, the US is cutting off this critical flow of cash, which could devastate vulnerable families who depend on it for survival. This policy highlights the tension between national security goals and the humanitarian consequences of restricting international money transfers.",
+      "why_it_matters": "Stopping money transfers to Somalia cuts off vital funds for families and charities there. This hurts ordinary people who depend on relatives abroad for food, medicine, and shelter.",
+      "other_side": "The government claims this stops criminals and terrorists from moving illicit cash. However, aid groups warn that innocent civilians will suffer the most from this blanket ban."
     }
   ]
 }
